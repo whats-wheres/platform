@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-in confirmation - What's Where</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&family=Open+Sans:wght@400;500&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Open Sans', Arial, sans-serif;
+            background-color: #050000;
+            color: #e8e8e8;
+            line-height: 1.6;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #050000;
+            padding: 32px 24px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .logo {
+            margin-bottom: 24px;
+        }
+
+        .brand-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 2.25rem;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+            letter-spacing: -0.025em;
+        }
+
+        .main-heading {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.875rem;
+            color: #e8e8e8;
+            margin: 32px 0 24px 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .content {
+            background-color: #0a0505;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 32px;
+        }
+
+        .security-icon {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .security-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(184, 138, 244, 0.2), rgba(107, 255, 37, 0.2));
+            border: 1px solid rgba(107, 255, 37, 0.3);
+            border-radius: 50%;
+            width: 64px;
+            height: 64px;
+            position: relative;
+        }
+
+        .security-badge::before {
+            content: "🔒";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 24px;
+        }
+
+        .greeting {
+            font-size: 1.125rem;
+            margin-bottom: 24px;
+            color: #e8e8e8;
+        }
+
+        .body-text {
+            font-size: 1rem;
+            margin-bottom: 24px;
+            color: #e8e8e8;
+        }
+
+        .security-notice {
+            background-color: #0f0a0a;
+            border-left: 3px solid #f59e0b;
+            padding: 16px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .security-text {
+            font-size: 0.875rem;
+            color: #f59e0b;
+            margin: 0;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 32px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .backup-link {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.2);
+            border-radius: 8px;
+            padding: 16px;
+            margin: 24px 0;
+            word-break: break-all;
+        }
+
+        .backup-link-text {
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+            color: #9bb1d6;
+            text-decoration: none;
+        }
+
+        .expiry-note {
+            font-size: 0.875rem;
+            color: #b88af4;
+            text-align: center;
+            margin: 24px 0;
+            font-style: italic;
+        }
+
+        .security-tips {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 8px;
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .tips-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.125rem;
+            color: #6bff25;
+            margin-bottom: 16px;
+        }
+
+        .tip-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            font-size: 0.875rem;
+        }
+
+        .tip-bullet {
+            color: #6bff25;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid rgba(232, 232, 232, 0.1);
+            margin-top: 32px;
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+            margin: 8px 0;
+        }
+
+        .footer-link {
+            color: #6bff25;
+            text-decoration: none;
+        }
+
+        .signature {
+            margin: 24px 0;
+            color: #e8e8e8;
+        }
+
+        .team-name {
+            font-weight: 500;
+            color: #b88af4;
+        }
+
+        .device-info {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(155, 177, 214, 0.2);
+            border-radius: 8px;
+            padding: 16px;
+            margin: 24px 0;
+        }
+
+        .device-info-title {
+            font-weight: 500;
+            color: #9bb1d6;
+            font-size: 0.875rem;
+            margin-bottom: 8px;
+        }
+
+        .device-details {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <div class="logo">
+                <img src="https://www.whatswhere.com/logos/gradient-cropped.png" alt="WhatsWhere Logo" width="120" height="auto">
+            </div>
+            <h1 class="brand-title">What'sWhere</h1>
+        </div>
+
+        <h2 class="main-heading">Confirm your sign-in</h2>
+
+        <div class="content">
+            <div class="security-icon">
+                <div class="security-badge"></div>
+            </div>
+
+            <p class="greeting">New sign-in detected</p>
+
+            <div class="security-notice">
+                <p class="security-text">Someone signed in to your What's Where platform from a new device or location.</p>
+            </div>
+
+            <p class="body-text">To continue accessing your What's Where platform, please confirm this sign-in attempt. This helps keep your geospatial data secure.</p>
+
+            <div class="device-info">
+                <div class="device-info-title">Sign-in details:</div>
+                <div class="device-details">
+                    Time: {{ .Timestamp | default "Just now" }}<br>
+                    Location: {{ .Location | default "Unknown location" }}<br>
+                    Device: {{ .UserAgent | default "Unknown device" }}<br>
+                    IP Address: {{ .IPAddress | default "Hidden for security" }}
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <a href="{{ .ConfirmationURL }}" class="cta-button">Confirm Sign-in</a>
+            </div>
+
+            <p class="body-text">Alternatively, use this confirmation link:</p>
+
+            <div class="backup-link">
+                <a href="{{ .ConfirmationURL }}" class="backup-link-text">{{ .ConfirmationURL }}</a>
+            </div>
+
+            <p class="expiry-note">This confirmation link expires in 15 minutes.</p>
+
+            <div class="security-tips">
+                <h3 class="tips-title">Platform Security:</h3>
+                <div class="tip-item">
+                    <span class="tip-bullet">•</span>
+                    <span>If this wasn't you, contact support immediately</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-bullet">•</span>
+                    <span>Always ensure you're on whatswhere.com when signing in</span>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-bullet">•</span>
+                    <span>Consider enabling two-factor authentication for enhanced protection</span>
+                </div>
+            </div>
+
+            <p class="body-text">If you didn't attempt to sign in, please contact our support team.</p>
+        </div>
+
+        <div class="signature">
+            <p>Best regards,<br>
+            <span class="team-name">The What's Where Team</span></p>
+        </div>
+
+        <div class="footer">
+            <p class="footer-text">This notification was sent to {{ .Email }}</p>
+            <p class="footer-text">
+                Questions? <a href="mailto:support@whatswhere.com" class="footer-link">Contact our support team</a>
+            </p>
+            <p class="footer-text">
+                <a href="https://www.whatswhere.com" class="footer-link">Visit our website</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

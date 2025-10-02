@@ -1,0 +1,2032 @@
+{
+  "analysis_summary": {
+    "total_expected_datasets": 3242,
+    "total_datasets_found": 50,
+    "coverage_percentage": 1.542257865515114,
+    "api_limitation_note": "Limited to first page only due to API offset parameter issues",
+    "unique_format_types_found": 1,
+    "total_data_volume_gb": 6.646535497158766,
+    "total_views": 84010
+  },
+  "format_analysis": {
+    "Feature Service": {
+      "expected_count": 2174,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "CSV Collection": {
+      "expected_count": 601,
+      "found_count": 50,
+      "found_percentage": 8.319467554076539,
+      "samples": [
+        {
+          "title": "ONS Postcode Directory (November 2024) for the UK",
+          "size_mb": 227.05,
+          "views": 19623,
+          "has_spatial_info": true
+        },
+        {
+          "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+          "size_mb": 0.61,
+          "views": 148,
+          "has_spatial_info": true
+        },
+        {
+          "title": "ONS Postcode Directory (August 2025) User Guide",
+          "size_mb": 0.83,
+          "views": 0,
+          "has_spatial_info": false
+        }
+      ],
+      "status": "found"
+    },
+    "PDF": {
+      "expected_count": 286,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "CSV": {
+      "expected_count": 63,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Microsoft Excel": {
+      "expected_count": 54,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Web Map": {
+      "expected_count": 24,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Web Mapping Application": {
+      "expected_count": 17,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Image": {
+      "expected_count": 6,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Map Service": {
+      "expected_count": 6,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "Microsoft Word": {
+      "expected_count": 5,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "WFS": {
+      "expected_count": 5,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    },
+    "GeoPackage": {
+      "expected_count": 1,
+      "found_count": 0,
+      "found_percentage": 0.0,
+      "samples": [],
+      "status": "not_found_in_sample"
+    }
+  },
+  "spatial_analysis": {
+    "total_datasets": 50,
+    "with_geometry": 38,
+    "with_extent": 38,
+    "with_bbox": 0,
+    "geometry_types": {
+      "Polygon": 38
+    },
+    "extent_bounds": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.503897,
+              61.037007
+            ],
+            [
+              2.086911,
+              61.037007
+            ],
+            [
+              2.086911,
+              49.791201
+            ],
+            [
+              -8.503897,
+              49.791201
+            ],
+            [
+              -8.503897,
+              61.037007
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      }
+    ],
+    "bbox_bounds": [],
+    "spatial_coverage_summary": {
+      "geometry_coverage_percent": 76.0,
+      "extent_coverage_percent": 76.0,
+      "bbox_coverage_percent": 0.0,
+      "overall_spatial_coverage": 76.0
+    }
+  },
+  "data_quality_analysis": {
+    "metadata_completeness": {
+      "with_title": 50,
+      "with_description": 50,
+      "with_tags": 50,
+      "with_categories": 48,
+      "with_license_info": 50,
+      "average_tag_count": 12.22,
+      "average_category_count": 1.92
+    },
+    "size_distribution": {
+      "total_size_gb": 6.646535497158766,
+      "average_size_mb": 136.12104698181153,
+      "largest_size_gb": 0.4871606267988682,
+      "smallest_size_kb": 82.7109375,
+      "datasets_with_size_info": 50,
+      "size_categories": {
+        "under_1mb": 16,
+        "1mb_to_100mb": 11,
+        "100mb_to_1gb": 23,
+        "over_1gb": 0
+      }
+    },
+    "temporal_coverage": {
+      "datasets_with_created_date": 50,
+      "datasets_with_modified_date": 50,
+      "most_recent_created": 1755705156000,
+      "oldest_created": 1664284150000,
+      "most_recent_modified": 1758193667000,
+      "oldest_modified": 1754899197000
+    },
+    "access_and_licensing": {},
+    "usage_statistics": {
+      "total_views": 84010,
+      "average_views": 1680.2,
+      "most_viewed": 19623,
+      "datasets_with_views": 46,
+      "highly_viewed_datasets": 15
+    }
+  },
+  "failure_analysis": [],
+  "sample_datasets": [
+    {
+      "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+      "title": "ONS Postcode Directory (November 2024) for the UK",
+      "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at November 2024 in Comma Separated Variable (CSV) and ASCII text (TXT) formats. This file contains the multi CSVs so that postcode areas can be opened in MS Excel. To download the zip file click the Download button. The ONSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other area geographies. It also links postcodes to pre-2002 health areas, 1991 Census enumeration districts for England and Wales, 2001 Census Output Areas (OA) and Super Output Areas (SOA) for England and Wales, 2001 Census OAs and SOAs for Northern Ireland and 2001 Census OAs and Data Zones (DZ) for Scotland. It also contains 2021 Census OAs and SOAs for England, Wales and Northern Ireland and 2021 Census OAs for Scotland. It helps support the production of area-based statistics from postcoded data. The ONSPD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSPD is issued quarterly. (File size - 233 MB) Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights.</span>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "zip",
+        "Metadata"
+      ],
+      "size_bytes": 238075745,
+      "num_views": 19623,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1732610562000,
+      "modified": 1758193667000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "ONSPD",
+        "Postcode Products",
+        "Postcode",
+        "Postcodes",
+        "United Kindom",
+        "ONS Postcode Directory",
+        "ZIP File",
+        "2024",
+        "PRD_ONSPD",
+        "NOV_2024"
+      ],
+      "categories": [],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:Tahoma, sans-serif; font-size:14.6667px;' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+      "score_completeness": 88,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "ONS Postcode Directory",
+      "url": null
+    },
+    {
+      "id": "92550afb86cb49c6b18aa69434c15d15",
+      "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+      "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This User Guide contains information about the NSPL including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 626 KB)</span></span></p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "zip",
+        "Metadata"
+      ],
+      "size_bytes": 640920,
+      "num_views": 148,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1755705156000,
+      "modified": 1757606825000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Documents",
+        "User Guide",
+        "Postcode Products",
+        "ZIP File",
+        "United Kingdom",
+        "NSPL",
+        "National Statistics Postcode Lookup",
+        "2025",
+        "DOC_NSPL_UG",
+        "AUG_2025"
+      ],
+      "categories": [
+        "/Categories/Documents/Postcode User Guides",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+      "score_completeness": 83,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.503897,
+              61.037007
+            ],
+            [
+              2.086911,
+              61.037007
+            ],
+            [
+              2.086911,
+              49.791201
+            ],
+            [
+              -8.503897,
+              49.791201
+            ],
+            [
+              -8.503897,
+              61.037007
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.503897,
+              61.037007
+            ],
+            [
+              2.086911,
+              61.037007
+            ],
+            [
+              2.086911,
+              49.791201
+            ],
+            [
+              -8.503897,
+              49.791201
+            ],
+            [
+              -8.503897,
+              61.037007
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Documents",
+      "url": null
+    },
+    {
+      "id": "aa9271a697ae43d2af152765af9f159d",
+      "title": "ONS Postcode Directory (August 2025) User Guide",
+      "description": "<p>This User Guide contains information about the ONSPD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 853 KB)</p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "zip"
+      ],
+      "size_bytes": 873559,
+      "num_views": 0,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1755705099000,
+      "modified": 1755706495000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Documents",
+        "User Guide",
+        "Postcode Products",
+        "ZIP File",
+        "United Kingdom",
+        "ONSPD",
+        "ONS Postcode Directory",
+        "2025",
+        "DOC_ONSPD_UG",
+        "AUG_2025"
+      ],
+      "categories": [
+        "/Categories/Documents/Postcode User Guides",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(0, 97, 155); font-family:Tahoma, sans-serif; font-size:14.6667px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+      "score_completeness": 81,
+      "geometry": null,
+      "extent": null,
+      "bbox": null,
+      "snippet": "Documents",
+      "url": null
+    },
+    {
+      "id": "161afaa250aa420e88cd211085dcf8a1",
+      "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+      "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This file contains the 'Extract' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a selection of health geographies. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File size - 9 MB)</span></span></p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "Metadata",
+        "zip"
+      ],
+      "size_bytes": 9879412,
+      "num_views": 0,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1755693754000,
+      "modified": 1755696870000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Postcode Products",
+        "Postcode",
+        "Postcodes",
+        "United Kingdom",
+        "NHSPD",
+        "NHS Postcode Directory",
+        "2025",
+        "PRD_NHSPD",
+        "Extract",
+        "AUG_025"
+      ],
+      "categories": [
+        "/Categories/Postcode Products/NHS Postcode Directory",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+      "score_completeness": 86,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Postcode Products",
+      "url": null
+    },
+    {
+      "id": "402152391b1f459598a8ce5bed1b6cf8",
+      "title": "NHS Postcode Directory for the UK Full (August 2025)",
+      "description": "<p>This file contains the 'Full' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other geographies. It also links postcodes to pre-2002 health areas and 2001 Census, 2011 Census and 2021 Census Output Areas and Super Output Areas. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File Size - 110 MB)</p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "Metadata",
+        "zip"
+      ],
+      "size_bytes": 115829734,
+      "num_views": 0,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1755693585000,
+      "modified": 1755696793000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Postcode Products",
+        "Postcode",
+        "Postcodes",
+        "United Kingdom",
+        "NHSPD",
+        "NHS Postcode Directory",
+        "FULL",
+        "ZIP File",
+        "2025",
+        "AUG_2025",
+        "PRD_NHSPD"
+      ],
+      "categories": [
+        "/Categories/Postcode Products/NHS Postcode Directory",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+      "score_completeness": 86,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Postcode Products",
+      "url": null
+    },
+    {
+      "id": "c57ec6ce5a6a42669b27d6fc7b007500",
+      "title": "Postcode (January 2024) to OA (2021) to Westminster Parliamentary Constituencies (July 2024) Lookup in EW",
+      "description": "<p><span style='font-size:13pt;'>This CSV file provides a lookup\nof postcodes in England and Wales (</span><span style='font-size:17.3333px;'>best-fitted from</span><span style='font-size:17.3333px;'>\u00a02021 Census Output Areas)\u00a0</span><span style='font-size:13pt;'>as at January 2024 to the new Westminster\nParliamentary Constituencies that were operable from 4th July 2024.\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 18MB).</span><br /></p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "Metadata",
+        "zip"
+      ],
+      "size_bytes": 18729626,
+      "num_views": 986,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1705398530000,
+      "modified": 1755090998000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Future_Parlicons",
+        "2024",
+        "July_2024",
+        "LATEST",
+        "JUL_2024",
+        "PCD",
+        "Postcode",
+        "Postcode Products",
+        "Postcodes",
+        "PCON",
+        "United Kingdom",
+        "Westminster Parliamentary Constituencies",
+        "UK"
+      ],
+      "categories": [
+        "/Categories/Postcode Products/Postcode Lookups",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<a href='https://www.ons.gov.uk/methodology/geography/licences' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+      "score_completeness": 83,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Postcode Lookup",
+      "url": null
+    },
+    {
+      "id": "f60c78533aa7462cb934bb4a81afc1e0",
+      "title": "Postcode (February 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK (V2)",
+      "description": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='font-family:inherit; font-size:13pt;'>This CSV file provides a lookup of postcodes in the United Kingdom as at February 2024 to the new Westminster Parliamentary Constituencies that became operable on the 4th July 2024.</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 20MB). N.B. This v2 release includes updated Scottish Westminster Parliamentary codes for the following five constituencies:</span><br /></p><p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000006 \u2013 Ayr, Carrick and Cumnock \u2013 new code = S14000107<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000008 \u2013 Berwickshire, Roxburgh and Selkirk \u2013 new code = S14000108<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000010 \u2013 Central Ayrshire \u2013 new code = S14000109<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000040 \u2013 Kilmarnock and Loudoun \u2013 new code = S14000110<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000058 \u2013 West Aberdeenshire and Kincardine \u2013 new code = S14000111</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'><br /></span></p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "Metadata",
+        "zip"
+      ],
+      "size_bytes": 20157463,
+      "num_views": 488,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1713419712000,
+      "modified": 1755090983000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Future_Parlicons",
+        "2024",
+        "July_2024",
+        "LATEST",
+        "JUL_2024",
+        "PCD",
+        "Postcode",
+        "Postcode Products",
+        "Postcodes",
+        "PCON",
+        "United Kingdom",
+        "Westminster Parliamentary Constituencies",
+        "UK"
+      ],
+      "categories": [
+        "/Categories/Postcode Products/Postcode Lookups",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+      "score_completeness": 86,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Postcode Lookup",
+      "url": null
+    },
+    {
+      "id": "c76505c063a94c7482cd2de996856e2d",
+      "title": "Postcode to OA (2021) to LSOA to MSOA to LAD with 2011 Classifications (May 2024) Best Fit Lookup in the UK",
+      "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>A best-fit lookup between postcodes, 2021 Census Output Areas (OA), Workplace Zones (WZ), Lower Layer Super Output Areas (LSOA), Middle Layer Super Output Areas (MSOA) and current local authority districts (LAD) along with OA, WZ, and LAD classifications as at</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>\u00a0May 2024 in the UK. Postcodes are best-fitted by plotting the location of the postcode's mean address into the areas of the output geographies.\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 44MB).</span><div style='font-size:17px; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif !important;'><font style='font-family:inherit;'>Field Names - PCD7, PCD8, PCDS, DOINTR, DOTERM, USERTYPE, OSEAST1M, OSNRTH1M, OA21CD, OAC11CD, OAC11NM, WZ11CD, WZC11CD, WZC11NM, LSOA21CD, LSOA21NM, MSOA21CD, MSOA21NM, LADCD, LADNM, LADNMW, LACCD, LACNM</font></div><div style='font-size:17px; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif !important;'><font style='font-family:inherit;'>Field Types - All Text</font></div><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>Field Lengths - 7, 8, 8, 6, 6, 1, 6, 7, 9, 3, 48, 9, 2, 60, 9, 63, 9, 35, 9, 36, 35, 3, 48</span>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "zip"
+      ],
+      "size_bytes": 45438257,
+      "num_views": 1485,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1719335598000,
+      "modified": 1755081399000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Postcode",
+        "Output Area",
+        "Super Output Area",
+        "OA",
+        "LSOA",
+        "MSOA",
+        "LAD",
+        "UK",
+        "Output Area Classification",
+        "Local Authority Classification",
+        "Workplace Zone Classification",
+        "classification",
+        "Latest_Lookups",
+        "Latest Lookups",
+        "2024",
+        "MAY_2024",
+        "LUP_BFT_PCD_OA21_OAC11",
+        "Lookup",
+        "Output Areas",
+        "Lower Layer Super Output Area",
+        "Lower Layer Super Output Areas",
+        "Middle Layer Super Output Area",
+        "Middle Layer Super Output Areas",
+        "Local Authority District",
+        "Local Authority Districts",
+        "NSPCL",
+        "Lookups",
+        "Postcode Lookups",
+        "Super Output Area Classification",
+        "Postcode to Output Area Hierarchy with Classifications Lookup",
+        "latest lookups",
+        "Postcodes"
+      ],
+      "categories": [
+        "/Categories/Postcode Products/Postcode Lookups"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+      "score_completeness": 86,
+      "geometry": null,
+      "extent": null,
+      "bbox": null,
+      "snippet": "Postcode Lookup",
+      "url": null
+    },
+    {
+      "id": "3deef63d49604b50924d35209bf94d98",
+      "title": "Standard Area Measurements for National Parks (December 2021) in GB",
+      "description": "<p><span style='color:#000000; font-family:inherit;'><font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This zip file contains the Standard Area Measurements (SAM) for the National Parks in Great Britain as at 31 December 2021 in CSV and XLSX format.&nbsp;All measurements provided are \u2018flat\u2019 as they do not take into account variations in relief e.g. mountains and valleys. Measurements are given in&nbsp;hectares (10,000 square metres) to 2 decimal places. Four types of measurements are included: total extent (AREAEHECT), area to mean high water (coastline) (AREACHECT), area of inland water (AREAIHECT) and area to mean high water excluding area of inland water (land area) (AREALHECT). The Eurostat-recommended approach is to use the \u2018land area\u2019 measurement to compile population density figures.</font></span></p><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><br />&nbsp;</div><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='color:#000000; font-size:medium;'><font style='font-family:inherit;'>Click the Download button to download the file (83 KB)</font></span></div>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "Metadata",
+        "zip"
+      ],
+      "size_bytes": 84696,
+      "num_views": 0,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1754656575000,
+      "modified": 1754900739000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "National Parks",
+        "Great Britain",
+        "ZIP File",
+        "SAM",
+        "NPARK",
+        "Other Products",
+        "Standard Area Measurements",
+        "Latest_Products",
+        "Standard Area Measurement",
+        "PRD_SAM",
+        "2021",
+        "PRD_SAM_NPARK"
+      ],
+      "categories": [
+        "/Categories/Products/Standard Area Measurements",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+      "score_completeness": 88,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "bbox": null,
+      "snippet": "Standard Area Measurements",
+      "url": null
+    },
+    {
+      "id": "6f3bf721653f4ea3b084c59f03527f86",
+      "title": "ONS UPRN Directory (Jul 2025) (Epoch 119) User Guide",
+      "description": "<p>This User Guide contains information about the ONSUD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 339 KB)</p>",
+      "type": "CSV Collection",
+      "type_keywords": [
+        "CSV Collection",
+        "zip"
+      ],
+      "size_bytes": 346821,
+      "num_views": 13,
+      "num_ratings": 0,
+      "avg_rating": 0,
+      "created": 1754323015000,
+      "modified": 1754900739000,
+      "owner": "ONSGeography_data",
+      "source": "Office for National Statistics",
+      "tags": [
+        "Documents",
+        "Address Products",
+        "UPRN",
+        "Great Britain",
+        "ZIP File",
+        "2025",
+        "ONSUD",
+        "ONS UPRN Directory",
+        "User Guide",
+        "DOC_ONSUD_UG",
+        "JUL_2025"
+      ],
+      "categories": [
+        "/Categories/Documents/UPRN User Guides",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "access": "public",
+      "license": "custom",
+      "license_info": "<p><a target='_blank' href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc noopener noreferrer'><span style='font-family:&quot;Tahoma&quot;,sans-serif; font-size:11.0pt;'><span style='line-height:115%;'>https://www.ons.gov.uk/methodology/geography/licences</span></span></a></p>",
+      "score_completeness": 81,
+      "geometry": null,
+      "extent": null,
+      "bbox": null,
+      "snippet": "Documents",
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+/* Mobile Action Bar Styles */
+
+.mobile-action-bar {
+  background: var(--brand-surface, rgba(255, 255, 255, 0.95));
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--brand-border, rgba(0, 0, 0, 0.1));
+  padding: 12px 16px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+  border-radius: 12px 12px 0 0;
+}
+
+.mobile-action-bar.dark {
+  background: var(--brand-bg-elevated, rgba(31, 41, 55, 0.95));
+  border-top-color: var(--brand-border, rgba(255, 255, 255, 0.1));
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-action-bar.stealth {
+  background: rgba(0, 0, 0, 0.95);
+  border-top-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.mobile-action-bar-content {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.mobile-action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Ensure download buttons in action bar have proper mobile styling */
+.mobile-action-bar .os-download-btn,
+.mobile-action-bar .osm-download-btn {
+  min-height: 48px;
+  min-width: 48px;
+  padding: 14px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  text-align: center;
+  line-height: 1.2;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-action-bar .os-download-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.mobile-action-bar .os-download-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+}
+
+.mobile-action-bar .osm-download-btn {
+  background: #059669;
+  color: white;
+}
+
+.mobile-action-bar .osm-download-btn:hover:not(:disabled) {
+  background: #047857;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(5, 150, 105, 0.3);
+}
+
+.mobile-action-bar .os-download-btn:disabled,
+.mobile-action-bar .osm-download-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark theme adjustments for action bar buttons */
+.mobile-action-bar.dark .os-download-btn,
+.mobile-action-bar.dark .osm-download-btn {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-action-bar.dark .os-download-btn:hover:not(:disabled),
+.mobile-action-bar.dark .osm-download-btn:hover:not(:disabled) {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Stealth theme adjustments */
+.mobile-action-bar.stealth .os-download-btn,
+.mobile-action-bar.stealth .osm-download-btn {
+  box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+.mobile-action-bar.stealth .os-download-btn:hover:not(:disabled),
+.mobile-action-bar.stealth .osm-download-btn:hover:not(:disabled) {
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .mobile-action-bar {
+    padding: 10px 12px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-action-buttons {
+    gap: 8px;
+  }
+
+  .mobile-action-bar .os-download-btn,
+  .mobile-action-bar .osm-download-btn {
+    padding: 10px 16px;
+    font-size: 13px;
+    min-width: 40px;
+  }
+}
+
+/* Animation for showing/hiding action bar */
+.mobile-action-bar {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.mobile-action-bar.hidden {
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+}

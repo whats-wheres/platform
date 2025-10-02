@@ -1,0 +1,89 @@
+/* FilterPanel Enhanced Styles */
+
+/* Filter States */
+.filter-option {
+  transition: all 0.2s ease;
+}
+
+.filter-option:hover {
+  background-color: rgb(248 250 252);
+}
+
+/* Available filters */
+.filter-available {
+  color: rgb(51 65 85);
+  cursor: pointer;
+}
+
+/* Selected filters */
+.filter-selected {
+  color: rgb(37 99 235);
+  font-weight: 600;
+}
+
+/* Unavailable filters */
+.filter-unavailable {
+  color: rgb(148 163 184);
+  opacity: 0.6;
+}
+
+/* Custom slider styles for better drag interaction */
+.slider {
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #3b82f6;
+  cursor: grab;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider::-webkit-slider-thumb:hover {
+  background: #2563eb;
+  transform: scale(1.1);
+}
+
+.slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.2);
+}
+
+.slider::-moz-range-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #3b82f6;
+  cursor: grab;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider::-moz-range-thumb:hover {
+  background: #2563eb;
+  transform: scale(1.1);
+}
+
+.slider::-moz-range-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.2);
+}

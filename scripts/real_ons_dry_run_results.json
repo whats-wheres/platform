@@ -1,0 +1,181 @@
+{
+  "harvest_summary": {
+    "total_expected": 3242,
+    "total_processed": 10,
+    "successful": 10,
+    "errors": 0,
+    "duration_seconds": 2.085631847381592,
+    "dry_run": true,
+    "real_data_used": true
+  },
+  "format_breakdown": {
+    "CSV Collection": 10,
+    "Feature Service": 0,
+    "PDF": 0,
+    "Microsoft Excel": 0
+  },
+  "sample_results": [
+    {
+      "status": "success",
+      "format": "CSV Collection",
+      "title": "National Statistics UPRN Lookup (August 2025) (Epoch 120) User Guide",
+      "dataset_id": "DRY_RUN_REAL_DATA",
+      "message": "Successfully processed real ONS data (dry run)",
+      "preview": {
+        "data_type": "tabular",
+        "format": "CSV Collection",
+        "has_spatial_coverage": false,
+        "endpoint_type": "download",
+        "real_data_used": true
+      },
+      "real_data_sample": {
+        "ons_id": "fe0eeb4ce4d646579c600fd68d628b05",
+        "ons_type": "CSV Collection",
+        "size_bytes": 382262,
+        "tags_count": 10,
+        "views": 0,
+        "categories": [
+          "/Categories/Documents/UPRN User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "has_geometry": false
+      }
+    },
+    {
+      "status": "success",
+      "format": "CSV Collection",
+      "title": "ONSUD_LATEST",
+      "dataset_id": "DRY_RUN_REAL_DATA",
+      "message": "Successfully processed real ONS data (dry run)",
+      "preview": {
+        "data_type": "tabular",
+        "format": "CSV Collection",
+        "has_spatial_coverage": false,
+        "endpoint_type": "download",
+        "real_data_used": true
+      },
+      "real_data_sample": {
+        "ons_id": "9beb2361978146f8ac85da18d21ee266",
+        "ons_type": "CSV Collection",
+        "size_bytes": 539716689,
+        "tags_count": 10,
+        "views": 91,
+        "categories": [],
+        "has_geometry": false
+      }
+    },
+    {
+      "status": "success",
+      "format": "CSV Collection",
+      "title": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+      "dataset_id": "DRY_RUN_REAL_DATA",
+      "message": "Successfully processed real ONS data (dry run)",
+      "preview": {
+        "data_type": "tabular",
+        "format": "CSV Collection",
+        "has_spatial_coverage": true,
+        "endpoint_type": "download",
+        "real_data_used": true
+      },
+      "real_data_sample": {
+        "ons_id": "6f2f35a9a0b94e7e949eeba7785911d4",
+        "ons_type": "CSV Collection",
+        "size_bytes": 20177656,
+        "tags_count": 13,
+        "views": 2677,
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "has_geometry": true
+      }
+    },
+    {
+      "status": "success",
+      "format": "CSV Collection",
+      "title": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+      "dataset_id": "DRY_RUN_REAL_DATA",
+      "message": "Successfully processed real ONS data (dry run)",
+      "preview": {
+        "data_type": "tabular",
+        "format": "CSV Collection",
+        "has_spatial_coverage": false,
+        "endpoint_type": "download",
+        "real_data_used": true
+      },
+      "real_data_sample": {
+        "ons_id": "7fc55d71a09d4dcfa1fd6473138aacc3",
+        "ons_type": "CSV Collection",
+        "size_bytes": 23427792,
+        "tags_count": 20,
+        "views": 2048,
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "has_geometry": false
+      }
+    },
+    {
+      "status": "success",
+      "format": "CSV Collection",
+      "title": "Register of Geographic Codes (June 2025) for the UK",
+      "dataset_id": "DRY_RUN_REAL_DATA",
+      "message": "Successfully processed real ONS data (dry run)",
+      "preview": {
+        "data_type": "tabular",
+        "format": "CSV Collection",
+        "has_spatial_coverage": true,
+        "endpoint_type": "download",
+        "real_data_used": true
+      },
+      "real_data_sample": {
+        "ons_id": "da3fb8af12e842a69255b0d21116bcaa",
+        "ons_type": "CSV Collection",
+        "size_bytes": 21050548,
+        "tags_count": 8,
+        "views": 412,
+        "categories": [
+          "/Categories/ONS Geography Open Data"
+        ],
+        "has_geometry": true
+      }
+    }
+  ],
+  "error_summary": [],
+  "real_data_samples": [
+    {
+      "ons_id": "fe0eeb4ce4d646579c600fd68d628b05",
+      "ons_type": "CSV Collection",
+      "size_bytes": 382262,
+      "tags_count": 10,
+      "views": 0,
+      "categories": [
+        "/Categories/Documents/UPRN User Guides",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "has_geometry": false
+    },
+    {
+      "ons_id": "9beb2361978146f8ac85da18d21ee266",
+      "ons_type": "CSV Collection",
+      "size_bytes": 539716689,
+      "tags_count": 10,
+      "views": 91,
+      "categories": [],
+      "has_geometry": false
+    },
+    {
+      "ons_id": "6f2f35a9a0b94e7e949eeba7785911d4",
+      "ons_type": "CSV Collection",
+      "size_bytes": 20177656,
+      "tags_count": 13,
+      "views": 2677,
+      "categories": [
+        "/Categories/Postcode Products/Postcode Lookups",
+        "/Categories/ONS Geography Open Data"
+      ],
+      "has_geometry": true
+    }
+  ]
+}

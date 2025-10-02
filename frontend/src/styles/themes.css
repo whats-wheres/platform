@@ -1,0 +1,133 @@
+/* Theme-specific CSS custom properties and styling */
+
+:root {
+  /* Default dark theme */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #334155;
+  --accent-color: #60a5fa;
+
+  /* Brand colours from brand guidelines */
+  --brand-bg: #050000;        /* Rich Black */
+  --brand-fg: #e8e8e8;        /* Light Platinum */
+  --brand-accent-1: #b88af4;  /* Light Purple */
+  --brand-accent-2: #9bb1d6;  /* Dusty Blue */
+  --brand-accent-3: #6bff25;  /* Electric Green */
+  --brand-elevated: #0a0505;  /* Elevated Black */
+}
+
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #334155;
+  --accent-color: #60a5fa;
+
+  /* Brand colours override for dark theme */
+  --brand-bg: #050000;
+  --brand-fg: #e8e8e8;
+  --brand-accent-1: #b88af4;
+  --brand-accent-2: #9bb1d6;
+  --brand-accent-3: #6bff25;
+  --brand-elevated: #0a0505;
+}
+
+.stealth {
+  --bg-primary: #0f1419;
+  --bg-secondary: #1a1f2e;
+  --text-primary: #f8f9fa;
+  --text-secondary: #9ca3af;
+  --border-color: rgba(232, 232, 232, 0.1);
+  --accent-color: #4b5563;
+
+  /* Brand colours override for stealth theme */
+  --brand-bg: #050000;
+  --brand-fg: #e8e8e8;
+  --brand-accent-1: #b88af4;
+  --brand-accent-2: #9bb1d6;
+  --brand-accent-3: #6bff25;
+  --brand-elevated: #0a0505;
+}
+
+/* Enhanced theme transitions */
+.theme-transition {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom utility classes for theme-aware components */
+.bg-theme-primary {
+  background-color: var(--bg-primary);
+}
+
+.bg-theme-secondary {
+  background-color: var(--bg-secondary);
+}
+
+.text-theme-primary {
+  color: var(--text-primary);
+}
+
+.text-theme-secondary {
+  color: var(--text-secondary);
+}
+
+.border-theme {
+  border-color: var(--border-color);
+}
+
+.accent-theme {
+  color: var(--accent-color);
+}
+
+/* Brand utility classes */
+.bg-brand-primary {
+  background-color: var(--brand-bg);
+}
+
+.bg-brand-elevated {
+  background-color: var(--brand-elevated);
+}
+
+.text-brand-primary {
+  color: var(--brand-fg);
+}
+
+.text-brand-accent-1 {
+  color: var(--brand-accent-1);
+}
+
+.text-brand-accent-2 {
+  color: var(--brand-accent-2);
+}
+
+.text-brand-accent-3 {
+  color: var(--brand-accent-3);
+}
+
+.border-brand {
+  border-color: rgba(232, 232, 232, 0.2);
+}
+
+/* Map-related styling removed - MapLibre functionality no longer available */
+
+/* Basic container styling for placeholders */
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Map containers removed - all themes now dark-based */
+
+.dark .map-container {
+  border: 1px solid #334155;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.stealth .map-container {
+  border: 1px solid #1e293b;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}

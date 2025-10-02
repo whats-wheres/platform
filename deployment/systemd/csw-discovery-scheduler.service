@@ -1,0 +1,55 @@
+# Systemd service file for CSW Discovery Scheduler
+#
+# To install:
+# 1. Copy this file to /etc/systemd/system/csw-discovery-scheduler.service
+# 2. Update paths and settings below
+# 3. Run: sudo systemctl daemon-reload
+# 4. Run: sudo systemctl enable csw-discovery-scheduler
+# 5. Run: sudo systemctl start csw-discovery-scheduler
+
+[Unit]
+Description=CSW Discovery Scheduler for GIS Data Platform
+After=network.target postgresql.service
+Requires=postgresql.service
+Wants=network.target
+
+[Service]
+Type=simple
+User=gis_platform
+Group=gis_platform
+WorkingDirectory=/opt/gis_data_platform
+
+# Environment settings
+Environment=DJANGO_SETTINGS_MODULE=gis_data_platform.settings.production
+Environment=PYTHONPATH=/opt/gis_data_platform
+EnvironmentFile=-/opt/gis_data_platform/.env
+
+# Command to run
+ExecStart=/opt/gis_data_platform/venv/bin/python manage.py manage_discovery_scheduler start --daemon --discovery-interval 24 --validation-interval 6 --config-interval 12 --max-concurrent 3 --quality-threshold 50
+
+# Restart policy
+Restart=always
+RestartSec=30
+KillMode=mixed
+KillSignal=SIGTERM
+SendSIGKILL=yes
+TimeoutStopSec=30
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=csw-discovery-scheduler
+
+# Resource limits
+MemoryMax=512M
+CPUQuota=50%
+
+# Security settings
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/gis_data_platform/logs /tmp
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

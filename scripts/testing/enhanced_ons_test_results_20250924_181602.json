@@ -1,0 +1,1833 @@
+{
+  "test_results": {
+    "dataset": {
+      "success": true,
+      "dataset_count": 100,
+      "format_analysis": {
+        "CSV Collection": 100
+      },
+      "enhanced_metadata": [
+        {
+          "title": "ONS Postcode Directory (November 2024) for the UK",
+          "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at November 2024 in Comma Separated Variable (CSV) and ASCII text (TXT) formats. This file contains the multi CSVs so that postcode areas can be opened in MS Excel. To download the zip file click the Download button. The ONSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other area geographies. It also links postcodes to pre-2002 health areas, 1991 Census enumeration districts for England and Wales, 2001 Census Output Areas (OA) and Super Output Areas (SOA) for England and Wales, 2001 Census OAs and SOAs for Northern Ireland and 2001 Census OAs and Data Zones (DZ) for Scotland. It also contains 2021 Census OAs and SOAs for England, Wales and Northern Ireland and 2021 Census OAs for Scotland. It helps support the production of area-based statistics from postcoded data. The ONSPD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSPD is issued quarterly. (File size - 233 MB) Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights.</span>",
+          "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at November 20",
+            "update_frequency": "quarterly",
+            "currency_date": "0020-11-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: November 20",
+              "frequency: quarterly",
+              "as at: November 20"
+            ]
+          },
+          "spatial_text": "England, Northern Ireland, Scotland, Uk, United Kingdom, Wales | Boundaries: area, areas, electoral, geography | Address/postcode data | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "ONS Postcode Directory (November 2024) for the UK",
+              "format": "CSV Collection",
+              "type": "CSV Collection",
+              "description": "Downloadable ONS Postcode Directory dataset covering specified geographic areas (2024) (227MB download). Provides comprehensive tabular data in CSV format.",
+              "service_type": "CSV Collection",
+              "rel": "main",
+              "size": 238075745,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/b54177d3d7264cd6ad89e74dd9c1391d",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset",
+              "title": "Dataset",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Dataset",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 238075745,
+          "last_modified": "2025-09-18 12:07:47",
+          "created": "2024-11-26 08:42:42",
+          "categories": [],
+          "keywords": [
+            "ONSPD",
+            "Postcode Products",
+            "Postcode",
+            "Postcodes",
+            "United Kindom",
+            "ONS Postcode Directory",
+            "ZIP File",
+            "2024",
+            "PRD_ONSPD",
+            "NOV_2024"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at November 20 | Coverage: England, Northern Ireland, Scotland, Uk, United Kingdom, Wales, Boundaries: area, areas, electoral, geography | Size: 227.0MB"
+        },
+        {
+          "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+          "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This User Guide contains information about the NSPL including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 626 KB)</span></span></p>",
+          "id": "92550afb86cb49c6b18aa69434c15d15",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "August 20",
+            "update_frequency": null,
+            "currency_date": "0020-08-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: August 20"
+            ]
+          },
+          "spatial_text": "Boundaries: areas | Address/postcode data | Bounds: 49.8\u00b0N-61.0\u00b0N, -8.5\u00b0W-2.1\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.503897 61.037007, 2.086911 61.037007, 2.086911 49.791201, -8.503897 49.791201, -8.503897 61.037007)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+              "format": "CSV Collection",
+              "type": "CSV Collection",
+              "description": "Downloadable user documentation dataset covering United Kingdom (2025). Provides comprehensive tabular data in CSV format.",
+              "service_type": "CSV Collection",
+              "rel": "main",
+              "size": 640920,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/92550afb86cb49c6b18aa69434c15d15",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset",
+              "title": "Dataset",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Dataset",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 640920,
+          "last_modified": "2025-09-11 17:07:05",
+          "created": "2025-08-20 16:52:36",
+          "categories": [
+            "/Categories/Documents/Postcode User Guides",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Documents",
+            "User Guide",
+            "Postcode Products",
+            "ZIP File",
+            "United Kingdom",
+            "NSPL",
+            "National Statistics Postcode Lookup",
+            "2025",
+            "DOC_NSPL_UG",
+            "AUG_2025"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from August 20 | Coverage: Boundaries: areas, Address/postcode data"
+        },
+        {
+          "title": "ONS Postcode Directory (August 2025) User Guide",
+          "description": "<p>This User Guide contains information about the ONSPD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 853 KB)</p>",
+          "id": "aa9271a697ae43d2af152765af9f159d",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "August 20",
+            "update_frequency": null,
+            "currency_date": "0020-08-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: August 20"
+            ]
+          },
+          "spatial_text": "Boundaries: areas | Address/postcode data",
+          "geometry": null,
+          "distributions": [
+            {
+              "url": null,
+              "title": "ONS Postcode Directory (August 2025) User Guide",
+              "format": "CSV Collection",
+              "type": "CSV Collection",
+              "description": "Downloadable user documentation dataset covering United Kingdom (2025). Provides comprehensive tabular data in CSV format.",
+              "service_type": "CSV Collection",
+              "rel": "main",
+              "size": 873559,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/aa9271a697ae43d2af152765af9f159d",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset",
+              "title": "Dataset",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Dataset",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 873559,
+          "last_modified": "2025-08-20 17:14:55",
+          "created": "2025-08-20 16:51:39",
+          "categories": [
+            "/Categories/Documents/Postcode User Guides",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Documents",
+            "User Guide",
+            "Postcode Products",
+            "ZIP File",
+            "United Kingdom",
+            "ONSPD",
+            "ONS Postcode Directory",
+            "2025",
+            "DOC_ONSPD_UG",
+            "AUG_2025"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from August 20 | Coverage: Boundaries: areas, Address/postcode data"
+        },
+        {
+          "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+          "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This file contains the 'Extract' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a selection of health geographies. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File size - 9 MB)</span></span></p>",
+          "id": "161afaa250aa420e88cd211085dcf8a1",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at August 20",
+            "update_frequency": "quarterly",
+            "currency_date": "0020-08-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: August 20",
+              "frequency: quarterly",
+              "as at: August 20"
+            ]
+          },
+          "spatial_text": "Northern Ireland, Uk, United Kingdom | Address/postcode data | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+              "format": "CSV Collection",
+              "type": "CSV Collection",
+              "description": "Downloadable postcode data dataset covering United Kingdom (2025) (9MB download). Provides comprehensive tabular data in CSV format.",
+              "service_type": "CSV Collection",
+              "rel": "main",
+              "size": 9879412,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/161afaa250aa420e88cd211085dcf8a1",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset",
+              "title": "Dataset",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Dataset",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 9879412,
+          "last_modified": "2025-08-20 14:34:30",
+          "created": "2025-08-20 13:42:34",
+          "categories": [
+            "/Categories/Postcode Products/NHS Postcode Directory",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Postcode Products",
+            "Postcode",
+            "Postcodes",
+            "United Kingdom",
+            "NHSPD",
+            "NHS Postcode Directory",
+            "2025",
+            "PRD_NHSPD",
+            "Extract",
+            "AUG_025"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at August 20 | Coverage: Northern Ireland, Uk, United Kingdom, Address/postcode data | Size: 9.4MB"
+        },
+        {
+          "title": "NHS Postcode Directory for the UK Full (August 2025)",
+          "description": "<p>This file contains the 'Full' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other geographies. It also links postcodes to pre-2002 health areas and 2001 Census, 2011 Census and 2021 Census Output Areas and Super Output Areas. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File Size - 110 MB)</p>",
+          "id": "402152391b1f459598a8ce5bed1b6cf8",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at August 20",
+            "update_frequency": "quarterly",
+            "currency_date": "0020-08-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: August 20",
+              "frequency: quarterly",
+              "as at: August 20"
+            ]
+          },
+          "spatial_text": "Northern Ireland, Uk, United Kingdom | Boundaries: areas, electoral | Address/postcode data | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "NHS Postcode Directory for the UK Full (August 2025)",
+              "format": "CSV Collection",
+              "type": "CSV Collection",
+              "description": "Downloadable postcode data dataset covering United Kingdom (2025) (110MB download). Provides comprehensive tabular data in CSV format.",
+              "service_type": "CSV Collection",
+              "rel": "main",
+              "size": 115829734,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/402152391b1f459598a8ce5bed1b6cf8",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset",
+              "title": "Dataset",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Dataset",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 115829734,
+          "last_modified": "2025-08-20 14:33:13",
+          "created": "2025-08-20 13:39:45",
+          "categories": [
+            "/Categories/Postcode Products/NHS Postcode Directory",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Postcode Products",
+            "Postcode",
+            "Postcodes",
+            "United Kingdom",
+            "NHSPD",
+            "NHS Postcode Directory",
+            "FULL",
+            "ZIP File",
+            "2025",
+            "AUG_2025",
+            "PRD_NHSPD"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at August 20 | Coverage: Northern Ireland, Uk, United Kingdom, Boundaries: areas, electoral | Size: 110.5MB"
+        }
+      ],
+      "message": "Success: 100 datasets found (2838 total available)",
+      "enhanced_processing": true
+    },
+    "document": {
+      "success": true,
+      "dataset_count": 100,
+      "format_analysis": {
+        "Microsoft Word": 5,
+        "Microsoft Excel": 54,
+        "PDF": 41
+      },
+      "enhanced_metadata": [
+        {
+          "title": "Standard Area Measurements (2024) User Guide",
+          "description": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Standard Area Measurements (2024) User Guide. It provides information regarding the Standard Area Measurements (SAM) products including: types of measurement; data tolerance, accuracy and currency; guidance on the use of measurements for statistical purposes; and conditions of use.&nbsp; (File Size -&nbsp; 408 KB)</span></p>",
+          "id": "2d3f3a69458b421d97ecee5eedaea9ba",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "medium",
+            "extracted_from": [
+              "year: 20"
+            ]
+          },
+          "spatial_text": "Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "Standard Area Measurements (2024) User Guide",
+              "format": "Microsoft Word",
+              "type": "Microsoft Word",
+              "description": "Documentation and guidance for user documentation (408KB). Contains technical information, methodology, and usage instructions.",
+              "service_type": "Microsoft Word",
+              "rel": "main",
+              "size": 418104,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document/items/2d3f3a69458b421d97ecee5eedaea9ba",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document",
+              "title": "Document",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Document",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 418104,
+          "last_modified": "2025-09-22 15:39:43",
+          "created": "2025-09-09 09:48:44",
+          "categories": [
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data",
+            "/Categories/Documents/User Guides"
+          ],
+          "keywords": [
+            "DOC_UG_SAM",
+            "Standard Area Measurement",
+            "Standard Area Measurements",
+            "Documents",
+            "User Guidance",
+            "User Guidances",
+            "User Guide",
+            "SAM_DOC_UG",
+            "2024",
+            "DEC_2024"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from 20 | Coverage: Boundaries: area"
+        },
+        {
+          "title": "Standard Area Measurements (2023) User Guide",
+          "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This document is the Standard Area Measurements (2023) User Guide. It provides information regarding the Standard Area Measurements (SAM) products including: types of measurement; data tolerance, accuracy and currency; guidance on the use of measurements for statistical purposes; and conditions of use.&nbsp; (File Size -&nbsp; 408 KB)</span></span></p>",
+          "id": "41fa9d8c8e6b4367b3fbdf944fa13d56",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "medium",
+            "extracted_from": [
+              "year: 20"
+            ]
+          },
+          "spatial_text": "Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "Standard Area Measurements (2023) User Guide",
+              "format": "Microsoft Word",
+              "type": "Microsoft Word",
+              "description": "Documentation and guidance for user documentation (408KB). Contains technical information, methodology, and usage instructions.",
+              "service_type": "Microsoft Word",
+              "rel": "main",
+              "size": 418140,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document/items/41fa9d8c8e6b4367b3fbdf944fa13d56",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document",
+              "title": "Document",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Document",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 418140,
+          "last_modified": "2025-09-11 13:56:46",
+          "created": "2025-09-11 13:50:54",
+          "categories": [
+            "/Categories/ONS Geography Open Data",
+            "/Categories/Documents/User Guides"
+          ],
+          "keywords": [
+            "2023",
+            "DEC_2023",
+            "DOC_UG_SAM",
+            "Standard Area Measurement",
+            "Standard Area Measurements",
+            "Documents",
+            "User Guidance",
+            "User Guidances",
+            "User Guide",
+            "SAM",
+            "DOC_UG"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from 20 | Coverage: Boundaries: area"
+        },
+        {
+          "title": "OGP Customer Communication regarding the ONSPD and NSPL",
+          "description": "<p>This Word document contains the updates to the field names in the ONS Postcode Directory and the National Statistics Postcode Lookup to the standard field names used in geospatial.</p>",
+          "id": "c8f0493515054dd1afc996ce23e696e7",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": null,
+            "update_frequency": null,
+            "currency_date": null,
+            "confidence": "none",
+            "extracted_from": []
+          },
+          "spatial_text": "Address/postcode data | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "OGP Customer Communication regarding the ONSPD and NSPL",
+              "format": "Microsoft Word",
+              "type": "Microsoft Word",
+              "description": "Documentation and guidance for ONS Postcode Directory (36KB). Contains technical information, methodology, and usage instructions.",
+              "service_type": "Microsoft Word",
+              "rel": "main",
+              "size": 37339,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document/items/c8f0493515054dd1afc996ce23e696e7",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document",
+              "title": "Document",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Document",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 37339,
+          "last_modified": "2025-09-09 11:07:27",
+          "created": "2025-09-09 11:02:28",
+          "categories": [
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data",
+            "/Categories/Documents/User Guides"
+          ],
+          "keywords": [
+            "LATEST",
+            "Latest_Documents",
+            "2025",
+            "ONSPD",
+            "NSPL"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Coverage: Address/postcode data"
+        },
+        {
+          "title": "Standard Area Measurements (2022) User Guide",
+          "description": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Standard Area Measurements (2022) User Guide. It provides information regarding the Standard Area Measurements (SAM) products including: types of measurement; data tolerance, accuracy and currency; guidance on the use of measurements for statistical purposes; and conditions of use.&nbsp; (File Size -&nbsp; 408 KB)</span></p>",
+          "id": "24bea68a179140b0af755dddee4370fb",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "medium",
+            "extracted_from": [
+              "year: 20"
+            ]
+          },
+          "spatial_text": "Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "Standard Area Measurements (2022) User Guide",
+              "format": "Microsoft Word",
+              "type": "Microsoft Word",
+              "description": "Documentation and guidance for user documentation (408KB). Contains technical information, methodology, and usage instructions.",
+              "service_type": "Microsoft Word",
+              "rel": "main",
+              "size": 418086,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document/items/24bea68a179140b0af755dddee4370fb",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document",
+              "title": "Document",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Document",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 418086,
+          "last_modified": "2025-09-11 10:25:51",
+          "created": "2025-09-11 10:17:02",
+          "categories": [
+            "/Categories/ONS Geography Open Data",
+            "/Categories/Documents/User Guides"
+          ],
+          "keywords": [
+            "2022",
+            "DOC_UG_SAM",
+            "Standard Area Measurement",
+            "Standard Area Measurements",
+            "Documents",
+            "User Guidance",
+            "User Guidances",
+            "User Guide",
+            "SAM",
+            "DOC_UG",
+            "DEC_2022"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from 20 | Coverage: Boundaries: area"
+        },
+        {
+          "title": "Standard Area Measurements (2025) User Guide",
+          "description": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Standard Area Measurements (2025) User Guide. It provides information regarding the Standard Area Measurements (SAM) products including: types of measurement; data tolerance, accuracy and currency; guidance on the use of measurements for statistical purposes; and conditions of use.&nbsp; (File Size -&nbsp; 408 KB)</span></p>",
+          "id": "9a894055e55b44ba899bd2aad4ff454b",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "medium",
+            "extracted_from": [
+              "year: 20"
+            ]
+          },
+          "spatial_text": "Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": null,
+              "title": "Standard Area Measurements (2025) User Guide",
+              "format": "Microsoft Word",
+              "type": "Microsoft Word",
+              "description": "Documentation and guidance for user documentation (408KB). Contains technical information, methodology, and usage instructions.",
+              "service_type": "Microsoft Word",
+              "rel": "main",
+              "size": 417674,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document/items/9a894055e55b44ba899bd2aad4ff454b",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/document",
+              "title": "Document",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "Document",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 417674,
+          "last_modified": "2025-09-22 15:45:35",
+          "created": "2025-09-22 15:38:19",
+          "categories": [
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data",
+            "/Categories/Documents/User Guides"
+          ],
+          "keywords": [
+            "DOC_UG_SAM",
+            "Standard Area Measurement",
+            "Standard Area Measurements",
+            "Documents",
+            "User Guidance",
+            "User Guidances",
+            "User Guide",
+            "SAM_DOC_UG",
+            "Latest_Documents",
+            "2025",
+            "JAN_2025"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from 20 | Coverage: Boundaries: area"
+        }
+      ],
+      "message": "Success: 100 datasets found (351 total available)",
+      "enhanced_processing": true
+    },
+    "appAndMap": {
+      "success": true,
+      "dataset_count": 52,
+      "format_analysis": {
+        "WFS": 5,
+        "Web Mapping Application": 17,
+        "Map Service": 6,
+        "Web Map": 24
+      },
+      "enhanced_metadata": [
+        {
+          "title": "Middle layer Super Output Areas (December 2021) Boundaries EW BFE (V8) and Rural Urban Classification",
+          "description": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Middle layer Super Output Areas (December 2021)\nBoundaries EW BFE (V8) and Rural Urban classification data 2021.</span></b></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>This file contains the digital vector boundaries for Middle layer Super\nOutput Areas in England and Wales, as at 21 March 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>It is joined to the Rural Urban Classification data 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>The Rural-Urban Classification is a Government Statistical Service\nproduct developed by the Office for National Statistics; the Department for\nEnvironment, Food and Rural Affairs; and the Welsh Assembly Government.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Source: Office for National Statistics licensed under the Open\nGovernment Licence v.3.0.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains OS data \u00a9 Crown copyright 2025</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Links below to FAQ, Methodology and User Guide for Rural Urban classification</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>FAQ\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Methodology\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>User Guide\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about</span></a></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>The boundaries available are: (BFE) Full resolution - extent of the\nrealm (usually this is the Mean Low Water mark but in some cases boundaries\nextend beyond this to include off shore islands).</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains both Ordnance Survey and ONS Intellectual Property Rights.</span></p>\n\n<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; color:black; background:white;'>File size: 251 MB</span></p><p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; color:black; background:white;'></span></p><p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Version amendments (V7) 14th July 2023: Additional Long/Lat/BNG_E/BNG_N\ncoordinates added. Overlapping intersection repair maintenance. (V8) 8th July\n2024: NMW column added to attribute table.</span></p>\n\n<br /><div><div>REST URL of Feature Access Service \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/MSOA_2021_EW_BFE_V8_RUC/FeatureServer' target='_blank' rel='nofollow ugc noopener noreferrer'> https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/MSOA_2021_EW_BFE_V8_RUC/FeatureServer</a><div><br /><div><div>REST URL of WFS Server \u2013 <a href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V8_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities' target='_blank' rel='nofollow ugc noopener noreferrer'>https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V8_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities</a></div></div>\n\n<br /><div><div>REST URL of MapServer \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_(December_2021)_Boundaries_EW_BFE_(V8)_and_RUC/MapServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_(December_2021)_Boundaries_EW_BFE_(V8)_and_RUC/MapServer</a></div></div></div></div></div>",
+          "id": "0ccf40f9d3184fd8a0ce00c887e07ee1",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20"
+            ]
+          },
+          "spatial_text": "England, Uk, Wales | Boundaries: areas, boundaries | Bounds: 49.9\u00b0N-56.0\u00b0N, -6.0\u00b0W-2.0\u00b0W",
+          "geometry": "MULTIPOLYGON (((-6 56, 2 56, 2 49.9, -6 49.9, -6 56)))",
+          "distributions": [
+            {
+              "url": "https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V8_and_RUC/WFSServer",
+              "title": "Middle layer Super Output Areas (December 2021) Boundaries EW BFE (V8) and Rural Urban Classification",
+              "format": "WFS",
+              "type": "WFS",
+              "description": "Web Feature Service delivering middle layer super output areas for specified geographic areas (2021). Provides standards-based access to geographic features and attributes.",
+              "service_type": "WFS",
+              "rel": "main",
+              "size": 278388736,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap/items/0ccf40f9d3184fd8a0ce00c887e07ee1",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap",
+              "title": "App and Map",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "App and Map",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 278388736,
+          "last_modified": "2025-08-11 09:24:47",
+          "created": "2025-04-04 14:50:55",
+          "categories": [],
+          "keywords": [
+            "MSOA",
+            "Middle layer Super Output Area",
+            "2021",
+            "RUC",
+            "Rural Urban classification",
+            "Boundaries",
+            "Census Related Boundaries",
+            "2025",
+            "with data"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from December 20 | Coverage: England, Uk, Wales, Boundaries: areas, boundaries | Size: 265.5MB"
+        },
+        {
+          "title": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+          "description": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b><b><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; color:black; background-image:initial; background-position:initial; background-size:initial; background-repeat:initial; background-attachment:initial; background-origin:initial; background-clip:initial;'>and\nRural Urban classification data 2021.</span></b></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>This file contains the digital vector boundaries for Local Authority\nDistricts in England and Wales, as at December 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>It is joined to the Rural Urban Classification data 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>The Rural-Urban Classification is a Government Statistical Service\nproduct developed by the Office for National Statistics; the Department for\nEnvironment, Food and Rural Affairs; and the Welsh Assembly Government.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Source: Office for National Statistics licensed under the Open\nGovernment Licence v.3.0.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains OS data \u00a9 Crown copyright 2025</span></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>Links below to FAQ, Methodology and User Guide\u00a0</span><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>for\nRural Urban classification</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>FAQ\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Methodology\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>User Guide\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about</span></a></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>The boundaries available are:\u00a0(BFE) Full resolution - extent of the\nrealm (usually this is the Mean Low Water mark but in some cases boundaries\nextend beyond this to include off shore islands).</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains both Ordnance Survey and ONS Intellectual Property Rights.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>File size: 35MB</span></p><p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'></span></p>\n\n<br /><div><div>REST URL of Feature Access Service \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2021_EW_BFE_RUC/FeatureServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2021_EW_BFE_RUC/FeatureServer</a></div></div>\n<br /><div><div>REST URL of WFS Server \u2013 <a href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2021_Boundaries_EW_BFE_and_RUC/WFSServer?service=wfs&request=getcapabilities' target='_blank' rel='nofollow ugc noopener noreferrer'> https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2021_Boundaries_EW_BFE_and_RUC/WFSServer?service=wfs&request=getcapabilities </a></div></div>\n<br /><div><div>REST URL of MapServer \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_(December_2021)_Boundaries_EW_BFE_and_Rural_Urban_classification/MapServer' target='_blank' rel='nofollow ugc noopener noreferrer'> https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_(December_2021)_Boundaries_EW_BFE_and_Rural_Urban_classification/MapServer </a></div></div>\n",
+          "id": "593218bcc9d1478fa054d2a650aa360f",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20",
+              "as at: December 20"
+            ]
+          },
+          "spatial_text": "England, Uk, Wales | Administrative: local authority | Boundaries: boundaries | Bounds: 49.9\u00b0N-56.0\u00b0N, -6.0\u00b0W-1.0\u00b0W",
+          "geometry": "MULTIPOLYGON (((-6 56, 1 56, 1 49.9, -6 49.9, -6 56)))",
+          "distributions": [
+            {
+              "url": "https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2021_Boundaries_EW_BFE_and_RUC/WFSServer",
+              "title": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+              "format": "WFS",
+              "type": "WFS",
+              "description": "Web Feature Service delivering local authority districts for specified geographic areas (2021). Provides standards-based access to geographic features and attributes.",
+              "service_type": "WFS",
+              "rel": "main",
+              "size": 38232064,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap/items/593218bcc9d1478fa054d2a650aa360f",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap",
+              "title": "App and Map",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "App and Map",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 38232064,
+          "last_modified": "2025-08-11 09:24:47",
+          "created": "2025-04-04 16:27:43",
+          "categories": [],
+          "keywords": [
+            "LAD",
+            "Local Authority District",
+            "2021",
+            "RUC",
+            "Rural Urban classification",
+            "Boundaries",
+            "Census Related Boundaries",
+            "2025",
+            "with data"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at December 20 | Coverage: England, Uk, Wales, Administrative: local authority | Size: 36.5MB"
+        },
+        {
+          "title": "Output Areas (December 2021) Boundaries EW BFE (V9) and Rural Urban Classification",
+          "description": "<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; background-color:rgb(255, 255, 255);'><b><font color='#000000'>Output Areas (December 2021) Boundaries EW BFE\n(V9)\u00a0and Rural Urban classification data 2021.\u00a0</font></b></span></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>This file contains the digital vector boundaries for Output Areas in\nEngland and Wales 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>It is joined to the Rural Urban Classification data 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>The Rural-Urban Classification is a Government Statistical Service\nproduct developed by the Office for National Statistics; the Department for\nEnvironment, Food and Rural Affairs; and the Welsh Assembly Government.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Source: Office for National Statistics licensed under the Open\nGovernment Licence v.3.0.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains OS data \u00a9 Crown copyright 2025</span></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>Links below to FAQ, Methodology and User Guide for Rural Urban\nclassification</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>FAQ\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Methodology\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>User Guide\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about</span></a></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>The boundaries available are: (BFE) Full resolution - extent of the\nrealm (usually this is the Mean Low Water mark but in some cases boundaries\nextend beyond this to include off shore islands)</span></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>Contains both Ordnance Survey and ONS Intellectual Property Rights.</span></p>\n\n<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; color:black; background-image:initial; background-position:initial; background-size:initial; background-repeat:initial; background-attachment:initial; background-origin:initial; background-clip:initial;'>File size: 1207 MB</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Version amendment 14th July 2023: Additional Long/Lat/BNG_E/BNG_N\ncoordinates and LSOA NM/CDs added. Overlapping intersection repair maintenance.</span></p>\n\n\n<br /><div><div>REST URL of Feature Access Service \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_2021_EW_BFE_V9_RUC/FeatureServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_2021_EW_BFE_V9_RUC/FeatureServer</a><div>\n\n<br /><div><div>REST URL of WFS Server \u2013 <a href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Output_Areas_December_2021_Boundaries_EW_BFE_V9_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities' target='_blank' rel='nofollow ugc noopener noreferrer'>https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Output_Areas_December_2021_Boundaries_EW_BFE_V9_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities</a></div></div></div>\n\n\n<br /><div><div>REST URL of MapServer \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_(December_2021)_Boundaries_EW_BFE_(V9)_and_RUC/MapServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_(December_2021)_Boundaries_EW_BFE_(V9)_and_RUC/MapServer</a></div></div></div></div>",
+          "id": "26f63e5ca23649b4ae73882ebf8f32b6",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20"
+            ]
+          },
+          "spatial_text": "England, Uk, Wales | Boundaries: areas, boundaries | Bounds: 49.9\u00b0N-56.0\u00b0N, -6.0\u00b0W-2.0\u00b0W",
+          "geometry": "MULTIPOLYGON (((-6 56, 2 56, 2 49.9, -6 49.9, -6 56)))",
+          "distributions": [
+            {
+              "url": "https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Output_Areas_December_2021_Boundaries_EW_BFE_V9_and_RUC/WFSServer",
+              "title": "Output Areas (December 2021) Boundaries EW BFE (V9) and Rural Urban Classification",
+              "format": "WFS",
+              "type": "WFS",
+              "description": "Web Feature Service delivering rural-urban classification for specified geographic areas (2021). Provides standards-based access to geographic features and attributes.",
+              "service_type": "WFS",
+              "rel": "main",
+              "size": 1480515584,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap/items/26f63e5ca23649b4ae73882ebf8f32b6",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap",
+              "title": "App and Map",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "App and Map",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 1480515584,
+          "last_modified": "2025-08-11 09:24:46",
+          "created": "2025-04-04 12:42:10",
+          "categories": [],
+          "keywords": [
+            "RUC",
+            "Rural Urban classification",
+            "OA",
+            "Output Area",
+            "2021",
+            "Boundaries",
+            "Census Related Boundaries",
+            "2025",
+            "with data"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from December 20 | Coverage: England, Uk, Wales, Boundaries: areas, boundaries | Size: 1411.9MB"
+        },
+        {
+          "title": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+          "description": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural Urban classification data 2021.</span></b></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>This file contains the digital vector boundaries for Local Authority\nDistricts, in England and Wales, as at December 2024.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>It is joined to the Rural Urban Classification data 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>The Rural-Urban Classification is a Government Statistical Service\nproduct developed by the Office for National Statistics; the Department for\nEnvironment, Food and Rural Affairs; and the Welsh Assembly Government.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Source: Office for National Statistics licensed under the Open\nGovernment Licence v.3.0.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains OS data \u00a9 Crown copyright 2025</span></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>Links below to FAQ, Methodology and User Guide\u00a0</span><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>for\nRural Urban classification</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>FAQ\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Methodology\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>User Guide\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about</span></a></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>The boundaries available are: (BFE) Full resolution - extent of the\nrealm (usually this is the Mean Low Water mark but in some cases boundaries\nextend beyond this to include off shore islands).</span></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>Contains both Ordnance Survey and ONS Intellectual Property Rights.</span></p>\n\n<p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>File size: 13MB</span></p>\n\n<br /><div><div>REST URL of Feature Access Service \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2024_EW_BFE_RUC/FeatureServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2024_EW_BFE_RUC/FeatureServer</a></div></div>\n\n<br /><div><div>REST URL of WFS Server \u2013 <a href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2024_Boundaries_EW_BFE_and_RUC/WFSServer?service=wfs&request=getcapabilities' target='_blank' rel='nofollow ugc noopener noreferrer'>https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2024_Boundaries_EW_BFE_and_RUC/WFSServer?service=wfs&request=getcapabilities</a></div></div>\n<br /><div><div>REST URL of MapServer \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_(December_2024)_Boundaries_EW_BFE_and_Rural_Urban_classification/MapServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_(December_2024)_Boundaries_EW_BFE_and_Rural_Urban_classification/MapServer</a></div></div>\n\n",
+          "id": "608bfeeca54f4721b583b560f6ac4210",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20",
+              "as at: December 20"
+            ]
+          },
+          "spatial_text": "England, Uk, Wales | Administrative: local authority | Boundaries: boundaries | Bounds: 49.9\u00b0N-56.0\u00b0N, -6.0\u00b0W-2.0\u00b0W",
+          "geometry": "MULTIPOLYGON (((-6 56, 2 56, 2 49.9, -6 49.9, -6 56)))",
+          "distributions": [
+            {
+              "url": "https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_2024_Boundaries_EW_BFE_and_RUC/WFSServer",
+              "title": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+              "format": "WFS",
+              "type": "WFS",
+              "description": "Web Feature Service delivering rural-urban classification for specified geographic areas (2024). Provides standards-based access to geographic features and attributes.",
+              "service_type": "WFS",
+              "rel": "main",
+              "size": 97099776,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap/items/608bfeeca54f4721b583b560f6ac4210",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap",
+              "title": "App and Map",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "App and Map",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 97099776,
+          "last_modified": "2025-08-11 09:24:48",
+          "created": "2025-04-04 16:44:24",
+          "categories": [],
+          "keywords": [
+            "RUC",
+            "Rural Urban classification",
+            "2024",
+            "Boundaries",
+            "Census Related Boundaries",
+            "2025",
+            "LAD",
+            "Local Authority District",
+            "with data"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at December 20 | Coverage: England, Uk, Wales, Administrative: local authority | Size: 92.6MB"
+        },
+        {
+          "title": "Lower layer Super Output Areas (December 2021) Boundaries EW BFE (V10) and Rural Urban Classification",
+          "description": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Lower layer Super Output Areas (December 2021)\nBoundaries EW BFE (V10) and Rural Urban classification data 2021.</span></b></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>This file contains the digital vector boundaries for Lower layer Super\nOutput Areas in England and Wales, as at 21 March 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>It is joined to the Rural Urban Classification data 2021.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>The Rural-Urban Classification is a Government Statistical Service\nproduct developed by the Office for National Statistics; the Department for\nEnvironment, Food and Rural Affairs; and the Welsh Assembly Government.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Source: Office for National Statistics licensed under the Open\nGovernment Licence v.3.0.</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains OS data \u00a9 Crown copyright 2025</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Links below to FAQ, Methodology and User Guide for Rural Urban\nclassification</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>FAQ\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/f359d48424664a1584dca319f3dac97f/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Methodology\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/833a35f2a1ec49d98466b679ae0a0646/about</span></a></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>User Guide\u00a0</span><a href='https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about' rel='nofollow ugc'><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; background:white;'>https://geoportal.statistics.gov.uk/documents/c8e8e6db38e04cb8937569d74bce277a/about</span></a></p><p><span style='color:black; font-family:Arial, sans-serif; font-size:12pt;'>The boundaries available are: (BFE) Full resolution - extent of the\nrealm (usually this is the Mean Low Water mark but in some cases boundaries\nextend beyond this to include off shore islands).</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Contains both Ordnance Survey and ONS Intellectual Property Rights.</span></p><p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; color:black; background-image:initial; background-position:initial; background-size:initial; background-repeat:initial; background-attachment:initial; background-origin:initial; background-clip:initial;'>File size: 536 MB</span></p>\n\n<p><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Version amendments (V9) 14th July 2023: Additional Long/Lat/BNG_E/BNG_N\ncoordinates added. Overlapping intersection repair maintenance. (V10) 8th July\n2024: NMW column added to attribute table.</span></p>\n\n<br /><div><div>REST URL of Feature Access Service \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LSOA_2021_EW_BFE_V10_RUC/FeatureServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LSOA_2021_EW_BFE_V10_RUC/FeatureServer</a><div>\n\n<br /><div><div>REST URL of WFS Server \u2013 <a href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Lower_layer_Super_Output_Areas_December_2021__Boundaries_EW_BFE_V10_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities' target='_blank' rel='nofollow ugc noopener noreferrer'>https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Lower_layer_Super_Output_Areas_December_2021__Boundaries_EW_BFE_V10_and_RUC/WFSServer?service=wfs&amp;request=getcapabilities</a></div></div></div>\n\n<br /><div><div>REST URL of MapServer \u2013 <a href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_(December_2021)_Boundaries_EW_BFE_(V10)_and_RUC/MapServer' target='_blank' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_(December_2021)_Boundaries_EW_BFE_(V10)_and_RUC/MapServer</a></div></div></div></div>",
+          "id": "55444bc1a62449ef88efb1e0829183fc",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20"
+            ]
+          },
+          "spatial_text": "England, Uk, Wales | Boundaries: areas, boundaries | Bounds: 49.9\u00b0N-56.0\u00b0N, -6.0\u00b0W-2.0\u00b0W",
+          "geometry": "MULTIPOLYGON (((-6 56, 2 56, 2 49.9, -6 49.9, -6 56)))",
+          "distributions": [
+            {
+              "url": "https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Lower_layer_Super_Output_Areas_December_2021__Boundaries_EW_BFE_V10_and_RUC/WFSServer",
+              "title": "Lower layer Super Output Areas (December 2021) Boundaries EW BFE (V10) and Rural Urban Classification",
+              "format": "WFS",
+              "type": "WFS",
+              "description": "Web Feature Service delivering rural-urban classification for specified geographic areas (2021). Provides standards-based access to geographic features and attributes.",
+              "service_type": "WFS",
+              "rel": "main",
+              "size": 596115456,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap/items/55444bc1a62449ef88efb1e0829183fc",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/appAndMap",
+              "title": "App and Map",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "App and Map",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 596115456,
+          "last_modified": "2025-08-11 09:24:46",
+          "created": "2025-04-04 14:16:43",
+          "categories": [],
+          "keywords": [
+            "RUC",
+            "Rural Urban classification",
+            "LSOA",
+            "2021",
+            "Lower layer Super Output Area",
+            "Boundaries",
+            "Census Related Boundaries",
+            "2025",
+            "with data"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from December 20 | Coverage: England, Uk, Wales, Boundaries: areas, boundaries | Size: 568.5MB"
+        }
+      ],
+      "message": "Success: 52 datasets found (52 total available)",
+      "enhanced_processing": true
+    },
+    "all": {
+      "success": true,
+      "dataset_count": 100,
+      "format_analysis": {
+        "Feature Service": 59,
+        "Microsoft Word": 5,
+        "CSV Collection": 30,
+        "Web Mapping Application": 2,
+        "PDF": 4
+      },
+      "enhanced_metadata": [
+        {
+          "title": "National Parks (December 2022) Boundaries GB BGC (V3) ",
+          "description": "<p>This file contains the digital vector boundaries for National Parks, in Great Britain, as at December 2022.</p><p>The boundaries available are: (BGC) Generalised (20m) - clipped to the coastline (Mean High Water mark).</p><p>&nbsp;</p><p>Some name changes have taken place -</p><p>S21000002 Loch Lomond and Trossachs to&nbsp;<strong>Loch Lomond and The Trossachs</strong></p><p>W18000001 Brecon Beacons to&nbsp;<strong>Bannau Brycheiniog</strong></p><p>W18000002 Change in Welsh names to&nbsp;<strong>Arfordir Sir Benfro</strong></p><p>W18000003 Snowdonia to&nbsp;<strong>Eryri</strong></p><p>&nbsp;</p><p>Version 3: Minor sliver corrections to Lake District only</p><p>&nbsp;</p><p>Contains both Ordnance Survey and ONS Intellectual Property Rights.<br />&nbsp;</p><div><div>REST URL of Feature Access Service \u2013 <a target='_blank' href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer</a></div><div>&nbsp;</div><div><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>&nbsp;REST URL of WFS Server \u2013 </span></span><a style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(0, 97, 155); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/National_Parks_(December_2022)_Boundaries_GB_BGC_(V3)_/WFSServer?request=getcapabilities&amp;service=wfs' rel='nofollow ugc noopener noreferrer'>https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/National_Parks_(December_2022)_Boundaries_GB_BGC_(V3)_/WFSServer?request=getcapabilities&amp;service=wfs</a></div><div>&nbsp;</div><div><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>REST URL of MapServer \u2013 </span></span><a style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(0, 97, 155); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_(December_2022)_Boundaries_GB_BGC_(V3)_/MapServer' rel='nofollow ugc noopener noreferrer'>https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_(December_2022)_Boundaries_GB_BGC_(V3)_/MapServer</a></div></div>",
+          "id": "8cfb728e1d6f4f58b0e764de8a4ebc47",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at December 20",
+            "update_frequency": null,
+            "currency_date": "0020-12-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: December 20",
+              "as at: December 20"
+            ]
+          },
+          "spatial_text": "Gb, Great Britain | Administrative: district | Boundaries: boundaries | Bounds: 50.4\u00b0N-57.4\u00b0N, -5.8\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-5.838942900370858 57.420392502683335, 2.1959438962573916 57.420392502683335, 2.1959438962573916 50.35251785143972, -5.838942900370858 50.35251785143972, -5.838942900370858 57.420392502683335)))",
+          "distributions": [
+            {
+              "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer",
+              "title": "National Parks (December 2022) Boundaries GB BGC (V3) ",
+              "format": "Feature Service",
+              "type": "Feature Service",
+              "description": "Interactive geospatial service providing geographic data for Great Britain (2022). Supports spatial queries and data visualization with programmatic access.",
+              "service_type": "Feature Service",
+              "rel": "main",
+              "size": 688128,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all/items/8cfb728e1d6f4f58b0e764de8a4ebc47",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all",
+              "title": "All",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "All",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 688128,
+          "last_modified": "2025-09-24 17:08:46",
+          "created": "2025-09-24 15:58:49",
+          "categories": [
+            "/Categories/Boundaries - Other/2022",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Boundaries",
+            "Other Boundaries",
+            "BDY_OTH",
+            "National Parks",
+            "BDY_NPARK",
+            "Great Britain",
+            "GB",
+            "2022",
+            "DEC_2022"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at December 20 | Coverage: Gb, Great Britain, Administrative: district"
+        },
+        {
+          "title": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+          "description": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other area geographies. It also links postcodes to 2001 Census Output Areas (OA) and Super Output Areas (SOA) for England and Wales, 2001 Census OAs and SOAs for Northern Ireland and 2001 Census OAs and Data Zones (DZ) for Scotland. It also contains 2021 Census OAs and SOAs for England, Wales and Northern Ireland and 2022 Census OAs DZs and Intermediate Zones (IZ) for Scotland. It helps support the production of area-based statistics from postcoded data. The ONSPD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSPD is issued quarterly. (File size - 2.31 GB) Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights.</p>",
+          "id": "cfd03a224ae24db483f89051c35dac29",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "as at August 20",
+            "update_frequency": "quarterly",
+            "currency_date": "0020-08-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: August 20",
+              "frequency: quarterly",
+              "as at: August 20"
+            ]
+          },
+          "spatial_text": "England, Gb, Northern Ireland, Scotland, Uk, United Kingdom, Wales | Boundaries: area, areas, electoral, geography | Address/postcode data | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_AUG_2025_UK/FeatureServer",
+              "title": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+              "format": "Feature Service",
+              "type": "Feature Service",
+              "description": "Interactive geospatial service providing postcode data for United Kingdom (2025). Supports spatial queries and data visualization with programmatic access.",
+              "service_type": "Feature Service",
+              "rel": "main",
+              "size": 942080,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all/items/cfd03a224ae24db483f89051c35dac29",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all",
+              "title": "All",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "All",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 942080,
+          "last_modified": "2025-09-23 21:38:34",
+          "created": "2025-09-18 10:48:56",
+          "categories": [
+            "/Categories/Postcode Products/ONS Postcode Directory",
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Postcode Products",
+            "Postcode",
+            "Postcodes",
+            "United Kingdom",
+            "ONSPD",
+            "ONS Postcode Directory",
+            "2025",
+            "PRD_ONSPD",
+            "AUG_2025",
+            "Hosted Table"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from as at August 20 | Coverage: England, Gb, Northern Ireland, Scotland, Uk, United Kingdom, Wales, Boundaries: area, areas, electoral, geography"
+        },
+        {
+          "title": "Rural Urban Classification (2021) of Westminster Parliamentary Constituencies (2024) in EW",
+          "description": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>The 2021 RUC is a statistical classification to provide a consistent and standardised method for classifying geographies as rural or urban. This is based on address density, physical settlement form, population size, and Relative Access to Major towns and cities (populations of over 75,000 people). The classification is produced by the Office for National Statistics (ONS) with advice from the Department for Environment, Food and Rural Affairs (Defra), the Welsh Government and colleagues from the Government Geography Profession (GGP).</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>This is 2021 rural-urban classification (RUC) of 2024 Westminster Parliamentary Constituencies (WPC) in England and Wales. This means that the 2021 Local Authority Districts (LAD) RUC methodology has been applied to the 2024 WPC boundaries. &nbsp;LAD classifications are divided into four categories based on their populations:</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>1.&nbsp; Majority Rural:&nbsp; had at least 50% of their population residing in Rural OAs</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>2.&nbsp; Intermediate Rural:&nbsp; 35-50% rural population</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>3.&nbsp;&nbsp;Intermediate Urban: 20-35% rural population</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>4.&nbsp;&nbsp;&nbsp;Urban: 20% or less of the population lived in rural OAs.</span></p><p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Each 2024 WPC category is split into one of two Relative Access categories, using the same data as the 2021 Output Area RUC. If more than 50% of a WPC population lives in \u2018Nearer a major town or city\u2019 OAs, it is deemed \u2018nearer a major town or city\u2019; otherwise, it is classified as \u2018further from a major town or city\u2019.</span></p>",
+          "id": "a7037f46c03b4e64b5774acc0607de06",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "medium",
+            "extracted_from": [
+              "year: 20"
+            ]
+          },
+          "spatial_text": "England, Wales | Administrative: city, local authority | Parliamentary constituencies | Boundaries: area, boundaries, geography | Address/postcode data | Bounds: 0.0\u00b0N-0.0\u00b0N, 0.0\u00b0W-0.0\u00b0W",
+          "geometry": "MULTIPOLYGON EMPTY",
+          "distributions": [
+            {
+              "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/250606_Westminster_Parlimentary_constituencies_2024_EW/FeatureServer",
+              "title": "Rural Urban Classification (2021) of Westminster Parliamentary Constituencies (2024) in EW",
+              "format": "Feature Service",
+              "type": "Feature Service",
+              "description": "Interactive geospatial service providing rural-urban classification for specified geographic areas (2021). Supports spatial queries and data visualization with programmatic access.",
+              "service_type": "Feature Service",
+              "rel": "main",
+              "size": 229376,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all/items/a7037f46c03b4e64b5774acc0607de06",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all",
+              "title": "All",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "All",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 229376,
+          "last_modified": "2025-09-23 14:16:58",
+          "created": "2025-09-19 10:19:14",
+          "categories": [
+            "/Categories/Products/Rural-Urban Classification",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Other Products",
+            "RUC",
+            "Rural Urban Classification",
+            "Latest_Products",
+            "PRD_RUC",
+            "PRD_RUC_PCON",
+            "Westminster Parliamentary Constituencies",
+            "2024"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from 20 | Coverage: England, Wales, Administrative: city, local authority"
+        },
+        {
+          "title": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+          "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:medium;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This CSV file contains the Standard Area Measurements (SAM) for the Local Administrative Units level 1 in the United Kingdom as at 1st January 2025. All measurements provided are \u2018flat\u2019 as they do not take into account variations in relief e.g. mountains and valleys. Measurements are given in&nbsp;hectares (10,000 square metres) to 2 decimal places. Four types of measurements are included: total extent (AREAEHECT), area to mean high water (coastline) (AREACHECT), area of inland water (AREAIHECT) and area to mean high water excluding area of inland water (land area) (AREALHECT).&nbsp;</span></span></p>",
+          "id": "75fcb15f68364890ac6fcff2a57a0352",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "January 20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: January 20"
+            ]
+          },
+          "spatial_text": "Uk, United Kingdom | Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Standard_Area_Measurements_for_Local_Administrative_Units_(Level_1)_(January_2025)_in_UK/FeatureServer",
+              "title": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+              "format": "Feature Service",
+              "type": "Feature Service",
+              "description": "Interactive geospatial service providing geographic data for United Kingdom (2025). Supports spatial queries and data visualization with programmatic access.",
+              "service_type": "Feature Service",
+              "rel": "main",
+              "size": 57344,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all/items/75fcb15f68364890ac6fcff2a57a0352",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all",
+              "title": "All",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "All",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 57344,
+          "last_modified": "2025-09-22 15:48:32",
+          "created": "2025-09-22 12:35:05",
+          "categories": [
+            "/Categories/Products/Standard Area Measurements",
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "Standard Area Measurements",
+            "SAM",
+            "PRD_SAM",
+            "Standard Area Measurement",
+            "Other Products",
+            "Latest_Products",
+            "PRD_SAM_OECD",
+            "2025",
+            "JAN_2025",
+            "United Kingdom",
+            "UK",
+            "LATEST",
+            "PRD_SAM_EUR"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from January 20 | Coverage: Uk, United Kingdom, Boundaries: area"
+        },
+        {
+          "title": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+          "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:medium;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This CSV file contains the Standard Area Measurements (SAM) for the International Territorial Level 3 in the United Kingdom as at 1st January 2025. All measurements provided are \u2018flat\u2019 as they do not take into account variations in relief e.g. mountains and valleys. Measurements are given in&nbsp;hectares (10,000 square metres) to 2 decimal places. Four types of measurements are included: total extent (AREAEHECT), area to mean high water (coastline) (AREACHECT), area of inland water (AREAIHECT) and area to mean high water excluding area of inland water (land area) (AREALHECT).&nbsp;</span></span></p>",
+          "id": "35707ddf46d24cd2b76bc11ead7b5d3f",
+          "temporal_coverage": {
+            "temporal_start": null,
+            "temporal_end": null,
+            "temporal_text": "January 20",
+            "update_frequency": null,
+            "currency_date": "0020-01-01",
+            "confidence": "high",
+            "extracted_from": [
+              "month-year: January 20"
+            ]
+          },
+          "spatial_text": "Uk, United Kingdom | Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+          "geometry": "MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+          "distributions": [
+            {
+              "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Standard_Area_Measurements_for_International_Territorial_Level_3_(January_2025)_in_the_UK/FeatureServer",
+              "title": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+              "format": "Feature Service",
+              "type": "Feature Service",
+              "description": "Interactive geospatial service providing geographic data for United Kingdom (2025). Supports spatial queries and data visualization with programmatic access.",
+              "service_type": "Feature Service",
+              "rel": "main",
+              "size": 49152,
+              "access": "public"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all/items/35707ddf46d24cd2b76bc11ead7b5d3f",
+              "title": "This document as GeoJSON",
+              "format": "GeoJSON",
+              "type": "application/geo+json",
+              "description": "This document as GeoJSON",
+              "rel": "self",
+              "service_type": "API Item"
+            },
+            {
+              "url": "https://geoportal.statistics.gov.uk/api/search/v1/collections/all",
+              "title": "All",
+              "format": "JSON",
+              "type": "application/json",
+              "description": "All",
+              "rel": "collection",
+              "service_type": "Web Resource"
+            }
+          ],
+          "contact_organization": "Office for National Statistics",
+          "owner": "ONSGeography_data",
+          "file_size": 49152,
+          "last_modified": "2025-09-22 15:48:17",
+          "created": "2025-09-22 14:19:14",
+          "categories": [
+            "/Categories/Products/Standard Area Measurements",
+            "/Categories/LATEST",
+            "/Categories/ONS Geography Open Data"
+          ],
+          "keywords": [
+            "2025",
+            "JAN_2025",
+            "United Kingdom",
+            "UK",
+            "LATEST",
+            "Standard Area Measurements",
+            "SAM",
+            "PRD_SAM",
+            "Standard Area Measurement",
+            "Other Products",
+            "Latest_Products",
+            "PRD_SAM_OECD",
+            "International Territorial Level  3",
+            "PRD_SAM_EUR"
+          ],
+          "license": "custom",
+          "license_url": "https://www.ons.gov.uk/methodology/geography/licences",
+          "summary": "Data from January 20 | Coverage: Uk, United Kingdom, Boundaries: area"
+        }
+      ],
+      "message": "Success: 100 datasets found (3242 total available)",
+      "enhanced_processing": true
+    }
+  },
+  "enhanced_db_assessment": {
+    "Dataset": {
+      "fields_assessed": 11,
+      "populatable_fields": 11,
+      "field_details": {
+        "title": {
+          "required": true,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:ONS Postcode Directory (November 2024) for the UK",
+            "dataset:National Statistics Postcode Lookup (August 2025) User Guide",
+            "dataset:ONS Postcode Directory (August 2025) User Guide",
+            "document:Standard Area Measurements (2024) User Guide",
+            "document:Standard Area Measurements (2023) User Guide"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        },
+        "description": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next",
+            "dataset:<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Nex",
+            "dataset:<p>This User Guide contains information about the ONSPD including: directory content; data currency;",
+            "document:<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir N",
+            "document:<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Nex"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        },
+        "summary": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:ONS Postcode Directory (November 2024) for the UK",
+            "dataset:National Statistics Postcode Lookup (August 2025) ...",
+            "dataset:ONS Postcode Directory (August 2025) User Guide",
+            "document:Standard Area Measurements (2024) User Guide",
+            "document:Standard Area Measurements (2023) User Guide"
+          ],
+          "enhancement_notes": [
+            "Generated from enhanced metadata processing"
+          ]
+        },
+        "identifier": {
+          "required": true,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:b54177d3d7264cd6ad89e74dd9c1391d",
+            "dataset:92550afb86cb49c6b18aa69434c15d15",
+            "dataset:aa9271a697ae43d2af152765af9f159d",
+            "document:2d3f3a69458b421d97ecee5eedaea9ba",
+            "document:41fa9d8c8e6b4367b3fbdf944fa13d56"
+          ],
+          "enhancement_notes": []
+        },
+        "version": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:as at November 20",
+            "dataset:August 20",
+            "dataset:August 20",
+            "document:20",
+            "document:20"
+          ],
+          "enhancement_notes": [
+            "Extracted from temporal text analysis"
+          ]
+        },
+        "created_date": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:2024-11-26 08:42:42",
+            "dataset:2025-08-20 16:52:36",
+            "dataset:2025-08-20 16:51:39",
+            "document:2025-09-09 09:48:44",
+            "document:2025-09-11 13:50:54"
+          ],
+          "enhancement_notes": []
+        },
+        "modified_date": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:2025-09-18 12:07:47",
+            "dataset:2025-09-11 17:07:05",
+            "dataset:2025-08-20 17:14:55",
+            "document:2025-09-22 15:39:43",
+            "document:2025-09-11 13:56:46"
+          ],
+          "enhancement_notes": []
+        },
+        "license_title": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:custom",
+            "dataset:custom",
+            "dataset:custom",
+            "document:custom",
+            "document:custom"
+          ],
+          "enhancement_notes": []
+        },
+        "license_url": {
+          "required": false,
+          "type": "URLField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:https://www.ons.gov.uk/methodology/geography/licences",
+            "dataset:https://www.ons.gov.uk/methodology/geography/licences",
+            "dataset:https://www.ons.gov.uk/methodology/geography/licences",
+            "document:https://www.ons.gov.uk/methodology/geography/licences",
+            "document:https://www.ons.gov.uk/methodology/geography/licences"
+          ],
+          "enhancement_notes": [
+            "Derived from license text patterns"
+          ]
+        },
+        "contact_name": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:Office for National Statistics",
+            "dataset:Office for National Statistics",
+            "dataset:Office for National Statistics",
+            "document:Office for National Statistics",
+            "document:Office for National Statistics"
+          ],
+          "enhancement_notes": [
+            "Using organization name as contact"
+          ]
+        },
+        "contact_email": {
+          "required": false,
+          "type": "EmailField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:info@ons.gov.uk",
+            "dataset:info@ons.gov.uk",
+            "dataset:info@ons.gov.uk",
+            "document:info@ons.gov.uk",
+            "document:info@ons.gov.uk"
+          ],
+          "enhancement_notes": []
+        }
+      },
+      "enhancement_applied": true,
+      "population_percentage": 100.0
+    },
+    "DatasetCoverage": {
+      "fields_assessed": 4,
+      "populatable_fields": 2,
+      "field_details": {
+        "temporal_start": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": [],
+          "enhancement_notes": []
+        },
+        "temporal_end": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": [],
+          "enhancement_notes": []
+        },
+        "spatial_text": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:England, Northern Ireland, Scotland, Uk, United Kingdom, Wales | Boundaries: area, areas, electoral,",
+            "dataset:Boundaries: areas | Address/postcode data | Bounds: 49.8\u00b0N-61.0\u00b0N, -8.5\u00b0W-2.1\u00b0W",
+            "dataset:Boundaries: areas | Address/postcode data",
+            "document:Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W",
+            "document:Boundaries: area | Bounds: 48.3\u00b0N-61.0\u00b0N, -8.7\u00b0W-2.2\u00b0W"
+          ],
+          "enhancement_notes": [
+            "Generated from geographic analysis"
+          ]
+        },
+        "geometry": {
+          "required": false,
+          "type": "MultiPolygonField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+            "dataset:MULTIPOLYGON (((-8.503897 61.037007, 2.086911 61.037007, 2.086911 49.791201, -8.503897 49.791201, -8",
+            "document:MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+            "document:MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))",
+            "document:MULTIPOLYGON (((-8.7 61, 2.2 61, 2.2 48.3, -8.7 48.3, -8.7 61)))"
+          ],
+          "enhancement_notes": [
+            "Transformed from GeoJSON to PostGIS"
+          ]
+        }
+      },
+      "enhancement_applied": true,
+      "population_percentage": 50.0
+    },
+    "DatasetEndpoint": {
+      "fields_assessed": 5,
+      "populatable_fields": 5,
+      "field_details": {
+        "url": {
+          "required": true,
+          "type": "URLField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "appAndMap:https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Middle_layer_Super_Output_Areas_Decem",
+            "appAndMap:https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Local_Authority_Districts_December_20",
+            "appAndMap:https://dservices1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/services/Output_Areas_December_2021_Boundaries",
+            "all:https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureS",
+            "all:https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_AUG_2025_UK/FeatureServer"
+          ],
+          "enhancement_notes": []
+        },
+        "format": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:CSV Collection",
+            "dataset:CSV Collection",
+            "dataset:CSV Collection",
+            "document:Microsoft Word",
+            "document:Microsoft Word"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        },
+        "type": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:CSV Collection",
+            "dataset:CSV Collection",
+            "dataset:CSV Collection",
+            "document:Microsoft Word",
+            "document:Microsoft Word"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        },
+        "title": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:ONS Postcode Directory (November 2024) for the UK",
+            "dataset:National Statistics Postcode Lookup (August 2025) User Guide",
+            "dataset:ONS Postcode Directory (August 2025) User Guide",
+            "document:Standard Area Measurements (2024) User Guide",
+            "document:Standard Area Measurements (2023) User Guide"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        },
+        "description": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": true,
+          "confidence": "high",
+          "sample_values": [
+            "dataset:Downloadable ONS Postcode Directory dataset covering specified geographic areas (2024) (227MB downlo",
+            "dataset:Downloadable user documentation dataset covering United Kingdom (2025). Provides comprehensive tabul",
+            "dataset:Downloadable user documentation dataset covering United Kingdom (2025). Provides comprehensive tabul",
+            "document:Documentation and guidance for user documentation (408KB). Contains technical information, methodolo",
+            "document:Documentation and guidance for user documentation (408KB). Contains technical information, methodolo"
+          ],
+          "enhancement_notes": [
+            "Enhanced distribution processing"
+          ]
+        }
+      },
+      "enhancement_applied": true,
+      "population_percentage": 100.0
+    }
+  },
+  "execution_time": 2.705392599105835,
+  "timestamp": "20250924_181602",
+  "enhanced_processing_enabled": true
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access granted to What's Where platform</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&family=Open+Sans:wght@400;500&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Open Sans', Arial, sans-serif;
+            background-color: #050000;
+            color: #e8e8e8;
+            line-height: 1.6;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #050000;
+            padding: 32px 24px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .logo {
+            margin-bottom: 24px;
+        }
+
+        .brand-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 2.25rem;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+            letter-spacing: -0.025em;
+        }
+
+        .main-heading {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.875rem;
+            color: #e8e8e8;
+            margin: 32px 0 24px 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .content {
+            background-color: #0a0505;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 32px;
+        }
+
+        .greeting {
+            font-size: 1.125rem;
+            margin-bottom: 24px;
+            color: #e8e8e8;
+        }
+
+        .body-text {
+            font-size: 1rem;
+            margin-bottom: 24px;
+            color: #e8e8e8;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 32px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .backup-link {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.2);
+            border-radius: 8px;
+            padding: 16px;
+            margin: 24px 0;
+            word-break: break-all;
+        }
+
+        .backup-link-text {
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+            color: #9bb1d6;
+            text-decoration: none;
+        }
+
+        .expiry-note {
+            font-size: 0.875rem;
+            color: #b88af4;
+            text-align: center;
+            margin: 24px 0;
+            font-style: italic;
+        }
+
+        .features-list {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 8px;
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .features-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.125rem;
+            color: #b88af4;
+            margin-bottom: 16px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 0.875rem;
+        }
+
+        .feature-icon {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #b88af4, #6bff25);
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid rgba(232, 232, 232, 0.1);
+            margin-top: 32px;
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+            margin: 8px 0;
+        }
+
+        .footer-link {
+            color: #6bff25;
+            text-decoration: none;
+        }
+
+        .signature {
+            margin: 24px 0;
+            color: #e8e8e8;
+        }
+
+        .team-name {
+            font-weight: 500;
+            color: #b88af4;
+        }
+
+        .inviter-info {
+            background-color: #0f0a0a;
+            border-left: 3px solid #6bff25;
+            padding: 16px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .inviter-text {
+            font-size: 0.875rem;
+            color: #9bb1d6;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <div class="logo">
+                <img src="https://www.whatswhere.com/logos/gradient-cropped.png" alt="WhatsWhere Logo" width="120" height="auto">
+            </div>
+            <h1 class="brand-title">What'sWhere</h1>
+        </div>
+
+        <h2 class="main-heading">You're invited to access What's Where</h2>
+
+        <div class="content">
+            <p class="greeting">You've been granted access to our geospatial data platform.</p>
+
+            <div class="inviter-info">
+                <p class="inviter-text">{{ .InviterName | default "Your colleague" }} has provided you with access to What's Where, our comprehensive geospatial data platform.</p>
+            </div>
+
+            <p class="body-text">What's Where provides access to geospatial data through intelligent discovery and integration tools. This platform is used by professionals across various industries for their geospatial data requirements.</p>
+
+            <div class="features-list">
+                <h3 class="features-title">Platform capabilities:</h3>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <span>Access to comprehensive geospatial datasets</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <span>Semantic search functionality</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <span>UK government data sources</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <span>OGC-compliant API endpoints</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"></div>
+                    <span>Mapping and visualisation tools</span>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <a href="{{ .ConfirmationURL }}" class="cta-button">Accept Invitation</a>
+            </div>
+
+            <p class="body-text">Or copy and paste this link into your browser:</p>
+
+            <div class="backup-link">
+                <a href="{{ .ConfirmationURL }}" class="backup-link-text">{{ .ConfirmationURL }}</a>
+            </div>
+
+            <p class="expiry-note">This invitation will expire in 7 days.</p>
+
+            <p class="body-text">If you weren't expecting this invitation or have questions, please contact our support team.</p>
+        </div>
+
+        <div class="signature">
+            <p>Best regards,<br>
+            <span class="team-name">The What's Where Team</span></p>
+        </div>
+
+        <div class="footer">
+            <p class="footer-text">This invitation was sent to {{ .Email }}</p>
+            <p class="footer-text">
+                Questions? Contact us at <a href="mailto:support@whatswhere.com" class="footer-link">support@whatswhere.com</a>
+            </p>
+            <p class="footer-text">
+                <a href="https://www.whatswhere.com" class="footer-link">www.whatswhere.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

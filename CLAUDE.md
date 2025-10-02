@@ -1,0 +1,1 @@
+- When working with documentation for packages or APIs end your commands with use context7 to ensure that the latest documentation is referenced.

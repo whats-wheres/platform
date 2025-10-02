@@ -1,0 +1,557 @@
+/* OS Downloads Component Styles */
+
+.os-modal-actions {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.os-modal-actions p {
+  margin-bottom: 0.75rem;
+  color: #374151;
+}
+
+.os-action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.os-download-all-btn {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.os-download-all-btn:hover {
+  background: #4b5563;
+}
+
+.os-download-all-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.os-download-all-files-btn {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.os-download-all-files-btn:hover:not(:disabled) {
+  background: #047857;
+}
+
+.os-download-all-files-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.os-downloads {
+  position: relative;
+}
+
+.os-download-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+  min-height: 44px;
+}
+
+.os-download-btn.mobile {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.os-download-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  box-shadow: 0 4px 8px rgba(29, 78, 216, 0.3);
+}
+
+.os-download-btn:disabled {
+  background: #6b7280;
+  cursor: not-allowed;
+}
+
+.os-error {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 8px;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* Modal Styles */
+.os-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: opacity 0.3s ease;
+}
+
+/* Mobile Bottom Sheet Overlay */
+.os-modal-overlay.mobile {
+  align-items: flex-end;
+  justify-content: stretch;
+  padding: 0;
+}
+
+.os-modal {
+  background: white;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 80vh;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  margin: 20px;
+  transition: transform 0.3s ease;
+}
+
+/* Mobile Bottom Sheet Modal */
+.os-modal.mobile {
+  width: 100%;
+  max-width: none;
+  max-height: 75vh;
+  margin: 0;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+  animation: slideUpFromBottom 0.3s ease-out;
+}
+
+/* Mobile modal header adjustments */
+.os-modal.mobile .os-modal-header {
+  padding: 20px 20px 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+/* Add drag handle for mobile bottom sheet */
+.os-modal.mobile .os-modal-header::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 4px;
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+/* Mobile modal content adjustments */
+.os-modal.mobile .os-modal-content {
+  padding: 16px 20px 20px 20px;
+  max-height: calc(75vh - 80px);
+  overflow-y: auto;
+}
+
+/* Slide up animation */
+@keyframes slideUpFromBottom {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.os-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.os-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.os-updating-text {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.os-modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 4px;
+  line-height: 1;
+}
+
+.os-modal-close:hover {
+  color: #374151;
+}
+
+.os-modal-content {
+  padding: 20px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+/* Loading Styles */
+.os-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.os-loading p {
+  margin: 16px 0 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.os-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #f3f4f6;
+  border-top: 3px solid #2563eb;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Product Styles */
+.os-product {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+.os-product h4 {
+  margin: 0 0 8px 0;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.os-description {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+}
+
+.os-version {
+  color: #9ca3af;
+  font-size: 12px;
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.os-downloads h5 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Download Item Styles */
+.os-download-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.os-download-item:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.os-download-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.os-download-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.os-filename {
+  font-weight: 600;
+  color: #111827;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.os-format, .os-area, .os-size {
+  background: #f3f4f6;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.os-format {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.os-area {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.os-size {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.os-download-file-btn {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-left: 12px;
+}
+
+.os-download-file-btn:hover {
+  background: #047857;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .os-modal {
+    width: 95%;
+    max-width: none;
+    max-height: 90vh;
+    margin: 10px;
+  }
+  
+  .os-modal-header {
+    padding: 16px 20px;
+  }
+  
+  .os-modal-header h3 {
+    font-size: 16px;
+  }
+  
+  .os-modal-content {
+    padding: 16px;
+    max-height: 70vh;
+  }
+  
+  .os-download-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px;
+  }
+  
+  .os-download-file-btn {
+    justify-self: start;
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  .os-download-meta {
+    gap: 4px;
+  }
+  
+  .os-format, .os-area, .os-size {
+    font-size: 11px;
+    padding: 1px 6px;
+  }
+}
+
+/* Dark Mode Styles */
+.os-modal.dark {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.os-modal.dark .os-modal-header {
+  background: #111827;
+  border-bottom-color: #374151;
+}
+
+/* Mobile dark mode adjustments */
+.os-modal.mobile.dark .os-modal-header::before {
+  background: #6b7280;
+}
+
+.os-modal.dark .os-modal-header h3 {
+  color: #f9fafb;
+}
+
+.os-modal.dark .os-modal-close {
+  color: #9ca3af;
+}
+
+.os-modal.dark .os-modal-close:hover {
+  color: #f3f4f6;
+}
+
+.os-modal.dark .os-product {
+  background: #374151;
+  border-color: #4b5563;
+}
+
+.os-modal.dark .os-product h4 {
+  color: #f9fafb;
+}
+
+.os-modal.dark .os-description {
+  color: #d1d5db;
+}
+
+.os-modal.dark .os-version {
+  color: #9ca3af;
+}
+
+.os-modal.dark .os-downloads h5 {
+  color: #e5e7eb;
+}
+
+.os-modal.dark .os-download-item {
+  background: #1f2937;
+  border-color: #4b5563;
+}
+
+.os-modal.dark .os-download-item:hover {
+  border-color: #6b7280;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.os-modal.dark .os-filename {
+  color: #f9fafb;
+}
+
+.os-modal.dark .os-loading p {
+  color: #d1d5db;
+}
+
+/* Stealth Mode Styles */
+.os-modal.stealth {
+  background: #000000;
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-modal-header {
+  background: #000000;
+  border-bottom-color: #333333;
+}
+
+/* Mobile stealth mode adjustments */
+.os-modal.mobile.stealth .os-modal-header::before {
+  background: #666666;
+}
+
+.os-modal.stealth .os-modal-header h3 {
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-modal-close {
+  color: #888888;
+}
+
+.os-modal.stealth .os-modal-close:hover {
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-product {
+  background: #1a1a1a;
+  border-color: #333333;
+}
+
+.os-modal.stealth .os-product h4 {
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-description {
+  color: #cccccc;
+}
+
+.os-modal.stealth .os-version {
+  color: #888888;
+}
+
+.os-modal.stealth .os-downloads h5 {
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-download-item {
+  background: #000000;
+  border-color: #333333;
+}
+
+.os-modal.stealth .os-download-item:hover {
+  border-color: #555555;
+  box-shadow: 0 1px 3px rgba(255, 255, 255, 0.1);
+}
+
+.os-modal.stealth .os-filename {
+  color: #ffffff;
+}
+
+.os-modal.stealth .os-loading p {
+  color: #cccccc;
+}

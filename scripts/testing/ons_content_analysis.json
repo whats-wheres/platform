@@ -1,0 +1,2064 @@
+{
+  "temporal": {
+    "year_patterns_single_year": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+    ],
+    "examples": [
+      {
+        "text": "National Statistics UPRN Lookup (August 2025) (Epoch 120) User Guide",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "National Statistics UPRN Lookup (August 2025) (Epoch 120) User Guide",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "August",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "May",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+        "pattern": "month_abbrev",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+        "pattern": "month_abbrev",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Register of Geographic Codes (June 2025) for the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Register of Geographic Codes (June 2025) for the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "June",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2024) User Guide",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2023) User Guide",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2022) User Guide",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2025) User Guide",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Middle layer Super Output Areas (December 2021) Boundaries EW BFE (V8) and Rural Urban Classification",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Middle layer Super Output Areas (December 2021) Boundaries EW BFE (V8) and Rural Urban Classification",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Output Areas (December 2021) Boundaries EW BFE (V9) and Rural Urban Classification",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Output Areas (December 2021) Boundaries EW BFE (V9) and Rural Urban Classification",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Lower layer Super Output Areas (December 2021) Boundaries EW BFE (V10) and Rural Urban Classification",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Lower layer Super Output Areas (December 2021) Boundaries EW BFE (V10) and Rural Urban Classification",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "August",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Rural Urban Classification (2021) of Westminster Parliamentary Constituencies (2024) in EW",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 2 (January 2025) in the UK",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 2 (January 2025) in the UK",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "May",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+        "pattern": "month_abbrev",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "month_abbrev",
+        "matches": [
+          [
+            "May",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "census_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Middle layer Super Output Areas (December 2021)\nBoundaries EW BFE (V8) ...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Middle layer Super Output Areas (December 2021)\nBoundaries EW BFE (V8) ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ],
+          [
+            "March",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b>...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b>...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ],
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; background-color:rgb(255, 255, 255);'><b><font color='#000000'>Output Areas (December 2021) Boundaries EW BFE\n(V9)\u00a0and ...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; background-color:rgb(255, 255, 255);'><b><font color='#000000'>Output Areas (December 2021) Boundaries EW BFE\n(V9)\u00a0and ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural U...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural U...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ],
+          [
+            "December",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Lower layer Super Output Areas (December 2021)\nBoundaries EW BFE (V10) ...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Lower layer Super Output Areas (December 2021)\nBoundaries EW BFE (V10) ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "December",
+            "20"
+          ],
+          [
+            "March",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ],
+          [
+            "July",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "August",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "quarterly",
+        "matches": [
+          "quarterly"
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "census_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Ari...",
+        "pattern": "single_year",
+        "matches": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "single_year",
+        "matches": [
+          "20"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "month_year",
+        "matches": [
+          [
+            "January",
+            "20"
+          ]
+        ]
+      }
+    ],
+    "month_patterns_month_year": [
+      [
+        "August",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "June",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "August",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "March",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "December",
+        "20"
+      ],
+      [
+        "March",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "July",
+        "20"
+      ],
+      [
+        "August",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ],
+      [
+        "January",
+        "20"
+      ]
+    ],
+    "month_patterns_month_abbrev": [
+      [
+        "May",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ],
+      [
+        "May",
+        "20"
+      ]
+    ],
+    "census_patterns_census_year": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+    ],
+    "frequency_patterns_quarterly": [
+      "quarterly"
+    ]
+  },
+  "spatial": {
+    "postcodes": [
+      "UPRN",
+      "Postcode",
+      "Postcode",
+      "Postcode",
+      "UPRN",
+      "UPRN",
+      "address",
+      "postcode",
+      "address",
+      "Postcode",
+      "Postcode",
+      "Postcode",
+      "address"
+    ],
+    "examples": [
+      {
+        "text": "National Statistics UPRN Lookup (August 2025) (Epoch 120) User Guide",
+        "pattern": "postcodes",
+        "matches": [
+          "UPRN"
+        ]
+      },
+      {
+        "text": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Postcode (May 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK",
+        "pattern": "postcodes",
+        "matches": [
+          "Postcode"
+        ]
+      },
+      {
+        "text": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Postcode to OA (2021) to LSOA to MSOA to LAD (May 2025) Best Fit Lookup in the UK",
+        "pattern": "postcodes",
+        "matches": [
+          "Postcode"
+        ]
+      },
+      {
+        "text": "Register of Geographic Codes (June 2025) for the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2024) User Guide",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2023) User Guide",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2022) User Guide",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements (2025) User Guide",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Middle layer Super Output Areas (December 2021) Boundaries EW BFE (V8) and Rural Urban Classification",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "administrative",
+        "matches": [
+          "Local Authority"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2021) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "boundaries",
+        "matches": [
+          "Boundaries"
+        ]
+      },
+      {
+        "text": "Output Areas (December 2021) Boundaries EW BFE (V9) and Rural Urban Classification",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "administrative",
+        "matches": [
+          "Local Authority"
+        ]
+      },
+      {
+        "text": "Local Authority Districts (December 2024) Boundaries EW BFE and Rural Urban Classification",
+        "pattern": "boundaries",
+        "matches": [
+          "Boundaries"
+        ]
+      },
+      {
+        "text": "Lower layer Super Output Areas (December 2021) Boundaries EW BFE (V10) and Rural Urban Classification",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries"
+        ]
+      },
+      {
+        "text": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "ONS Postcode Directory (August 2025) for the UK (Hosted Table)",
+        "pattern": "postcodes",
+        "matches": [
+          "Postcode"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for Local Administrative Units (Level 1) (January 2025) in the UK",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 3 (January 2025) in the UK",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 2 (January 2025) in the UK",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "Standard Area Measurements for International Territorial Level 2 (January 2025) in the UK",
+        "pattern": "boundaries",
+        "matches": [
+          "Area"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inlin...",
+        "pattern": "boundaries",
+        "matches": [
+          "areas"
+        ]
+      },
+      {
+        "text": "<p>This file contains the latest ONS UPRN Directory (ONSUD) for Great Britain. The ONSUD relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae to a range of current...",
+        "pattern": "countries",
+        "matches": [
+          "Great Britain",
+          "GB"
+        ]
+      },
+      {
+        "text": "<p>This file contains the latest ONS UPRN Directory (ONSUD) for Great Britain. The ONSUD relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae to a range of current...",
+        "pattern": "postcodes",
+        "matches": [
+          "UPRN",
+          "UPRN",
+          "address"
+        ]
+      },
+      {
+        "text": "<p>This file contains the latest ONS UPRN Directory (ONSUD) for Great Britain. The ONSUD relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae to a range of current...",
+        "pattern": "boundaries",
+        "matches": [
+          "Geography"
+        ]
+      },
+      {
+        "text": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+        "pattern": "countries",
+        "matches": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "text": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+        "pattern": "boundaries",
+        "matches": [
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "administrative",
+        "matches": [
+          "local authority"
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "postcodes",
+        "matches": [
+          "postcode",
+          "address"
+        ]
+      },
+      {
+        "text": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>A best-fit lookup between p...",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Areas",
+          "Areas",
+          "areas"
+        ]
+      },
+      {
+        "text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-family:Lato, &quot;Avenir Next&quot;;font-size:18px;\"><span style=\"-webkit-text-stroke-width:0px;box-sizing:border-box;font-styl...",
+        "pattern": "countries",
+        "matches": [
+          "UK"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "Area"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "Area"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "Area"
+        ]
+      },
+      {
+        "text": "<p>This Word document contains the updates to the field names in the ONS Postcode Directory and the National Statistics Postcode Lookup to the standard field names used in geospatial.</p>",
+        "pattern": "postcodes",
+        "matches": [
+          "Postcode",
+          "Postcode"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This document is the Sta...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "Area"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Middle layer Super Output Areas (December 2021)\nBoundaries EW BFE (V8) ...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Middle layer Super Output Areas (December 2021)\nBoundaries EW BFE (V8) ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries",
+          "boundaries",
+          "Areas",
+          "boundaries",
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b>...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b>...",
+        "pattern": "administrative",
+        "matches": [
+          "Local Authority",
+          "Local Authority"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2021)\nBoundaries EW BFE\u00a0</span></b>...",
+        "pattern": "boundaries",
+        "matches": [
+          "Boundaries",
+          "boundaries",
+          "boundaries",
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; background-color:rgb(255, 255, 255);'><b><font color='#000000'>Output Areas (December 2021) Boundaries EW BFE\n(V9)\u00a0and ...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk"
+        ]
+      },
+      {
+        "text": "<p><span style='font-size:12pt; line-height:107%; font-family:Arial, sans-serif; background-color:rgb(255, 255, 255);'><b><font color='#000000'>Output Areas (December 2021) Boundaries EW BFE\n(V9)\u00a0and ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries",
+          "boundaries",
+          "Areas",
+          "boundaries",
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural U...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural U...",
+        "pattern": "administrative",
+        "matches": [
+          "Local Authority",
+          "Local Authority"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Local Authority Districts (December 2024)\nBoundaries EW BFE and Rural U...",
+        "pattern": "boundaries",
+        "matches": [
+          "Boundaries",
+          "boundaries",
+          "boundaries",
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Lower layer Super Output Areas (December 2021)\nBoundaries EW BFE (V10) ...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk",
+          "uk"
+        ]
+      },
+      {
+        "text": "<p><b><span style='font-size:12.0pt; line-height:107%; font-family:&quot;Arial&quot;,sans-serif; color:black; background:white;'>Lower layer Super Output Areas (December 2021)\nBoundaries EW BFE (V10) ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Areas",
+          "Boundaries",
+          "boundaries",
+          "Areas",
+          "boundaries",
+          "boundaries"
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "countries",
+        "matches": [
+          "United Kingdom",
+          "United Kingdom",
+          "England",
+          "Wales",
+          "Northern Ireland",
+          "Scotland",
+          "England",
+          "Wales",
+          "Northern Ireland",
+          "Scotland",
+          "GB",
+          "Northern Ireland"
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "postcodes",
+        "matches": [
+          "Postcode"
+        ]
+      },
+      {
+        "text": "<p>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at August 2025 in Comma Separated Variable (CSV). &nbsp;This is a new hosted table so can be accessed via API. The ONSPD relates...",
+        "pattern": "boundaries",
+        "matches": [
+          "area",
+          "Areas",
+          "Areas",
+          "area",
+          "Geography"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Ari...",
+        "pattern": "countries",
+        "matches": [
+          "England",
+          "Wales"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Ari...",
+        "pattern": "administrative",
+        "matches": [
+          "Local Authority",
+          "city",
+          "city",
+          "city"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Ari...",
+        "pattern": "postcodes",
+        "matches": [
+          "address"
+        ]
+      },
+      {
+        "text": "<p><span style='font-family:&quot;Arial&quot;,sans-serif; font-size:12.0pt;'>Rural Urban Classification of 2024 Westminster Parliamentary Constituencies</span></p><p><span style='font-family:&quot;Ari...",
+        "pattern": "boundaries",
+        "matches": [
+          "Geography",
+          "boundaries",
+          "Area"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "countries",
+        "matches": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "area",
+          "area",
+          "area",
+          "area",
+          "area"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "countries",
+        "matches": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "area",
+          "area",
+          "area",
+          "area",
+          "area"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "countries",
+        "matches": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "text": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, ...",
+        "pattern": "boundaries",
+        "matches": [
+          "Area",
+          "area",
+          "area",
+          "area",
+          "area",
+          "area"
+        ]
+      }
+    ],
+    "countries": [
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "Great Britain",
+      "GB",
+      "United Kingdom",
+      "UK",
+      "UK",
+      "England",
+      "Wales",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "England",
+      "Wales",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "England",
+      "Wales",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "England",
+      "Wales",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "England",
+      "Wales",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "uk",
+      "United Kingdom",
+      "United Kingdom",
+      "England",
+      "Wales",
+      "Northern Ireland",
+      "Scotland",
+      "England",
+      "Wales",
+      "Northern Ireland",
+      "Scotland",
+      "GB",
+      "Northern Ireland",
+      "England",
+      "Wales",
+      "United Kingdom",
+      "United Kingdom",
+      "United Kingdom"
+    ],
+    "boundaries": [
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Areas",
+      "Boundaries",
+      "Boundaries",
+      "Areas",
+      "Boundaries",
+      "Boundaries",
+      "Areas",
+      "Boundaries",
+      "Area",
+      "Area",
+      "Area",
+      "areas",
+      "Geography",
+      "boundaries",
+      "Areas",
+      "Areas",
+      "Areas",
+      "areas",
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Area",
+      "Areas",
+      "Boundaries",
+      "boundaries",
+      "Areas",
+      "boundaries",
+      "boundaries",
+      "Boundaries",
+      "boundaries",
+      "boundaries",
+      "boundaries",
+      "Areas",
+      "Boundaries",
+      "boundaries",
+      "Areas",
+      "boundaries",
+      "boundaries",
+      "Boundaries",
+      "boundaries",
+      "boundaries",
+      "boundaries",
+      "Areas",
+      "Boundaries",
+      "boundaries",
+      "Areas",
+      "boundaries",
+      "boundaries",
+      "area",
+      "Areas",
+      "Areas",
+      "area",
+      "Geography",
+      "Geography",
+      "boundaries",
+      "Area",
+      "Area",
+      "area",
+      "area",
+      "area",
+      "area",
+      "area",
+      "Area",
+      "area",
+      "area",
+      "area",
+      "area",
+      "area",
+      "Area",
+      "area",
+      "area",
+      "area",
+      "area",
+      "area"
+    ],
+    "administrative": [
+      "Local Authority",
+      "Local Authority",
+      "local authority",
+      "Local Authority",
+      "Local Authority",
+      "Local Authority",
+      "Local Authority",
+      "Local Authority",
+      "city",
+      "city",
+      "city"
+    ]
+  },
+  "format": {
+    "data_types": [
+      "Statistics",
+      "Lookup",
+      "Lookup",
+      "Lookup",
+      "Classification",
+      "Classification",
+      "Classification",
+      "Classification",
+      "Classification",
+      "Directory",
+      "Classification",
+      "directory",
+      "Directory",
+      "Statistics",
+      "Survey",
+      "Survey",
+      "lookup",
+      "lookup",
+      "Census",
+      "Directory",
+      "Statistics",
+      "Lookup",
+      "classification",
+      "Classification",
+      "Classification",
+      "Statistics",
+      "Statistics",
+      "classification",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Survey",
+      "classification",
+      "Classification",
+      "Classification",
+      "Statistics",
+      "Statistics",
+      "classification",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Survey",
+      "classification",
+      "Classification",
+      "Classification",
+      "Statistics",
+      "Statistics",
+      "classification",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Survey",
+      "classification",
+      "Classification",
+      "Classification",
+      "Statistics",
+      "Statistics",
+      "classification",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Survey",
+      "classification",
+      "Classification",
+      "Classification",
+      "Statistics",
+      "Statistics",
+      "classification",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Survey",
+      "Directory",
+      "Census",
+      "Census",
+      "Census",
+      "Census",
+      "Census",
+      "statistics",
+      "Statistics",
+      "Survey",
+      "Classification",
+      "classification",
+      "classification",
+      "Statistics",
+      "classification"
+    ],
+    "file_formats": [
+      "PDF",
+      "zip",
+      "CSV",
+      "CSV",
+      "CSV",
+      "CSV",
+      "CSV"
+    ],
+    "file_sizes": [
+      [
+        "373",
+        "KB"
+      ],
+      [
+        "506",
+        "MB"
+      ],
+      [
+        "20",
+        "MB"
+      ],
+      [
+        "22",
+        "MB"
+      ],
+      [
+        "408",
+        "KB"
+      ],
+      [
+        "408",
+        "KB"
+      ],
+      [
+        "408",
+        "KB"
+      ],
+      [
+        "408",
+        "KB"
+      ],
+      [
+        "251",
+        "MB"
+      ],
+      [
+        "35",
+        "MB"
+      ],
+      [
+        "1207",
+        "MB"
+      ],
+      [
+        "13",
+        "MB"
+      ],
+      [
+        "536",
+        "MB"
+      ],
+      [
+        "2.31",
+        "GB"
+      ]
+    ],
+    "service_types": [
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "WFS",
+      "wfs",
+      "wfs",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "WFS",
+      "wfs",
+      "wfs",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "WFS",
+      "wfs",
+      "wfs",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "WFS",
+      "wfs",
+      "wfs",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "rest",
+      "rest",
+      "REST",
+      "WFS",
+      "wfs",
+      "wfs",
+      "REST",
+      "rest",
+      "rest",
+      "API"
+    ]
+  },
+  "contact": {
+    "departments": [
+      "Statistics",
+      "ONS Geography",
+      "Statistics",
+      "Census",
+      "Statistics",
+      "Statistics",
+      "Statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Statistics",
+      "Statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Statistics",
+      "Statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Statistics",
+      "Statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Statistics",
+      "Statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "statistics",
+      "Census",
+      "Census",
+      "Census",
+      "Census",
+      "Census",
+      "statistics",
+      "ONS Geography",
+      "Statistics",
+      "Statistics",
+      "Geography"
+    ],
+    "organizations": [
+      "ONS",
+      "ONS",
+      "ONS",
+      "Office for National Statistics",
+      "ONS",
+      "Ordnance Survey",
+      "Royal Mail",
+      "Gridlink",
+      "Ordnance Survey",
+      "ONS",
+      "ONS",
+      "ONS",
+      "Office for National Statistics",
+      "Office for National Statistics",
+      "Ordnance Survey",
+      "ONS",
+      "Office for National Statistics",
+      "Office for National Statistics",
+      "Ordnance Survey",
+      "ONS",
+      "Office for National Statistics",
+      "Office for National Statistics",
+      "Ordnance Survey",
+      "ONS",
+      "Office for National Statistics",
+      "Office for National Statistics",
+      "Ordnance Survey",
+      "ONS",
+      "Office for National Statistics",
+      "Office for National Statistics",
+      "Ordnance Survey",
+      "ONS",
+      "ONS",
+      "ONS",
+      "Office for National Statistics",
+      "ONS",
+      "Royal Mail",
+      "Gridlink",
+      "LPS",
+      "Ordnance Survey",
+      "ONS",
+      "Office for National Statistics",
+      "ONS"
+    ],
+    "copyright": [
+      "Intellectual Property Rights",
+      "Crown copyright",
+      "Intellectual Property Rights",
+      "Crown copyright",
+      "Intellectual Property Rights",
+      "Crown copyright",
+      "Intellectual Property Rights",
+      "Crown copyright",
+      "Intellectual Property Rights",
+      "Crown copyright",
+      "Intellectual Property Rights",
+      "Intellectual Property Rights"
+    ],
+    "licensing": [
+      "Rights",
+      "conditions",
+      "conditions",
+      "conditions",
+      "conditions",
+      "Licence",
+      "Rights",
+      "Licence",
+      "Rights",
+      "Licence",
+      "Rights",
+      "Licence",
+      "Rights",
+      "Licence",
+      "Rights",
+      "Rights"
+    ]
+  },
+  "quality": {
+    "versions": [
+      "V8",
+      "V9",
+      "V10",
+      "latest",
+      "current",
+      "updated",
+      "updated",
+      "updated",
+      "V8",
+      "Version",
+      "V7",
+      "V8",
+      "V8",
+      "V8",
+      "V9",
+      "Version",
+      "V9",
+      "V9",
+      "V10",
+      "Version",
+      "V9",
+      "V10",
+      "V10",
+      "V10",
+      "current",
+      "current"
+    ],
+    "methodology": [
+      "methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "Methodology",
+      "method",
+      "methodology"
+    ],
+    "currency": [
+      "latest",
+      "as at",
+      "updated",
+      "updated",
+      "updated",
+      "as at",
+      "as at",
+      "as at",
+      "as at",
+      "as at",
+      "as at",
+      "as at",
+      "as at",
+      "as at"
+    ]
+  }
+}

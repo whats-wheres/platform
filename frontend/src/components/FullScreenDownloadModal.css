@@ -1,0 +1,335 @@
+/* Full Screen Download Modal Styles */
+
+/* Overlay */
+.fullscreen-download-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+
+.fullscreen-download-overlay.visible {
+  opacity: 1;
+}
+
+/* Mobile Full Screen */
+.fullscreen-download-overlay.mobile {
+  background: transparent;
+}
+
+.fullscreen-download-modal.mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh; /* Dynamic viewport height for mobile browsers */
+  background: var(--brand-surface, white);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden; /* Prevent modal itself from scrolling */
+}
+
+.fullscreen-download-modal.mobile.visible {
+  transform: translateX(0);
+}
+
+/* Desktop Modal */
+.fullscreen-download-overlay.desktop {
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.fullscreen-download-modal.desktop {
+  background: var(--brand-surface, white);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transform: scale(0.95);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fullscreen-download-modal.desktop.visible {
+  transform: scale(1);
+}
+
+/* Mobile Header */
+.fullscreen-download-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--brand-surface, white);
+  border-bottom: 1px solid var(--brand-border, #e5e7eb);
+  min-height: 56px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.fullscreen-download-back {
+  background: none;
+  border: none;
+  padding: 8px;
+  margin: -8px 0 -8px -8px;
+  cursor: pointer;
+  color: var(--brand-fg, #374151);
+  transition: color 0.2s ease;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+}
+
+.fullscreen-download-back:hover {
+  color: var(--brand-accent-1, #2563eb);
+  background: var(--brand-bg-elevated, rgba(37, 99, 235, 0.1));
+}
+
+.fullscreen-download-back:active {
+  transform: scale(0.95);
+}
+
+.fullscreen-download-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--brand-fg, #111827);
+  margin: 0;
+  text-align: center;
+  flex: 1;
+  padding: 0 16px;
+  line-height: 1.2;
+}
+
+.fullscreen-download-spacer {
+  width: 40px;
+  flex-shrink: 0;
+}
+
+/* Desktop Header */
+.fullscreen-download-desktop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: var(--brand-bg-elevated, #f9fafb);
+  border-bottom: 1px solid var(--brand-border, #e5e7eb);
+  flex-shrink: 0;
+}
+
+.fullscreen-download-desktop-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--brand-fg, #111827);
+}
+
+.fullscreen-download-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--brand-fg-muted, #6b7280);
+  padding: 4px;
+  line-height: 1;
+  border-radius: 4px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  min-width: 32px;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fullscreen-download-close:hover {
+  color: var(--brand-fg, #374151);
+  background: var(--brand-bg, rgba(0, 0, 0, 0.05));
+}
+
+/* Content */
+.fullscreen-download-content {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+  position: relative;
+  overscroll-behavior: contain; /* Prevent overscroll bounce on mobile */
+}
+
+/* Mobile content padding and scrolling fixes */
+.fullscreen-download-modal.mobile .fullscreen-download-content {
+  padding: 20px;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  /* Ensure content can scroll properly on mobile */
+  min-height: 0; /* Important for flexbox scrolling */
+  overflow-y: scroll; /* Force scrollbar to ensure scrollability */
+  -webkit-overflow-scrolling: touch;
+  /* Create new stacking context */
+  transform: translateZ(0);
+  /* Momentum scrolling for iOS */
+  scroll-behavior: smooth;
+}
+
+/* Desktop content padding */
+.fullscreen-download-modal.desktop .fullscreen-download-content {
+  padding: 20px 24px 24px;
+  max-height: calc(85vh - 80px);
+}
+
+/* Dark Mode Styles */
+.fullscreen-download-modal.dark {
+  background: var(--brand-bg, #1f2937);
+  color: var(--brand-fg, #f9fafb);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-header {
+  background: var(--brand-bg, #1f2937);
+  border-bottom-color: var(--brand-border, #374151);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-desktop-header {
+  background: var(--brand-bg-elevated, #111827);
+  border-bottom-color: var(--brand-border, #374151);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-title {
+  color: var(--brand-fg, #f9fafb);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-desktop-header h3 {
+  color: var(--brand-fg, #f9fafb);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-back {
+  color: var(--brand-fg-muted, #d1d5db);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-back:hover {
+  color: var(--brand-accent-1, #60a5fa);
+  background: var(--brand-bg-elevated, rgba(96, 165, 250, 0.1));
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-close {
+  color: var(--brand-fg-muted, #9ca3af);
+}
+
+.fullscreen-download-modal.dark .fullscreen-download-close:hover {
+  color: var(--brand-fg, #f3f4f6);
+  background: var(--brand-bg-elevated, rgba(255, 255, 255, 0.1));
+}
+
+/* Stealth Mode Styles */
+.fullscreen-download-modal.stealth {
+  background: #000000;
+  color: #ffffff;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-header {
+  background: #000000;
+  border-bottom-color: #333333;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-desktop-header {
+  background: #000000;
+  border-bottom-color: #333333;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-title {
+  color: #ffffff;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-desktop-header h3 {
+  color: #ffffff;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-back {
+  color: #cccccc;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-back:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-close {
+  color: #888888;
+}
+
+.fullscreen-download-modal.stealth .fullscreen-download-close:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced mobile scrolling */
+@media (max-width: 767px) {
+  .fullscreen-download-content {
+    overscroll-behavior: contain;
+    scroll-behavior: smooth;
+    /* Additional iOS scrolling optimizations */
+    -webkit-overflow-scrolling: touch;
+    /* Ensure proper touch events */
+    touch-action: pan-y;
+  }
+
+  /* Ensure modal takes full height on mobile */
+  .fullscreen-download-modal.mobile {
+    /* Use viewport units for better mobile support */
+    min-height: 100vh;
+    min-height: 100dvh;
+    /* Ensure proper flex behavior */
+    align-items: stretch;
+  }
+
+  /* Fix for OSDownloadInterface within modal */
+  .fullscreen-download-content .os-download-interface {
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+  }
+
+  .fullscreen-download-content .os-download-products {
+    /* Allow natural flow instead of fixed height */
+    flex: none;
+    overflow: visible;
+  }
+}
+
+/* Focus styles for accessibility */
+.fullscreen-download-back:focus,
+.fullscreen-download-close:focus {
+  outline: 2px solid var(--brand-accent-1, #2563eb);
+  outline-offset: 2px;
+}
+
+/* Ensure proper stacking context */
+.fullscreen-download-modal {
+  position: relative;
+  z-index: 1;
+}
+
+/* Animation performance optimization */
+.fullscreen-download-modal,
+.fullscreen-download-overlay {
+  will-change: transform, opacity;
+}
+
+.fullscreen-download-overlay.visible .fullscreen-download-modal {
+  will-change: auto;
+}

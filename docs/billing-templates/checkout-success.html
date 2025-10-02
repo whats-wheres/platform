@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to What's Where - Subscription Successful</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&family=Open+Sans:wght@400;500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            background-color: #050000;
+            color: #e8e8e8;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background-color: #0a0505;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 48px 32px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .success-header {
+            margin-bottom: 32px;
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, #6bff25, #9bb1d6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: successPulse 2s ease-in-out infinite alternate;
+        }
+
+        .success-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: #ffffff;
+        }
+
+        @keyframes successPulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+
+        .brand-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.875rem;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            letter-spacing: -0.025em;
+        }
+
+        .main-heading {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 2rem;
+            color: #6bff25;
+            margin-bottom: 16px;
+        }
+
+        .sub-heading {
+            font-size: 1.125rem;
+            color: #e8e8e8;
+            margin-bottom: 32px;
+        }
+
+        .product-summary {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-summary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(135deg, #6bff25, #9bb1d6);
+        }
+
+        .product-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 16px;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #ffffff;
+        }
+
+        .product-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.25rem;
+            color: #e8e8e8;
+            margin-bottom: 8px;
+        }
+
+        .product-price {
+            font-size: 1rem;
+            color: #6bff25;
+            font-weight: 500;
+        }
+
+        .next-steps {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(155, 177, 214, 0.2);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 32px;
+            text-align: left;
+        }
+
+        .next-steps h3 {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.125rem;
+            color: #b88af4;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .next-steps ul {
+            list-style: none;
+            margin: 0;
+        }
+
+        .next-steps li {
+            font-size: 0.875rem;
+            color: #e8e8e8;
+            margin-bottom: 12px;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .next-steps li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #6bff25;
+            font-weight: bold;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+
+        .primary-button {
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            color: #ffffff;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 500;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .primary-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(184, 138, 244, 0.3);
+        }
+
+        .secondary-button {
+            background: transparent;
+            color: #9bb1d6;
+            border: 1px solid #9bb1d6;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 500;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .secondary-button:hover {
+            background-color: #9bb1d6;
+            color: #050000;
+            transform: translateY(-2px);
+        }
+
+        .billing-info {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+            margin-bottom: 16px;
+        }
+
+        .footer {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(232, 232, 232, 0.1);
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+            margin-bottom: 8px;
+        }
+
+        .footer-link {
+            color: #6bff25;
+            text-decoration: none;
+        }
+
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 32px 20px;
+                margin: 0 10px;
+            }
+
+            .brand-title {
+                font-size: 1.5rem;
+            }
+
+            .main-heading {
+                font-size: 1.5rem;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .primary-button,
+            .secondary-button {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+    <script>
+        // Auto-populate session ID from URL parameters
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const sessionId = urlParams.get('session_id');
+            if (sessionId) {
+                document.getElementById('session-id').value = sessionId;
+            }
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="success-header">
+            <div class="success-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+            <h1 class="brand-title">What's Where</h1>
+            <h2 class="main-heading">Welcome aboard!</h2>
+            <p class="sub-heading">Your subscription is now active</p>
+        </div>
+
+        <div class="product-summary">
+            <div class="product-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14px" height="16px" viewBox="0 0 14 16" version="1.1">
+                    <g id="Flow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                        <g id="0-Default" transform="translate(-121.000000, -40.000000)" fill="currentColor">
+                            <path d="M127,50 L126,50 C123.238576,50 121,47.7614237 121,45 C121,42.2385763 123.238576,40 126,40 L135,40 L135,56 L133,56 L133,42 L129,42 L129,56 L127,56 L127,50 Z M127,48 L127,42 L126,42 C124.343146,42 123,43.3431458 123,45 C123,46.6568542 124.343146,48 126,48 L127,48 Z" id="Pilcrow"/>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+            <h3 class="product-title">Starter Plan</h3>
+            <p class="product-price">£20.00 / month</p>
+        </div>
+
+        <div class="next-steps">
+            <h3>What happens next?</h3>
+            <ul>
+                <li>You now have full access to our comprehensive geospatial datasets</li>
+                <li>Your API key has been generated and is available in your dashboard</li>
+                <li>You can start making up to 1,000 API requests per month</li>
+                <li>Explore our documentation to get started with your first queries</li>
+                <li>Your first billing cycle begins today</li>
+            </ul>
+        </div>
+
+        <div class="action-buttons">
+            <a href="https://www.whatswhere.com/dashboard" class="primary-button">
+                Go to Dashboard
+            </a>
+            <a href="https://docs.whatswhere.com" class="secondary-button">
+                View Documentation
+            </a>
+        </div>
+
+        <form action="/create-portal-session" method="POST" style="margin-bottom: 16px;">
+            <input type="hidden" id="session-id" name="session_id" value="" />
+            <button type="submit" class="secondary-button" style="border: none;">
+                Manage Billing Information
+            </button>
+        </form>
+
+        <p class="billing-info">
+            Your subscription will automatically renew monthly. You can update or cancel your subscription at any time through your billing portal.
+        </p>
+
+        <div class="footer">
+            <p class="footer-text">
+                Need help getting started? Check out our
+                <a href="https://docs.whatswhere.com/getting-started" class="footer-link">Getting Started Guide</a>
+            </p>
+            <p class="footer-text">
+                Questions? Contact us at <a href="mailto:support@whatswhere.com" class="footer-link">support@whatswhere.com</a>
+            </p>
+            <p class="footer-text">
+                <a href="https://www.whatswhere.com" class="footer-link">www.whatswhere.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

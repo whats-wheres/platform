@@ -1,0 +1,189 @@
+{
+  "test_results": {
+    "dataset": {
+      "success": false,
+      "dataset_count": 0,
+      "error": "Success: 0 datasets found"
+    },
+    "document": {
+      "success": false,
+      "dataset_count": 0,
+      "error": "Success: 0 datasets found"
+    },
+    "appAndMap": {
+      "success": false,
+      "dataset_count": 0,
+      "error": "Success: 0 datasets found"
+    },
+    "all": {
+      "success": false,
+      "dataset_count": 0,
+      "error": "Success: 0 datasets found"
+    }
+  },
+  "db_assessment": {
+    "Dataset": {
+      "fields_assessed": 11,
+      "populatable_fields": 0,
+      "field_details": {
+        "title": {
+          "required": true,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "description": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "summary": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "identifier": {
+          "required": true,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "version": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "created_date": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "modified_date": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "license_title": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "license_url": {
+          "required": false,
+          "type": "URLField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "contact_name": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "contact_email": {
+          "required": false,
+          "type": "EmailField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        }
+      },
+      "population_percentage": 0.0
+    },
+    "DatasetCoverage": {
+      "fields_assessed": 4,
+      "populatable_fields": 0,
+      "field_details": {
+        "temporal_start": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "temporal_end": {
+          "required": false,
+          "type": "DateTimeField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "spatial_text": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "geometry": {
+          "required": false,
+          "type": "MultiPolygonField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        }
+      },
+      "population_percentage": 0.0
+    },
+    "DatasetEndpoint": {
+      "fields_assessed": 5,
+      "populatable_fields": 0,
+      "field_details": {
+        "url": {
+          "required": true,
+          "type": "URLField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "format": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "type": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "title": {
+          "required": false,
+          "type": "CharField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        },
+        "description": {
+          "required": false,
+          "type": "TextField",
+          "can_populate": false,
+          "confidence": "none",
+          "sample_values": []
+        }
+      },
+      "population_percentage": 0.0
+    }
+  },
+  "execution_time": 2.4456300735473633,
+  "timestamp": "20250924_151906"
+}

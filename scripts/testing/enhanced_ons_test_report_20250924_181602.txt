@@ -1,0 +1,67 @@
+ENHANCED ONS API COMPREHENSIVE TEST REPORT
+=================================================================
+Test Date: 2025-09-24 18:16:02
+Execution Time: 2.7 seconds
+Enhanced Processing: ENABLED
+
+COLLECTION TEST RESULTS
+-----------------------------------
++ dataset: 100 datasets (enhanced)
+  Formats: CSV Collection
++ document: 100 datasets (enhanced)
+  Formats: Microsoft Word, Microsoft Excel, PDF
++ appAndMap: 52 datasets (enhanced)
+  Formats: WFS, Web Mapping Application, Map Service, Web Map
++ all: 100 datasets (enhanced)
+  Formats: Feature Service, Microsoft Word, CSV Collection, Web Mapping Application, PDF
+
+SUMMARY: 4/4 collections successful
+Total datasets found: 352
+
+ENHANCED DATABASE TABLE FIELD POPULATION ASSESSMENT
+------------------------------------------------------------
+
+Dataset:
+  Population Rate: 100.0% (11/11 fields)
+  Enhanced Fields: 6 fields with processing improvements
+  Enhanced Field Details:
+    + title (REQUIRED) [high] *ENHANCED*
+    + description [high] *ENHANCED*
+    + summary [high] *ENHANCED*
+    + identifier (REQUIRED) [high]
+    + version [high] *ENHANCED*
+    + created_date [high]
+    + modified_date [high]
+    + license_title [high]
+    + license_url [high] *ENHANCED*
+    + contact_name [high] *ENHANCED*
+    + contact_email [high]
+
+DatasetCoverage:
+  Population Rate: 50.0% (2/4 fields)
+  Enhanced Fields: 2 fields with processing improvements
+
+DatasetEndpoint:
+  Population Rate: 100.0% (5/5 fields)
+  Enhanced Fields: 4 fields with processing improvements
+
+KEY FINDINGS
+-------------------------
++ All 4 ONS API collections accessible (collection routing fix successful)
++ Comprehensive dataset coverage achieved
++ Average database table population rate: 83.3% (IMPROVED)
++ Enhanced data processing successfully applied:
+  - Geometry transformation from GeoJSON to PostGIS MultiPolygon
+  - Temporal coverage extraction from text descriptions
+  - Enhanced distribution metadata processing
+  - Spatial coverage text generation
++ 12 database fields now populatable through enhancements
+
+RECOMMENDATIONS
+-------------------------
+1. Enhanced processing significantly improves database field population
+2. Ready for production deployment with enhanced capabilities
+3. Consider implementing similar enhancements for other harvesters
+4. Monitor enhanced field population rates in production
+5. The collection routing fix provides complete format type coverage
+6. Database schema adequately supports enhanced ONS dataset metadata

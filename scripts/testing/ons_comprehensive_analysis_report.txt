@@ -1,0 +1,138 @@
+================================================================================
+ONS COMPREHENSIVE DRY RUN ANALYSIS REPORT
+================================================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Expected Total Datasets: 3,242
+Actually Found (Sample): 50
+Sample Coverage: 1.5%
+Unique Format Types: 1
+Total Data Volume: 6.65 GB
+Total Dataset Views: 84,010
+API Limitation: Limited to first page only due to API offset parameter issues
+
+FORMAT TYPE ANALYSIS
+----------------------------------------
+
+Feature Service:
+  Expected: 2,174
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+CSV Collection:
+  Expected: 601
+  Found in Sample: 50
+  Sample Coverage: 8.3%
+  Status: found
+  Sample Datasets:
+    - ONS Postcode Directory (November 2024) for the UK (227.05 MB, 19623 views, with spatial info)
+    - National Statistics Postcode Lookup (August 2025) User Guide (0.61 MB, 148 views, with spatial info)
+    - ONS Postcode Directory (August 2025) User Guide (0.83 MB, 0 views, no spatial info)
+
+PDF:
+  Expected: 286
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+CSV:
+  Expected: 63
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Microsoft Excel:
+  Expected: 54
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Web Map:
+  Expected: 24
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Web Mapping Application:
+  Expected: 17
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Image:
+  Expected: 6
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Map Service:
+  Expected: 6
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+Microsoft Word:
+  Expected: 5
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+WFS:
+  Expected: 5
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+GeoPackage:
+  Expected: 1
+  Found in Sample: 0
+  Sample Coverage: 0.0%
+  Status: not_found_in_sample
+
+SPATIAL COVERAGE ANALYSIS
+----------------------------------------
+Total Datasets Analyzed: 50
+With Geometry: 38 (76.0%)
+With Extent Info: 38 (76.0%)
+With Bounding Box: 0 (0.0%)
+Overall Spatial Coverage: 76.0%
+
+Geometry Types Found:
+  Polygon: 38
+
+DATA QUALITY ANALYSIS
+----------------------------------------
+Metadata Completeness:
+  With Title: 50/50 (100.0%)
+  With Description: 50/50 (100.0%)
+  With Tags: 50/50 (100.0%)
+  Average Tags per Dataset: 12.2
+
+Size Distribution:
+  Total Volume: 6.65 GB
+  Average Size: 136.1 MB
+  Largest Dataset: 0.49 GB
+  Size Categories:
+    under_1mb: 16 datasets
+    1mb_to_100mb: 11 datasets
+    100mb_to_1gb: 23 datasets
+    over_1gb: 0 datasets
+
+Usage Statistics:
+  Total Views: 84,010
+  Average Views per Dataset: 1680.2
+  Most Viewed Dataset: 19,623 views
+  Highly Viewed (>1000): 15 datasets
+
+KEY FINDINGS
+----------------------------------------
+- API pagination using 'offset' parameter returns 400 errors
+- Only first page (50 datasets) accessible via basic API call
+- All found datasets are 'CSV Collection' type in this sample
+- Datasets show good metadata completeness and usage statistics
+- Spatial coverage information available for many datasets
+- Data sizes range from small files to multi-GB datasets
+
+RECOMMENDATION: API access method needs refinement to access full dataset catalog

@@ -1,0 +1,463 @@
+/* OSM Downloads Button */
+.osm-downloads {
+  margin-left: 10px;
+}
+
+.osm-download-btn {
+  background: #7ebc6f;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(126, 188, 111, 0.3);
+  white-space: nowrap;
+}
+
+.osm-download-btn:hover:not(:disabled) {
+  background: #6da85f;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(126, 188, 111, 0.4);
+}
+
+.osm-download-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.osm-download-btn.mobile {
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+/* OSM Modal */
+.osm-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(2px);
+  transition: opacity 0.3s ease;
+}
+
+/* Mobile Bottom Sheet Overlay */
+.osm-modal-overlay.mobile {
+  align-items: flex-end;
+  justify-content: stretch;
+  padding: 0;
+}
+
+.osm-modal {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+/* Mobile Bottom Sheet Modal */
+.osm-modal.mobile {
+  width: 100%;
+  max-width: none;
+  max-height: 75vh;
+  margin: 0;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+  animation: slideUpFromBottom 0.3s ease-out;
+}
+
+.osm-modal.dark {
+  background: #2a2d3a;
+  color: #e8eaed;
+}
+
+.osm-modal.stealth {
+  background: #1a1a1a;
+  color: #f0f0f0;
+  border: 1px solid #333;
+}
+
+/* Mobile modal header adjustments */
+.osm-modal.mobile .osm-modal-header {
+  padding: 20px 20px 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+/* Add drag handle for mobile bottom sheet */
+.osm-modal.mobile .osm-modal-header::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 4px;
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+/* Mobile modal content adjustments */
+.osm-modal.mobile .osm-modal-content {
+  padding: 16px 20px 20px 20px;
+  max-height: calc(75vh - 80px);
+  overflow-y: auto;
+}
+
+/* Mobile dark mode adjustments */
+.osm-modal.mobile.dark .osm-modal-header::before {
+  background: #6b7280;
+}
+
+/* Mobile stealth mode adjustments */
+.osm-modal.mobile.stealth .osm-modal-header::before {
+  background: #666666;
+}
+
+/* Slide up animation */
+@keyframes slideUpFromBottom {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* OSM Modal Header */
+.osm-modal-header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.osm-modal.dark .osm-modal-header {
+  border-bottom-color: #444;
+}
+
+.osm-modal.stealth .osm-modal-header {
+  border-bottom-color: #333;
+}
+
+.osm-modal-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.osm-modal.dark .osm-modal-header h3 {
+  color: #e8eaed;
+}
+
+.osm-modal.stealth .osm-modal-header h3 {
+  color: #f0f0f0;
+}
+
+.osm-bounds-text {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: #666;
+  font-family: 'Courier New', monospace;
+}
+
+.osm-modal.dark .osm-bounds-text {
+  color: #999;
+}
+
+.osm-modal.stealth .osm-bounds-text {
+  color: #ccc;
+}
+
+.osm-modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.osm-modal-close:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.osm-modal.dark .osm-modal-close {
+  color: #ccc;
+}
+
+.osm-modal.dark .osm-modal-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.osm-modal.stealth .osm-modal-close {
+  color: #ccc;
+}
+
+.osm-modal.stealth .osm-modal-close:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* OSM Modal Content */
+.osm-modal-content {
+  padding: 20px 24px 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.osm-intro {
+  margin: 0 0 20px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.osm-modal.dark .osm-intro {
+  color: #ccc;
+}
+
+.osm-modal.stealth .osm-intro {
+  color: #ccc;
+}
+
+/* OSM Options */
+.osm-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.osm-option {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.osm-option:hover {
+  border-color: #7ebc6f;
+  box-shadow: 0 2px 8px rgba(126, 188, 111, 0.2);
+}
+
+.osm-option.recommended {
+  border-color: #7ebc6f;
+  background: rgba(126, 188, 111, 0.05);
+}
+
+.osm-modal.dark .osm-option {
+  border-color: #444;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.osm-modal.dark .osm-option:hover {
+  border-color: #7ebc6f;
+  background: rgba(126, 188, 111, 0.1);
+}
+
+.osm-modal.dark .osm-option.recommended {
+  border-color: #7ebc6f;
+  background: rgba(126, 188, 111, 0.1);
+}
+
+.osm-modal.stealth .osm-option {
+  border-color: #333;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.osm-modal.stealth .osm-option:hover {
+  border-color: #7ebc6f;
+  background: rgba(126, 188, 111, 0.1);
+}
+
+.osm-modal.stealth .osm-option.recommended {
+  border-color: #7ebc6f;
+  background: rgba(126, 188, 111, 0.1);
+}
+
+.osm-option-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.osm-option-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.osm-modal.dark .osm-option-header h4 {
+  color: #e8eaed;
+}
+
+.osm-modal.stealth .osm-option-header h4 {
+  color: #f0f0f0;
+}
+
+.osm-badge {
+  background: #7ebc6f;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.osm-option-description {
+  margin: 0 0 12px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.osm-modal.dark .osm-option-description {
+  color: #ccc;
+}
+
+.osm-modal.stealth .osm-option-description {
+  color: #ccc;
+}
+
+.osm-option-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.osm-format,
+.osm-note {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #f5f5f5;
+  color: #555;
+}
+
+.osm-modal.dark .osm-format,
+.osm-modal.dark .osm-note {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ccc;
+}
+
+.osm-modal.stealth .osm-format,
+.osm-modal.stealth .osm-note {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ccc;
+}
+
+.osm-option-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #7ebc6f;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.osm-option-link:hover {
+  background: #6da85f;
+}
+
+/* OSM Footer */
+.osm-footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.osm-modal.dark .osm-footer {
+  border-top-color: #444;
+}
+
+.osm-modal.stealth .osm-footer {
+  border-top-color: #333;
+}
+
+.osm-license {
+  margin: 0;
+  font-size: 12px;
+  color: #888;
+  line-height: 1.4;
+}
+
+.osm-modal.dark .osm-license {
+  color: #999;
+}
+
+.osm-modal.stealth .osm-license {
+  color: #999;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .osm-modal {
+    width: 95%;
+    max-height: 85vh;
+  }
+  
+  .osm-modal-header,
+  .osm-modal-content {
+    padding: 16px 20px;
+  }
+  
+  .osm-modal-header h3 {
+    font-size: 18px;
+  }
+  
+  .osm-options {
+    gap: 12px;
+  }
+  
+  .osm-option {
+    padding: 14px;
+  }
+  
+  .osm-option-header h4 {
+    font-size: 15px;
+  }
+  
+  .osm-option-description {
+    font-size: 13px;
+  }
+  
+  .osm-option-meta {
+    gap: 8px;
+  }
+}

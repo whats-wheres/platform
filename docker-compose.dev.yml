@@ -1,0 +1,79 @@
+# Development Override Configuration
+# Use with: docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+# Exposes ports for direct access and enables development features
+
+services:
+  db_platform:
+    # Expose database port for development tools
+    ports:
+      - "5432:5432"
+
+
+
+  redis:
+    # Expose Redis port for development tools
+    ports:
+      - "6379:6379"
+
+  api:
+    # Expose API port for direct access during development
+    ports:
+      - "8000:8000"
+    # Enable debug mode and permissive hosts for development
+    environment:
+      DEBUG: "True"
+      ALLOWED_HOSTS: "localhost,127.0.0.1,api,nginx,192.168.0.101,0.0.0.0,*"
+    # Override health check for faster development feedback
+    healthcheck:
+      interval: 15s
+      timeout: 5s
+      retries: 2
+      start_period: 20s
+
+  frontend:
+    # Expose frontend port for direct access during development
+    ports:
+      - "0.0.0.0:3000:3000"
+    # Environment variables for hot-reload support in Docker
+    environment:
+      CHOKIDAR_USEPOLLING: "true"
+      WATCHPACK_POLLING: "true"
+      WDS_SOCKET_PORT: 0
+      FAST_REFRESH: "true"
+      HOST: "0.0.0.0"
+      REACT_APP_API_BASE_URL: "/api"
+    # Override health check for faster development feedback
+    healthcheck:
+      interval: 15s
+      timeout: 5s
+      retries: 2
+      start_period: 30s
+
+  celery-worker:
+    # Development-specific Celery configuration
+    environment:
+      DEBUG: "True"
+      ALLOWED_HOSTS: "localhost,127.0.0.1,api,nginx,192.168.0.101,0.0.0.0,*"
+    # Faster health checks in development
+    healthcheck:
+      interval: 15s
+      timeout: 5s
+      retries: 2
+      start_period: 20s
+
+  nginx:
+    # Expose nginx ports for development access
+    ports:
+      - "80:80"
+      - "443:443"
+    # Faster health checks in development
+    healthcheck:
+      interval: 15s
+      timeout: 5s
+      retries: 2
+
+# Override network configuration for development
+networks:
+  backend:
+    driver: bridge
+    internal: false  # Allow external access in development

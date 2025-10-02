@@ -1,0 +1,390 @@
+/* OSM Download Interface Styles */
+
+.osm-download-interface {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.osm-download-interface-header {
+  flex-shrink: 0;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--brand-border, #e5e7eb);
+}
+
+.osm-download-area-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--brand-fg, #111827);
+}
+
+.osm-download-area-info p {
+  margin: 0 0 12px 0;
+  color: var(--brand-fg-muted, #6b7280);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.osm-download-bounds {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  background: var(--brand-bg-elevated, #f9fafb);
+  border: 1px solid var(--brand-border-light, #f3f4f6);
+  border-radius: 8px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 13px;
+}
+
+.osm-bounds-label {
+  color: var(--brand-fg-muted, #6b7280);
+  font-weight: 500;
+}
+
+.osm-bounds-value {
+  color: var(--brand-fg, #374151);
+  font-weight: 600;
+}
+
+/* Download Options */
+.osm-download-options {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.osm-download-option {
+  background: var(--brand-surface, white);
+  border: 1px solid var(--brand-border, #e5e7eb);
+  border-radius: 12px;
+  padding: 20px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  position: relative;
+}
+
+.osm-download-option:hover {
+  border-color: var(--brand-accent-1, #2563eb);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+  transform: translateY(-1px);
+}
+
+.osm-download-option.recommended {
+  border-color: var(--brand-accent-2, #059669);
+  background: linear-gradient(135deg, var(--brand-surface, white) 0%, rgba(5, 150, 105, 0.02) 100%);
+}
+
+.osm-download-option.recommended:hover {
+  border-color: var(--brand-accent-2, #059669);
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.2);
+}
+
+.osm-download-option-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.osm-download-option-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--brand-fg, #111827);
+  flex: 1;
+}
+
+.osm-download-badge {
+  background: var(--brand-accent-2, #059669);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.osm-download-option-description {
+  color: var(--brand-fg-muted, #6b7280);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+
+.osm-download-option-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.osm-download-format {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.osm-meta-label {
+  font-weight: 500;
+  color: var(--brand-fg, #374151);
+  font-size: 14px;
+}
+
+.osm-meta-value {
+  background: var(--brand-accent-1-light, #dbeafe);
+  color: var(--brand-accent-1, #1e40af);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.osm-download-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--brand-warning-light, #fef3c7);
+  border: 1px solid var(--brand-warning-border, #fde68a);
+  border-radius: 6px;
+}
+
+.osm-note-icon {
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.osm-note-text {
+  font-size: 13px;
+  color: var(--brand-warning-dark, #92400e);
+  line-height: 1.4;
+}
+
+.osm-download-option-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--brand-accent-1, #2563eb);
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  min-height: 44px;
+  min-width: 140px;
+}
+
+.osm-download-option-btn:hover {
+  background: var(--brand-accent-1-hover, #1d4ed8);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+  text-decoration: none;
+  color: white;
+}
+
+.osm-download-option-btn:active {
+  transform: translateY(0);
+}
+
+.osm-external-icon {
+  flex-shrink: 0;
+}
+
+/* Footer */
+.osm-download-interface-footer {
+  flex-shrink: 0;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--brand-border, #e5e7eb);
+}
+
+.osm-download-license {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: var(--brand-bg-elevated, #f9fafb);
+  border: 1px solid var(--brand-border-light, #f3f4f6);
+  border-radius: 8px;
+}
+
+.osm-license-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.osm-license-text p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.osm-license-text p:first-child {
+  font-weight: 600;
+  color: var(--brand-fg, #374151);
+  margin-bottom: 4px;
+}
+
+.osm-license-text p:last-child {
+  color: var(--brand-fg-muted, #6b7280);
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .osm-download-option {
+    padding: 16px;
+  }
+
+  .osm-download-option-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .osm-download-badge {
+    align-self: flex-start;
+  }
+
+  .osm-download-bounds {
+    font-size: 12px;
+  }
+
+  .osm-download-option-btn {
+    width: 100%;
+  }
+
+  .osm-download-license {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Dark Mode */
+.osm-download-interface.dark .osm-download-area-info h3 {
+  color: var(--brand-fg, #f9fafb);
+}
+
+.osm-download-interface.dark .osm-download-area-info p {
+  color: var(--brand-fg-muted, #d1d5db);
+}
+
+.osm-download-interface.dark .osm-download-bounds {
+  background: var(--brand-bg-elevated, #374151);
+  border-color: var(--brand-border-light, #4b5563);
+}
+
+.osm-download-interface.dark .osm-bounds-label {
+  color: var(--brand-fg-muted, #d1d5db);
+}
+
+.osm-download-interface.dark .osm-bounds-value {
+  color: var(--brand-fg, #f9fafb);
+}
+
+.osm-download-interface.dark .osm-download-option {
+  background: var(--brand-surface, #1f2937);
+  border-color: var(--brand-border, #374151);
+}
+
+.osm-download-interface.dark .osm-download-option:hover {
+  border-color: var(--brand-accent-1, #60a5fa);
+}
+
+.osm-download-interface.dark .osm-download-option.recommended {
+  background: linear-gradient(135deg, var(--brand-surface, #1f2937) 0%, rgba(5, 150, 105, 0.1) 100%);
+}
+
+.osm-download-interface.dark .osm-download-option-header h4 {
+  color: var(--brand-fg, #f9fafb);
+}
+
+.osm-download-interface.dark .osm-download-option-description {
+  color: var(--brand-fg-muted, #d1d5db);
+}
+
+.osm-download-interface.dark .osm-meta-label {
+  color: var(--brand-fg, #f3f4f6);
+}
+
+.osm-download-interface.dark .osm-download-note {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.2);
+}
+
+.osm-download-interface.dark .osm-note-text {
+  color: #fbbf24;
+}
+
+.osm-download-interface.dark .osm-download-license {
+  background: var(--brand-bg-elevated, #111827);
+  border-color: var(--brand-border-light, #374151);
+}
+
+.osm-download-interface.dark .osm-license-text p:first-child {
+  color: var(--brand-fg, #f3f4f6);
+}
+
+.osm-download-interface.dark .osm-license-text p:last-child {
+  color: var(--brand-fg-muted, #d1d5db);
+}
+
+/* Stealth Mode */
+.osm-download-interface.stealth .osm-download-area-info h3,
+.osm-download-interface.stealth .osm-download-option-header h4,
+.osm-download-interface.stealth .osm-bounds-value,
+.osm-download-interface.stealth .osm-meta-label,
+.osm-download-interface.stealth .osm-license-text p:first-child {
+  color: #ffffff;
+}
+
+.osm-download-interface.stealth .osm-download-area-info p,
+.osm-download-interface.stealth .osm-bounds-label,
+.osm-download-interface.stealth .osm-download-option-description,
+.osm-download-interface.stealth .osm-license-text p:last-child {
+  color: #cccccc;
+}
+
+.osm-download-interface.stealth .osm-download-bounds {
+  background: #1a1a1a;
+  border-color: #333333;
+}
+
+.osm-download-interface.stealth .osm-download-option {
+  background: #000000;
+  border-color: #333333;
+}
+
+.osm-download-interface.stealth .osm-download-option:hover {
+  border-color: #555555;
+}
+
+.osm-download-interface.stealth .osm-download-option.recommended {
+  background: linear-gradient(135deg, #000000 0%, rgba(5, 150, 105, 0.1) 100%);
+}
+
+.osm-download-interface.stealth .osm-download-note {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.2);
+}
+
+.osm-download-interface.stealth .osm-note-text {
+  color: #fbbf24;
+}
+
+.osm-download-interface.stealth .osm-download-license {
+  background: #000000;
+  border-color: #333333;
+}

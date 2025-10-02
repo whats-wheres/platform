@@ -1,0 +1,1031 @@
+{% extends "admin/base_site.html" %}
+{% load i18n admin_urls static admin_modify %}
+
+{% block extrahead %}
+    {{ block.super }}
+    
+    <!-- Django Admin CSS -->
+    <link rel="stylesheet" href="{% static 'admin/css/changelists.css' %}">
+    <link rel="stylesheet" href="{% static 'admin/css/actions.css' %}">
+    
+    <!-- Django Admin JavaScript -->
+    <script src="{% static 'admin/js/actions.js' %}"></script>
+    
+    <style>
+        /* Hierarchical Tree View Styling */
+        .harvester-tree {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+        
+        .quick-select-section {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 15px 20px;
+            border-bottom: 1px solid #2196f3;
+        }
+        
+        .quick-select-section h3 {
+            margin: 0 0 10px 0;
+            color: #1565c0;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .quick-select-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .quick-select-item input[type="checkbox"] {
+            transform: scale(1.2);
+        }
+        
+        .quick-select-item label {
+            font-weight: 600;
+            color: #1565c0;
+            cursor: pointer;
+        }
+        
+        .quick-select-help {
+            font-size: 12px;
+            color: #1976d2;
+            margin-top: 4px;
+            font-style: italic;
+        }
+        
+        /* Category Tree Nodes */
+        .category-node {
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .category-node:last-child {
+            border-bottom: none;
+        }
+        
+        .category-header {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            background: #ffffff;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+        
+        .category-header:hover {
+            background: #f5f5f5;
+        }
+        
+        .category-header.expanded {
+            background: #fff3e0;
+            border-bottom: 1px solid #ffb74d;
+        }
+        
+        .expand-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+            text-align: center;
+            line-height: 20px;
+            font-size: 12px;
+            color: #666;
+            background: #f0f0f0;
+            border-radius: 3px;
+            transition: all 0.2s ease;
+        }
+        
+        .expand-icon.expanded {
+            background: #ff9800;
+            color: white;
+            transform: rotate(90deg);
+        }
+        
+        .category-checkbox {
+            margin-right: 10px;
+            transform: scale(1.15);
+        }
+        
+        .category-label {
+            flex: 1;
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+        }
+        
+        .category-count {
+            background: #007cba;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            min-width: 20px;
+            text-align: center;
+        }
+        
+        .selection-indicator {
+            margin-left: 8px;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-weight: 500;
+        }
+        
+        .selection-indicator.all {
+            background: #4caf50;
+            color: white;
+        }
+        
+        .selection-indicator.some {
+            background: #ff9800;
+            color: white;
+        }
+        
+        .selection-indicator.none {
+            background: #e0e0e0;
+            color: #666;
+        }
+        
+        /* Harvester Children */
+        .category-children {
+            display: none;
+            background: #fafafa;
+            border-top: 1px solid #e0e0e0;
+            padding: 8px 0;
+        }
+        
+        .category-children.expanded {
+            display: block;
+        }
+        
+        .harvester-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 20px 8px 50px;
+            transition: background 0.15s ease;
+            border-left: 3px solid transparent;
+        }
+        
+        .harvester-item:hover {
+            background: #f0f0f0;
+            border-left-color: #2196f3;
+        }
+        
+        .harvester-checkbox {
+            margin-right: 12px;
+            transform: scale(1.1);
+        }
+        
+        .harvester-info {
+            flex: 1;
+        }
+        
+        .harvester-name {
+            font-weight: 500;
+            color: #333;
+            font-size: 13px;
+            margin-bottom: 2px;
+        }
+        
+        .harvester-details {
+            font-size: 11px;
+            color: #666;
+            line-height: 1.3;
+        }
+        
+        /* Operation Configuration */
+        .operation-config {
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c8 100%);
+            padding: 20px;
+            border-top: 1px solid #4caf50;
+        }
+        
+        .operation-config h3 {
+            margin: 0 0 15px 0;
+            color: #2e7d32;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .config-row {
+            margin-bottom: 15px;
+        }
+        
+        .config-row label {
+            display: block;
+            font-weight: 600;
+            color: #2e7d32;
+            margin-bottom: 4px;
+            font-size: 13px;
+        }
+        
+        .config-row select,
+        .config-row input {
+            width: 100%;
+            max-width: 300px;
+            padding: 6px 10px;
+            border: 1px solid #a5d6a7;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+        
+        .config-help {
+            font-size: 11px;
+            color: #388e3c;
+            margin-top: 4px;
+            font-style: italic;
+        }
+        
+        /* Action buttons */
+        .action-controls {
+            background: #ffffff;
+            padding: 15px 20px;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .execute-button {
+            background: #007cba;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        
+        .execute-button:hover {
+            background: #005a87;
+        }
+
+        /* Target Type Selection Styling */
+        .target-type-section {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            padding: 15px 20px;
+            border-bottom: 1px solid #9c27b0;
+        }
+
+        .target-type-section h3 {
+            margin: 0 0 10px 0;
+            color: #7b1fa2;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .target-type-options {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .target-type-options input[type="radio"] {
+            transform: scale(1.2);
+            margin-right: 5px;
+        }
+
+        .target-type-options label {
+            font-weight: 600;
+            color: #7b1fa2;
+            cursor: pointer;
+            margin-right: 15px;
+        }
+
+        .target-type-help {
+            font-size: 12px;
+            color: #8e24aa;
+            margin-top: 4px;
+            font-style: italic;
+        }
+
+        /* Country Selection Section Styling */
+        .country-selection-section {
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 15px 20px;
+        }
+
+        .country-selection-section h3 {
+            margin: 0 0 15px 0;
+            color: #2e7d32;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .country-search {
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .country-search input {
+            flex: 1;
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .country-search button {
+            padding: 6px 12px;
+            border: 1px solid #4caf50;
+            background: #4caf50;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .country-search button:hover {
+            background: #45a049;
+        }
+
+        .country-search button:last-child {
+            background: #f44336;
+            border-color: #f44336;
+        }
+
+        .country-search button:last-child:hover {
+            background: #da190b;
+        }
+
+        /* Country Groups Styling */
+        .country-continent {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .continent-header {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            cursor: pointer;
+            user-select: none;
+            background: #ffffff;
+            transition: background 0.2s ease;
+        }
+
+        .continent-header:hover {
+            background: #f5f5f5;
+        }
+
+        .continent-header.expanded {
+            background: #e8f5e8;
+            border-bottom: 1px solid #4caf50;
+        }
+
+        .continent-countries {
+            display: none;
+            background: #fafafa;
+            padding: 5px 0 5px 30px;
+            border-left: 3px solid #4caf50;
+            margin-left: 20px;
+        }
+
+        .continent-countries.expanded {
+            display: block;
+        }
+
+        .country-item {
+            display: flex;
+            align-items: center;
+            padding: 4px 0;
+            border-left: 2px solid transparent;
+            transition: border-left-color 0.15s ease;
+        }
+
+        .country-item:hover {
+            border-left-color: #2196f3;
+        }
+
+        .country-checkbox {
+            margin-right: 10px;
+            transform: scale(1.1);
+        }
+
+        .country-label {
+            font-size: 13px;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .continent-checkbox {
+            margin-right: 10px;
+            transform: scale(1.15);
+        }
+
+        .continent-label {
+            flex: 1;
+            font-weight: 600;
+            color: #2e7d32;
+            font-size: 14px;
+        }
+
+        /* No Countries Message Styling */
+        .no-countries-message {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+            color: #856404;
+        }
+
+        .no-countries-message p {
+            margin: 5px 0;
+        }
+
+        .no-countries-message ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .no-countries-message li {
+            margin: 5px 0;
+        }
+    </style>
+{% endblock %}
+
+{% block title %}{% translate "Harvest Region Data" %} | {{ site_title|default:_('Django site admin') }}{% endblock %}
+
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+    <a href="{% url 'admin:index' %}">{% translate 'Home' %}</a>
+    &rsaquo; <a href="{% url 'admin:datasets_harvestregion_changelist' %}">{% translate 'Harvest Regions' %}</a>
+    &rsaquo; {% translate 'Harvest Data' %}
+</div>
+{% endblock %}
+
+{% block content %}
+<div id="content-main">
+    {% if action_form and action_form.errors %}
+        <p class="errornote">
+        {% if action_form.errors|length == 1 %}{% translate "Please correct the error below." %}{% else %}{% translate "Please correct the errors below." %}{% endif %}
+        </p>
+        {{ action_form.errors }}
+    {% endif %}
+    
+    <form action="" method="post" id="changelist-action-form" novalidate>
+        {% csrf_token %}
+        
+        <!-- Django Admin Actions Block - proper structure for actions.js -->
+        {% if action_form %}
+            {% block actions %}
+            <div class="actions">
+                {% block actions-form %}
+                    <label>{% translate "Action:" %} {{ action_form.action }}</label>
+                {% endblock %}
+                {% block actions-submit %}
+                    <button type="submit" class="button" title="{% translate "Run the selected action" %}" name="index" value="{{ action_index|default:0 }}" style="display: none;">{% translate "Go" %}</button>
+                {% endblock %}
+                {% block actions-counter %}
+                    <span class="action-counter" data-actions-icnt="0">0 of 0 selected</span>
+                {% endblock %}
+            </div>
+            {% endblock %}
+        {% endif %}
+        
+        {% if action_form %}
+            <div class="harvester-tree">
+                <!-- DEBUG INFORMATION (REMOVE AFTER FIXING) -->
+                <div style="background: #f0f8ff; border: 1px solid #0066cc; padding: 10px; margin: 10px 0; font-family: monospace; font-size: 11px;">
+                    <strong>🔍 DEBUG INFO:</strong><br>
+                    Action Form Type: {{ action_form|class_name }}<br>
+                    Has get_country_groups method: {% if action_form.get_country_groups %}YES{% else %}NO{% endif %}<br>
+                    Country Groups Count: {{ action_form.get_country_groups|length }}<br>
+                    {% if action_form.get_country_groups %}
+                        Country Groups: {{ action_form.get_country_groups }}<br>
+                    {% endif %}
+                    Form Fields:
+                    {% for field_name in action_form %}
+                        {{ field_name.name }}{% if not forloop.last %}, {% endif %}
+                    {% endfor %}<br>
+                    Has target_type field: {% if action_form.target_type %}YES{% else %}NO{% endif %}<br>
+                    Has countries field: {% if action_form.countries %}YES{% else %}NO{% endif %}
+                </div>
+
+                <!-- Target Type Selection Section -->
+                <div class="target-type-section">
+                    <h3>🎯 Harvest Target</h3>
+                    <div class="target-type-options">
+                        {{ action_form.target_type }}
+                    </div>
+                    <div class="target-type-help">{{ action_form.target_type.help_text }}</div>
+                    <!-- DEBUG: Manual test button -->
+                    <button type="button" onclick="debugFormData(); toggleTargetType();" style="margin: 10px; padding: 5px; background: #ff6600; color: white;">🔧 Debug & Test Toggle</button>
+                </div>
+
+                <!-- Country Selection Section (Initially Hidden) -->
+                <div class="country-selection-section" id="country-selection" style="display: none;">
+                    <h3>🌍 Select Countries</h3>
+                    <div class="country-search">
+                        <input type="text" id="country-search" placeholder="Search countries..." />
+                        <button type="button" id="select-all-countries">Select All</button>
+                        <button type="button" id="clear-all-countries">Clear All</button>
+                    </div>
+
+                    <div class="country-groups">
+                        {% for continent, countries in action_form.get_country_groups %}
+                            <div class="country-continent" data-continent="{{ continent }}">
+                                <div class="continent-header" onclick="toggleContinent('{{ continent }}')">
+                                    <span class="expand-icon" id="continent-icon-{{ continent }}">▶</span>
+                                    <input type="checkbox" class="continent-checkbox" id="continent-{{ continent }}" data-continent="{{ continent }}" onclick="event.stopPropagation();">
+                                    <label for="continent-{{ continent }}" class="continent-label">{{ continent }}</label>
+                                    <span class="selection-indicator none" id="continent-indicator-{{ continent }}">0/{{ countries|length }}</span>
+                                    <span class="country-count">{{ countries|length }}</span>
+                                </div>
+                                <div class="continent-countries" id="continent-countries-{{ continent }}">
+                                    {% for country_code, country_name in countries %}
+                                        <div class="country-item">
+                                            <input type="checkbox" name="countries" value="{{ country_code }}"
+                                                   id="country-{{ country_code }}" class="country-checkbox"
+                                                   data-continent="{{ continent }}" data-country-name="{{ country_name|lower }}">
+                                            <label for="country-{{ country_code }}" class="country-label">{{ country_name }}</label>
+                                        </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% empty %}
+                            <div class="no-countries-message">
+                                <p><strong>⚠️ No countries available</strong></p>
+                                <p>Countries have not been loaded into the database yet. Please run:</p>
+                                <pre style="background: #f5f5f5; padding: 10px; border-radius: 4px; margin: 10px 0;">
+docker-compose exec api python manage.py populate_countries</pre>
+                                <p>Or use region-based harvesting in the meantime.</p>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <!-- Quick Selection Section -->
+                <div class="quick-select-section">
+                    <h3>🚀 Quick Harvester Selection</h3>
+                    <div class="quick-select-item">
+                        {{ action_form.select_all_harvesters }}
+                        <label for="{{ action_form.select_all_harvesters.id_for_label }}">
+                            {{ action_form.select_all_harvesters.label }}
+                        </label>
+                    </div>
+                    <div class="quick-select-help">{{ action_form.select_all_harvesters.help_text }}</div>
+                </div>
+                
+                <!-- Hierarchical Category Tree -->
+                {% for category_info in action_form.get_categories_with_harvesters %}
+                    <div class="category-node" data-category="{{ category_info.name }}">
+                        <div class="category-header" onclick="toggleCategory('{{ category_info.name }}')">
+                            <span class="expand-icon" id="icon-{{ category_info.name }}">▶</span>
+                            <input type="checkbox" 
+                                   class="category-checkbox" 
+                                   id="category-{{ category_info.name }}"
+                                   data-category="{{ category_info.name }}"
+                                   onclick="event.stopPropagation();">
+                            <label for="category-{{ category_info.name }}" class="category-label">
+                                {{ category_info.display_name }} Sources
+                            </label>
+                            <span class="selection-indicator none" id="indicator-{{ category_info.name }}">
+                                0/{{ category_info.count }}
+                            </span>
+                            <span class="category-count">{{ category_info.count }}</span>
+                        </div>
+                        
+                        <div class="category-children" id="children-{{ category_info.name }}">
+                            {% for harvester in category_info.harvesters %}
+                                {% for field in action_form %}
+                                    {% if field.name == 'harvester_'|add:harvester.code %}
+                                        <div class="harvester-item">
+                                            <input type="checkbox" 
+                                                   class="harvester-checkbox" 
+                                                   name="{{ field.name }}"
+                                                   id="{{ field.id_for_label }}"
+                                                   data-category="{{ category_info.name }}"
+                                                   checked>
+                                            <div class="harvester-info">
+                                                <div class="harvester-name">{{ field.label }}</div>
+                                                <div class="harvester-details">{{ field.help_text }}</div>
+                                            </div>
+                                        </div>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endfor %}
+                
+                <!-- Operation Configuration -->
+                <div class="operation-config">
+                    <h3>🔧 Operation Configuration</h3>
+                    
+                    <div class="config-row">
+                        <label for="{{ action_form.operation_type.id_for_label }}">Operation Type</label>
+                        {{ action_form.operation_type }}
+                        <div class="config-help">{{ action_form.operation_type.help_text }}</div>
+                    </div>
+                    
+                    <div class="config-row">
+                        <label for="{{ action_form.max_results.id_for_label }}">Max Results per Harvester</label>
+                        {{ action_form.max_results }}
+                        <div class="config-help">{{ action_form.max_results.help_text }}</div>
+                    </div>
+                </div>
+                
+                <!-- Action Controls -->
+                <div class="action-controls">
+                    <div>
+                        <label>Selected Harvesters: <span id="selected-count">0</span></label>
+                    </div>
+                    <button type="submit" class="execute-button" name="index" value="{{ action_index }}">
+                        Execute Harvest
+                    </button>
+                </div>
+            </div>
+        {% endif %}
+        
+        {% for field in action_form.hidden_fields %}{{ field }}{% endfor %}
+        
+        {% if action_form.select_across %}
+            <input type="hidden" name="select_across" value="{{ action_form.select_across.value|default:0 }}">
+        {% endif %}
+    </form>
+</div>
+    
+    <script>
+        (function() {
+            // Update Django's action counter with proper format
+            function updateSelectedCount() {
+                const checkedHarvesters = document.querySelectorAll('.harvester-checkbox:checked');
+                const totalHarvesters = document.querySelectorAll('.harvester-checkbox');
+                const count = checkedHarvesters.length;
+                const total = totalHarvesters.length;
+                
+                // Update our custom counter
+                const selectedCountSpan = document.getElementById('selected-count');
+                if (selectedCountSpan) {
+                    selectedCountSpan.textContent = count;
+                }
+                
+                // Update Django's action counter with proper format
+                const actionCounter = document.querySelector('span.action-counter');
+                if (actionCounter) {
+                    const countText = count === 1 ? 
+                        `${count} of ${total} selected` : 
+                        `${count} of ${total} selected`;
+                    actionCounter.textContent = countText;
+                    actionCounter.setAttribute('data-actions-icnt', total);
+                }
+            }
+            // Target type switching functionality
+            function toggleTargetType() {
+                try {
+                    console.log('🔄 toggleTargetType() called');
+
+                    const targetTypeRadio = document.querySelector('input[name="target_type"]:checked');
+                    const countrySelection = document.getElementById('country-selection');
+
+                    console.log('Radio button element:', targetTypeRadio);
+                    console.log('Country selection div:', countrySelection);
+
+                    if (!targetTypeRadio) {
+                        console.error('❌ No target_type radio button found or selected');
+                        // List all radio buttons for debugging
+                        const allRadios = document.querySelectorAll('input[name="target_type"]');
+                        console.log('All target_type radios found:', allRadios.length);
+                        allRadios.forEach((radio, index) => {
+                            console.log(`  Radio ${index}: value="${radio.value}", checked=${radio.checked}`);
+                        });
+                        return;
+                    }
+
+                    if (!countrySelection) {
+                        console.error('❌ Country selection div not found');
+                        console.log('Looking for element with id="country-selection"...');
+                        return;
+                    }
+
+                    const targetType = targetTypeRadio.value;
+                    console.log('✅ Target type changed to:', targetType);
+
+                    if (targetType === 'countries') {
+                        console.log('🌍 Showing country selection interface...');
+                        countrySelection.style.display = 'block';
+                        console.log('✅ Country selection display set to block');
+
+                        // Double check it's actually visible
+                        const computedDisplay = window.getComputedStyle(countrySelection).display;
+                        console.log('Computed display value:', computedDisplay);
+                    } else {
+                        console.log('🚫 Hiding country selection interface...');
+                        countrySelection.style.display = 'none';
+                        console.log('✅ Country selection hidden');
+                    }
+                } catch (error) {
+                    console.error('💥 Error in toggleTargetType:', error);
+                    console.error('Stack trace:', error.stack);
+                }
+            }
+
+            // Continent expand/collapse functionality for countries
+            window.toggleContinent = function(continentName) {
+                const icon = document.getElementById('continent-icon-' + continentName);
+                const countries = document.getElementById('continent-countries-' + continentName);
+                const header = countries.parentElement.querySelector('.continent-header');
+
+                if (countries.classList.contains('expanded')) {
+                    countries.classList.remove('expanded');
+                    icon.classList.remove('expanded');
+                    header.classList.remove('expanded');
+                    icon.textContent = '▶';
+                } else {
+                    countries.classList.add('expanded');
+                    icon.classList.add('expanded');
+                    header.classList.add('expanded');
+                    icon.textContent = '▼';
+                }
+            };
+
+            // Update continent selection indicators
+            function updateContinentIndicator(continentName) {
+                const checkboxes = document.querySelectorAll(`input[data-continent="${continentName}"].country-checkbox`);
+                const continentCheckbox = document.getElementById(`continent-${continentName}`);
+                const indicator = document.getElementById(`continent-indicator-${continentName}`);
+
+                const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+                const total = checkboxes.length;
+
+                // Update indicator
+                indicator.textContent = `${checked}/${total}`;
+                indicator.className = 'selection-indicator ' + (
+                    checked === 0 ? 'none' :
+                    checked === total ? 'all' : 'some'
+                );
+
+                // Update continent checkbox
+                if (checked === 0) {
+                    continentCheckbox.checked = false;
+                    continentCheckbox.indeterminate = false;
+                } else if (checked === total) {
+                    continentCheckbox.checked = true;
+                    continentCheckbox.indeterminate = false;
+                } else {
+                    continentCheckbox.checked = false;
+                    continentCheckbox.indeterminate = true;
+                }
+            }
+
+            // Country search functionality
+            function filterCountries() {
+                const searchTerm = document.getElementById('country-search').value.toLowerCase();
+                const countryItems = document.querySelectorAll('.country-item');
+                const continentHeaders = document.querySelectorAll('.continent-header');
+
+                countryItems.forEach(item => {
+                    const countryName = item.querySelector('.country-checkbox').getAttribute('data-country-name');
+                    const matches = countryName.includes(searchTerm);
+                    item.style.display = matches ? 'flex' : 'none';
+                });
+
+                // Show/hide continent headers based on visible countries
+                continentHeaders.forEach(header => {
+                    const continent = header.querySelector('.continent-checkbox').getAttribute('data-continent');
+                    const visibleCountries = document.querySelectorAll(`input[data-continent="${continent}"].country-checkbox`);
+                    const hasVisibleCountries = Array.from(visibleCountries).some(cb =>
+                        cb.closest('.country-item').style.display !== 'none'
+                    );
+
+                    const continentDiv = header.closest('.country-continent');
+                    continentDiv.style.display = hasVisibleCountries ? 'block' : 'none';
+                });
+            }
+
+            // Category expand/collapse functionality
+            window.toggleCategory = function(categoryName) {
+                const icon = document.getElementById('icon-' + categoryName);
+                const children = document.getElementById('children-' + categoryName);
+                const header = children.parentElement.querySelector('.category-header');
+                
+                if (children.classList.contains('expanded')) {
+                    children.classList.remove('expanded');
+                    icon.classList.remove('expanded');
+                    header.classList.remove('expanded');
+                    icon.textContent = '▶';
+                } else {
+                    children.classList.add('expanded');
+                    icon.classList.add('expanded');
+                    header.classList.add('expanded');
+                    icon.textContent = '▼';
+                }
+            };
+            
+            // Update selection indicators
+            function updateCategoryIndicator(categoryName) {
+                const checkboxes = document.querySelectorAll(`input[data-category="${categoryName}"].harvester-checkbox`);
+                const categoryCheckbox = document.getElementById(`category-${categoryName}`);
+                const indicator = document.getElementById(`indicator-${categoryName}`);
+                
+                const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+                const total = checkboxes.length;
+                
+                // Update indicator
+                indicator.textContent = `${checked}/${total}`;
+                indicator.className = 'selection-indicator ' + (
+                    checked === 0 ? 'none' : 
+                    checked === total ? 'all' : 'some'
+                );
+                
+                // Update category checkbox
+                if (checked === 0) {
+                    categoryCheckbox.checked = false;
+                    categoryCheckbox.indeterminate = false;
+                } else if (checked === total) {
+                    categoryCheckbox.checked = true;
+                    categoryCheckbox.indeterminate = false;
+                } else {
+                    categoryCheckbox.checked = false;
+                    categoryCheckbox.indeterminate = true;
+                }
+            }
+            
+            // Debug function for template
+            function debugFormData() {
+                console.log('=== TEMPLATE DEBUG ===');
+                console.log('Action form exists:', document.querySelector('form#changelist-action-form') ? 'YES' : 'NO');
+                console.log('Target type radios:', document.querySelectorAll('input[name="target_type"]').length);
+                console.log('Country selection div:', document.getElementById('country-selection') ? 'YES' : 'NO');
+                console.log('Country groups div:', document.querySelector('.country-groups') ? 'YES' : 'NO');
+                console.log('Country continents:', document.querySelectorAll('.country-continent').length);
+                console.log('Country checkboxes:', document.querySelectorAll('.country-checkbox').length);
+
+                // Check current radio selection
+                const selectedRadio = document.querySelector('input[name="target_type"]:checked');
+                console.log('Current selection:', selectedRadio ? selectedRadio.value : 'NONE');
+
+                // Check if country selection div has proper styling
+                const countryDiv = document.getElementById('country-selection');
+                if (countryDiv) {
+                    console.log('Country div display:', countryDiv.style.display);
+                    console.log('Country div computed display:', window.getComputedStyle(countryDiv).display);
+                }
+
+                console.log('=== END TEMPLATE DEBUG ===');
+            }
+
+            // Initialize when DOM is ready
+            document.addEventListener('DOMContentLoaded', function() {
+                // Run debugging first
+                console.log('🔍 DOM loaded, running debug check...');
+                debugFormData();
+                // Target Type Selection Event Listeners
+                const targetTypeRadios = document.querySelectorAll('input[name="target_type"]');
+                targetTypeRadios.forEach(radio => {
+                    radio.addEventListener('change', toggleTargetType);
+                });
+
+                // Initialize target type display
+                toggleTargetType();
+
+                // Country Search Event Listener
+                const countrySearchInput = document.getElementById('country-search');
+                if (countrySearchInput) {
+                    countrySearchInput.addEventListener('input', filterCountries);
+                }
+
+                // Select All Countries Button
+                const selectAllCountriesBtn = document.getElementById('select-all-countries');
+                if (selectAllCountriesBtn) {
+                    selectAllCountriesBtn.addEventListener('click', function() {
+                        document.querySelectorAll('.country-checkbox').forEach(cb => cb.checked = true);
+
+                        // Update all continent indicators
+                        const continents = new Set();
+                        document.querySelectorAll('.country-checkbox').forEach(cb => {
+                            continents.add(cb.getAttribute('data-continent'));
+                        });
+                        continents.forEach(continent => updateContinentIndicator(continent));
+                    });
+                }
+
+                // Clear All Countries Button
+                const clearAllCountriesBtn = document.getElementById('clear-all-countries');
+                if (clearAllCountriesBtn) {
+                    clearAllCountriesBtn.addEventListener('click', function() {
+                        document.querySelectorAll('.country-checkbox').forEach(cb => cb.checked = false);
+
+                        // Update all continent indicators
+                        const continents = new Set();
+                        document.querySelectorAll('.country-checkbox').forEach(cb => {
+                            continents.add(cb.getAttribute('data-continent'));
+                        });
+                        continents.forEach(continent => updateContinentIndicator(continent));
+                    });
+                }
+
+                // Continent Checkbox Event Listeners
+                document.querySelectorAll('.continent-checkbox').forEach(function(continentCheckbox) {
+                    continentCheckbox.addEventListener('change', function() {
+                        const continentName = this.getAttribute('data-continent');
+                        const isChecked = this.checked;
+
+                        // Toggle all countries in this continent
+                        document.querySelectorAll(`input[data-continent="${continentName}"].country-checkbox`).forEach(function(countryCheckbox) {
+                            countryCheckbox.checked = isChecked;
+                        });
+
+                        updateContinentIndicator(continentName);
+                    });
+                });
+
+                // Individual Country Checkbox Event Listeners
+                document.querySelectorAll('.country-checkbox').forEach(function(countryCheckbox) {
+                    countryCheckbox.addEventListener('change', function() {
+                        const continentName = this.getAttribute('data-continent');
+                        updateContinentIndicator(continentName);
+                    });
+                });
+
+                // Initialize all continent indicators
+                const continents = new Set();
+                document.querySelectorAll('.country-checkbox').forEach(cb => {
+                    continents.add(cb.getAttribute('data-continent'));
+                });
+                continents.forEach(continent => updateContinentIndicator(continent));
+
+                // Select All functionality
+                const selectAllCheckbox = document.getElementById('{{ action_form.select_all_harvesters.id_for_label }}');
+                if (selectAllCheckbox) {
+                    selectAllCheckbox.addEventListener('change', function() {
+                        const isChecked = this.checked;
+                        
+                        // Toggle all harvester checkboxes
+                        document.querySelectorAll('.harvester-checkbox').forEach(function(checkbox) {
+                            checkbox.checked = isChecked;
+                        });
+                        
+                        // Update all category indicators
+                        {% for category_info in action_form.get_categories_with_harvesters %}
+                            updateCategoryIndicator('{{ category_info.name }}');
+                        {% endfor %}
+                        
+                        // Update selected count
+                        updateSelectedCount();
+                    });
+                }
+                
+                // Category checkbox functionality
+                document.querySelectorAll('.category-checkbox').forEach(function(categoryCheckbox) {
+                    categoryCheckbox.addEventListener('change', function() {
+                        const categoryName = this.dataset.category;
+                        const isChecked = this.checked;
+                        
+                        // Toggle all harvesters in this category
+                        document.querySelectorAll(`input[data-category="${categoryName}"].harvester-checkbox`).forEach(function(harvesterCheckbox) {
+                            harvesterCheckbox.checked = isChecked;
+                        });
+                        
+                        updateCategoryIndicator(categoryName);
+                        updateSelectedCount();
+                        
+                        // Update "Select All" if needed
+                        if (!isChecked && selectAllCheckbox) {
+                            selectAllCheckbox.checked = false;
+                        }
+                    });
+                });
+                
+                // Individual harvester checkbox functionality
+                document.querySelectorAll('.harvester-checkbox').forEach(function(harvesterCheckbox) {
+                    harvesterCheckbox.addEventListener('change', function() {
+                        const categoryName = this.dataset.category;
+                        updateCategoryIndicator(categoryName);
+                        updateSelectedCount();
+                        
+                        // Update "Select All" if any harvester is unchecked
+                        if (!this.checked && selectAllCheckbox) {
+                            selectAllCheckbox.checked = false;
+                        }
+                    });
+                });
+                
+                // Initialize all category indicators
+                {% for category_info in action_form.get_categories_with_harvesters %}
+                    updateCategoryIndicator('{{ category_info.name }}');
+                {% endfor %}
+                
+                // Initialize selected count
+                updateSelectedCount();
+                
+                // Expand first category by default
+                {% if action_form.get_categories_with_harvesters %}
+                    toggleCategory('{{ action_form.get_categories_with_harvesters.0.name }}');
+                {% endif %}
+            });
+        })();
+    </script>
+{% endblock %}

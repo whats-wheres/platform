@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe to What's Where</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&family=Open+Sans:wght@400;500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            background-color: #050000;
+            color: #e8e8e8;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background-color: #0a0505;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 48px 32px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            margin-bottom: 32px;
+        }
+
+        .logo {
+            margin-bottom: 16px;
+        }
+
+        .logo svg {
+            width: 60px;
+            height: 60px;
+        }
+
+        .brand-title {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.875rem;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            letter-spacing: -0.025em;
+        }
+
+        .tagline {
+            font-size: 0.875rem;
+            color: rgba(232, 232, 232, 0.7);
+            margin-bottom: 24px;
+        }
+
+        .product {
+            background-color: #0f0a0a;
+            border: 1px solid rgba(232, 232, 232, 0.1);
+            border-radius: 12px;
+            padding: 32px 24px;
+            margin-bottom: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+        }
+
+        .product-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 16px;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #ffffff;
+        }
+
+        .description h3 {
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.5rem;
+            color: #e8e8e8;
+            margin-bottom: 8px;
+        }
+
+        .description h5 {
+            font-size: 1.125rem;
+            color: #6bff25;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .plan-features {
+            text-align: left;
+            margin: 24px 0;
+        }
+
+        .plan-features h4 {
+            font-size: 0.875rem;
+            color: #b88af4;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .plan-features ul {
+            list-style: none;
+        }
+
+        .plan-features li {
+            font-size: 0.875rem;
+            color: #e8e8e8;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .plan-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #6bff25;
+            font-weight: bold;
+        }
+
+        .checkout-form {
+            width: 100%;
+        }
+
+        .checkout-button {
+            width: 100%;
+            background: linear-gradient(135deg, #b88af4, #9bb1d6, #6bff25);
+            color: #ffffff;
+            border: none;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .checkout-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(184, 138, 244, 0.3);
+        }
+
+        .checkout-button:active {
+            transform: translateY(0);
+        }
+
+        .security-note {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.6);
+            margin-top: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .security-note::before {
+            content: '🔒';
+            font-size: 0.875rem;
+        }
+
+        .footer {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(232, 232, 232, 0.1);
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            color: rgba(232, 232, 232, 0.7);
+        }
+
+        .footer-link {
+            color: #6bff25;
+            text-decoration: none;
+        }
+
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 32px 20px;
+                margin: 0 10px;
+            }
+
+            .brand-title {
+                font-size: 1.5rem;
+            }
+
+            .description h3 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                    <path d="M2 12h20"/>
+                </svg>
+            </div>
+            <h1 class="brand-title">What's Where</h1>
+            <p class="tagline">Comprehensive Geospatial Data Platform</p>
+        </div>
+
+        <div class="product">
+            <div class="product-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14px" height="16px" viewBox="0 0 14 16" version="1.1">
+                    <g id="Flow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                        <g id="0-Default" transform="translate(-121.000000, -40.000000)" fill="currentColor">
+                            <path d="M127,50 L126,50 C123.238576,50 121,47.7614237 121,45 C121,42.2385763 123.238576,40 126,40 L135,40 L135,56 L133,56 L133,42 L129,42 L129,56 L127,56 L127,50 Z M127,48 L127,42 L126,42 C124.343146,42 123,43.3431458 123,45 C123,46.6568542 124.343146,48 126,48 L127,48 Z" id="Pilcrow"/>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+            <div class="description">
+                <h3>Starter Plan</h3>
+                <h5>£20.00 / month</h5>
+                <div class="plan-features">
+                    <h4>What's Included:</h4>
+                    <ul>
+                        <li>Access to comprehensive geospatial datasets</li>
+                        <li>API access with 1,000 requests per month</li>
+                        <li>Basic search and filtering capabilities</li>
+                        <li>Email support</li>
+                        <li>Export data in multiple formats</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <form class="checkout-form" action="/create-checkout-session" method="POST">
+            <input type="hidden" name="lookup_key" value="{{PRICE_LOOKUP_KEY}}" />
+            <button class="checkout-button" type="submit">
+                Subscribe to Starter Plan
+            </button>
+            <p class="security-note">
+                Secure payment powered by Stripe
+            </p>
+        </form>
+
+        <div class="footer">
+            <p class="footer-text">
+                Questions? Contact us at <a href="mailto:support@whatswhere.com" class="footer-link">support@whatswhere.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

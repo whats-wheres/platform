@@ -1,0 +1,69 @@
+# Backup of db_users service configuration for rollback purposes
+# Created during users database removal process
+# Use this file to restore the db_users service if rollback is needed
+
+# This is the complete db_users service configuration that was removed
+# from the main docker-compose.yml file
+
+services:
+  db_users:
+    build: ./db
+    environment:
+      POSTGRES_DB: ${USERS_DB_NAME:-gis_users}
+      POSTGRES_USER: ${USERS_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${USERS_DB_PASSWORD:-postgres}
+      APP_USER: gis_users_app
+      APP_PASSWORD: ${USERS_DB_APP_PASSWORD:-users_app_password}
+    volumes:
+      - users_db_data:/var/lib/postgresql/data/
+      - ./db/init/users:/docker-entrypoint-initdb.d/:ro
+    networks:
+      - backend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${USERS_DB_USER:-postgres} -d ${USERS_DB_NAME:-gis_users}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: '0.25'
+
+# Networks (for reference - should already exist in main compose file)
+networks:
+  backend:
+    driver: bridge
+    internal: true
+
+# Volumes that were removed from main compose file
+volumes:
+  users_db_data:
+
+# ROLLBACK INSTRUCTIONS
+# ====================
+# 
+# To restore the db_users service:
+# 
+# 1. Add the above db_users service block back to the main docker-compose.yml file
+# 2. Add the users_db_data volume to the volumes section of docker-compose.yml
+# 3. Ensure the networks section includes the backend network
+# 4. Run: docker-compose up -d db_users
+# 5. Restore database data from backup
+# 
+# Environment variables needed:
+# - USERS_DB_NAME (default: gis_users)
+# - USERS_DB_USER (default: postgres)
+# - USERS_DB_PASSWORD (default: postgres)
+# - USERS_DB_APP_PASSWORD (default: users_app_password)
+# 
+# Service details:
+# - Database: PostgreSQL with PostGIS
+# - Port: 5432 (internal to Docker network)
+# - Volume: users_db_data for persistence
+# - Health check: pg_isready
+# - Resource limits: 512M memory, 0.25 CPU
+# 
+# Created: $(date)
+# Purpose: Backup for rollback capability during Supabase migration

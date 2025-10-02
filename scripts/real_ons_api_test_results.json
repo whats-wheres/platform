@@ -1,0 +1,4205 @@
+{
+  "connectivity": true,
+  "datasets": [
+    {
+      "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "ONS Postcode Directory",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip",
+          "Metadata"
+        ],
+        "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This is the ONS Postcode Directory (ONSPD) for the United Kingdom as at November 2024 in Comma Separated Variable (CSV) and ASCII text (TXT) formats. This file contains the multi CSVs so that postcode areas can be opened in MS Excel. To download the zip file click the Download button. The ONSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other area geographies. It also links postcodes to pre-2002 health areas, 1991 Census enumeration districts for England and Wales, 2001 Census Output Areas (OA) and Super Output Areas (SOA) for England and Wales, 2001 Census OAs and SOAs for Northern Ireland and 2001 Census OAs and Data Zones (DZ) for Scotland. It also contains 2021 Census OAs and SOAs for England, Wales and Northern Ireland and 2021 Census OAs for Scotland. It helps support the production of area-based statistics from postcoded data. The ONSPD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSPD is issued quarterly. (File size - 233 MB) Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights.</span>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:Tahoma, sans-serif; font-size:14.6667px;' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "ONS Postcode Directory (November 2024) for the UK",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1758193667000,
+        "avgRating": 0,
+        "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+        "categories": [],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/b54177d3d7264cd6ad89e74dd9c1391d.png",
+        "lastViewed": 1758189600000,
+        "thumbnail": "thumbnail/thumbnail.JPEG",
+        "languages": [],
+        "created": 1732610562000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "ONSPD",
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kindom",
+          "ONS Postcode Directory",
+          "ZIP File",
+          "2024",
+          "PRD_ONSPD",
+          "NOV_2024"
+        ],
+        "numViews": 19623,
+        "numComments": 0,
+        "size": 238075745,
+        "listed": false,
+        "scoreCompleteness": 88,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "ONSPD_NOV_2024.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/b54177d3d7264cd6ad89e74dd9c1391d"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "92550afb86cb49c6b18aa69434c15d15",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.503897,
+              61.037007
+            ],
+            [
+              2.086911,
+              61.037007
+            ],
+            [
+              2.086911,
+              49.791201
+            ],
+            [
+              -8.503897,
+              49.791201
+            ],
+            [
+              -8.503897,
+              61.037007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Documents",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.503897,
+                61.037007
+              ],
+              [
+                2.086911,
+                61.037007
+              ],
+              [
+                2.086911,
+                49.791201
+              ],
+              [
+                -8.503897,
+                49.791201
+              ],
+              [
+                -8.503897,
+                61.037007
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip",
+          "Metadata"
+        ],
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This User Guide contains information about the NSPL including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 626 KB)</span></span></p>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1757606825000,
+        "avgRating": 0,
+        "id": "92550afb86cb49c6b18aa69434c15d15",
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": null,
+        "lastViewed": 1757595600000,
+        "thumbnail": "thumbnail/thumbnail.png",
+        "languages": [],
+        "created": 1755705156000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Documents",
+          "User Guide",
+          "Postcode Products",
+          "ZIP File",
+          "United Kingdom",
+          "NSPL",
+          "National Statistics Postcode Lookup",
+          "2025",
+          "DOC_NSPL_UG",
+          "AUG_2025"
+        ],
+        "numViews": 148,
+        "numComments": 0,
+        "size": 640920,
+        "listed": false,
+        "scoreCompleteness": 83,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSPL_User_Guide_Aug_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/92550afb86cb49c6b18aa69434c15d15"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "aa9271a697ae43d2af152765af9f159d",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "snippet": "Documents",
+        "extent": null,
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "<p>This User Guide contains information about the ONSPD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 853 KB)</p>",
+        "licenseInfo": "<p><a style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(0, 97, 155); font-family:Tahoma, sans-serif; font-size:14.6667px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "ONS Postcode Directory (August 2025) User Guide",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755706495000,
+        "avgRating": 0,
+        "id": "aa9271a697ae43d2af152765af9f159d",
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": null,
+        "lastViewed": -1,
+        "thumbnail": "thumbnail/thumbnail1755706365546.png",
+        "languages": [],
+        "created": 1755705099000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Documents",
+          "User Guide",
+          "Postcode Products",
+          "ZIP File",
+          "United Kingdom",
+          "ONSPD",
+          "ONS Postcode Directory",
+          "2025",
+          "DOC_ONSPD_UG",
+          "AUG_2025"
+        ],
+        "numViews": 0,
+        "numComments": 0,
+        "size": 873559,
+        "listed": false,
+        "scoreCompleteness": 81,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "ONSPD_User_Guide_Aug_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/aa9271a697ae43d2af152765af9f159d"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "161afaa250aa420e88cd211085dcf8a1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This file contains the 'Extract' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a selection of health geographies. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File size - 9 MB)</span></span></p>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755696870000,
+        "avgRating": 0,
+        "id": "161afaa250aa420e88cd211085dcf8a1",
+        "categories": [
+          "/Categories/Postcode Products/NHS Postcode Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": null,
+        "lastViewed": -1,
+        "thumbnail": "thumbnail/thumbnail.png",
+        "languages": [],
+        "created": 1755693754000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "NHSPD",
+          "NHS Postcode Directory",
+          "2025",
+          "PRD_NHSPD",
+          "Extract",
+          "AUG_025"
+        ],
+        "numViews": 0,
+        "numComments": 0,
+        "size": 9879412,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NHSPD_AUG_2025_UK_EXTRACT.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/161afaa250aa420e88cd211085dcf8a1"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "402152391b1f459598a8ce5bed1b6cf8",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p>This file contains the 'Full' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other geographies. It also links postcodes to pre-2002 health areas and 2001 Census, 2011 Census and 2021 Census Output Areas and Super Output Areas. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. (File Size - 110 MB)</p>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "NHS Postcode Directory for the UK Full (August 2025)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755696793000,
+        "avgRating": 0,
+        "id": "402152391b1f459598a8ce5bed1b6cf8",
+        "categories": [
+          "/Categories/Postcode Products/NHS Postcode Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": null,
+        "lastViewed": -1,
+        "thumbnail": "thumbnail/thumbnail.png",
+        "languages": [],
+        "created": 1755693585000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "NHSPD",
+          "NHS Postcode Directory",
+          "FULL",
+          "ZIP File",
+          "2025",
+          "AUG_2025",
+          "PRD_NHSPD"
+        ],
+        "numViews": 0,
+        "numComments": 0,
+        "size": 115829734,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NHSPD_AUG_2025_UK_FULL.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/402152391b1f459598a8ce5bed1b6cf8"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "c57ec6ce5a6a42669b27d6fc7b007500",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6,
+              56
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -6,
+              49.9
+            ],
+            [
+              -6,
+              56
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Lookup",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -6,
+                56
+              ],
+              [
+                2,
+                56
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -6,
+                49.9
+              ],
+              [
+                -6,
+                56
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p><span style='font-size:13pt;'>This CSV file provides a lookup\nof postcodes in England and Wales (</span><span style='font-size:17.3333px;'>best-fitted from</span><span style='font-size:17.3333px;'>\u00a02021 Census Output Areas)\u00a0</span><span style='font-size:13pt;'>as at January 2024 to the new Westminster\nParliamentary Constituencies that were operable from 4th July 2024.\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 18MB).</span><br /></p>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "Postcode (January 2024) to OA (2021) to Westminster Parliamentary Constituencies (July 2024) Lookup in EW",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755090998000,
+        "avgRating": 0,
+        "id": "c57ec6ce5a6a42669b27d6fc7b007500",
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/c57ec6ce5a6a42669b27d6fc7b007500.png",
+        "lastViewed": 1755075600000,
+        "thumbnail": "thumbnail/c57ec6ce5a6a42669b27d6fc7b007500.png",
+        "languages": [],
+        "created": 1705398530000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Future_Parlicons",
+          "2024",
+          "July_2024",
+          "LATEST",
+          "JUL_2024",
+          "PCD",
+          "Postcode",
+          "Postcode Products",
+          "Postcodes",
+          "PCON",
+          "United Kingdom",
+          "Westminster Parliamentary Constituencies",
+          "UK"
+        ],
+        "numViews": 986,
+        "numComments": 0,
+        "size": 18729626,
+        "listed": false,
+        "scoreCompleteness": 83,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "pcd_pcon_ew_lu_jan_24.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/c57ec6ce5a6a42669b27d6fc7b007500"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "f60c78533aa7462cb934bb4a81afc1e0",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Lookup",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='font-family:inherit; font-size:13pt;'>This CSV file provides a lookup of postcodes in the United Kingdom as at February 2024 to the new Westminster Parliamentary Constituencies that became operable on the 4th July 2024.</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 20MB). N.B. This v2 release includes updated Scottish Westminster Parliamentary codes for the following five constituencies:</span><br /></p><p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000006 \u2013 Ayr, Carrick and Cumnock \u2013 new code = S14000107<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000008 \u2013 Berwickshire, Roxburgh and Selkirk \u2013 new code = S14000108<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000010 \u2013 Central Ayrshire \u2013 new code = S14000109<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000040 \u2013 Kilmarnock and Loudoun \u2013 new code = S14000110<br /></span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>S14000058 \u2013 West Aberdeenshire and Kincardine \u2013 new code = S14000111</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'><br /></span></p>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "Postcode (February 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK (V2)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755090983000,
+        "avgRating": 0,
+        "id": "f60c78533aa7462cb934bb4a81afc1e0",
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/f60c78533aa7462cb934bb4a81afc1e0.png",
+        "lastViewed": 1755068400000,
+        "thumbnail": "thumbnail/f60c78533aa7462cb934bb4a81afc1e0.png",
+        "languages": [],
+        "created": 1713419712000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Future_Parlicons",
+          "2024",
+          "July_2024",
+          "LATEST",
+          "JUL_2024",
+          "PCD",
+          "Postcode",
+          "Postcode Products",
+          "Postcodes",
+          "PCON",
+          "United Kingdom",
+          "Westminster Parliamentary Constituencies",
+          "UK"
+        ],
+        "numViews": 488,
+        "numComments": 0,
+        "size": 20157463,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "pcd_pcon_uk_lu_feb_24_v2.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/f60c78533aa7462cb934bb4a81afc1e0"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "c76505c063a94c7482cd2de996856e2d",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "snippet": "Postcode Lookup",
+        "extent": null,
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>A best-fit lookup between postcodes, 2021 Census Output Areas (OA), Workplace Zones (WZ), Lower Layer Super Output Areas (LSOA), Middle Layer Super Output Areas (MSOA) and current local authority districts (LAD) along with OA, WZ, and LAD classifications as at</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>\u00a0May 2024 in the UK. Postcodes are best-fitted by plotting the location of the postcode's mean address into the areas of the output geographies.\u00a0</span><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>(File size 44MB).</span><div style='font-size:17px; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif !important;'><font style='font-family:inherit;'>Field Names - PCD7, PCD8, PCDS, DOINTR, DOTERM, USERTYPE, OSEAST1M, OSNRTH1M, OA21CD, OAC11CD, OAC11NM, WZ11CD, WZC11CD, WZC11NM, LSOA21CD, LSOA21NM, MSOA21CD, MSOA21NM, LADCD, LADNM, LADNMW, LACCD, LACNM</font></div><div style='font-size:17px; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif !important;'><font style='font-family:inherit;'>Field Types - All Text</font></div><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>Field Lengths - 7, 8, 8, 6, 6, 1, 6, 7, 9, 3, 48, 9, 2, 60, 9, 63, 9, 35, 9, 36, 35, 3, 48</span>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "Postcode to OA (2021) to LSOA to MSOA to LAD with 2011 Classifications (May 2024) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1755081399000,
+        "avgRating": 0,
+        "id": "c76505c063a94c7482cd2de996856e2d",
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/c76505c063a94c7482cd2de996856e2d.png",
+        "lastViewed": 1755079200000,
+        "thumbnail": "thumbnail/c76505c063a94c7482cd2de996856e2d.png",
+        "languages": [],
+        "created": 1719335598000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Postcode",
+          "Output Area",
+          "Super Output Area",
+          "OA",
+          "LSOA",
+          "MSOA",
+          "LAD",
+          "UK",
+          "Output Area Classification",
+          "Local Authority Classification",
+          "Workplace Zone Classification",
+          "classification",
+          "Latest_Lookups",
+          "Latest Lookups",
+          "2024",
+          "MAY_2024",
+          "LUP_BFT_PCD_OA21_OAC11",
+          "Lookup",
+          "Output Areas",
+          "Lower Layer Super Output Area",
+          "Lower Layer Super Output Areas",
+          "Middle Layer Super Output Area",
+          "Middle Layer Super Output Areas",
+          "Local Authority District",
+          "Local Authority Districts",
+          "NSPCL",
+          "Lookups",
+          "Postcode Lookups",
+          "Super Output Area Classification",
+          "Postcode to Output Area Hierarchy with Classifications Lookup",
+          "latest lookups",
+          "Postcodes"
+        ],
+        "numViews": 1485,
+        "numComments": 0,
+        "size": 45438257,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSP21CL_MAY24_UK_LU.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/c76505c063a94c7482cd2de996856e2d"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "3deef63d49604b50924d35209bf94d98",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Standard Area Measurements",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -7.9,
+                61
+              ],
+              [
+                2,
+                61
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -7.9,
+                49.9
+              ],
+              [
+                -7.9,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p><span style='color:#000000; font-family:inherit;'><font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This zip file contains the Standard Area Measurements (SAM) for the National Parks in Great Britain as at 31 December 2021 in CSV and XLSX format.&nbsp;All measurements provided are \u2018flat\u2019 as they do not take into account variations in relief e.g. mountains and valleys. Measurements are given in&nbsp;hectares (10,000 square metres) to 2 decimal places. Four types of measurements are included: total extent (AREAEHECT), area to mean high water (coastline) (AREACHECT), area of inland water (AREAIHECT) and area to mean high water excluding area of inland water (land area) (AREALHECT). The Eurostat-recommended approach is to use the \u2018land area\u2019 measurement to compile population density figures.</font></span></p><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><br />&nbsp;</div><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='color:#000000; font-size:medium;'><font style='font-family:inherit;'>Click the Download button to download the file (83 KB)</font></span></div>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "Standard Area Measurements for National Parks (December 2021) in GB",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900739000,
+        "avgRating": 0,
+        "id": "3deef63d49604b50924d35209bf94d98",
+        "categories": [
+          "/Categories/Products/Standard Area Measurements",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/3deef63d49604b50924d35209bf94d98.png",
+        "lastViewed": -1,
+        "thumbnail": "thumbnail/3deef63d49604b50924d35209bf94d98.png",
+        "languages": [],
+        "created": 1754656575000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "National Parks",
+          "Great Britain",
+          "ZIP File",
+          "SAM",
+          "NPARK",
+          "Other Products",
+          "Standard Area Measurements",
+          "Latest_Products",
+          "Standard Area Measurement",
+          "PRD_SAM",
+          "2021",
+          "PRD_SAM_NPARK"
+        ],
+        "numViews": 0,
+        "numComments": 0,
+        "size": 84696,
+        "listed": false,
+        "scoreCompleteness": 88,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "SAM_for_National_Parks_2021.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/3deef63d49604b50924d35209bf94d98"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "6f3bf721653f4ea3b084c59f03527f86",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "snippet": "Documents",
+        "extent": null,
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "<p>This User Guide contains information about the ONSUD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 339 KB)</p>",
+        "licenseInfo": "<p><a target='_blank' href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc noopener noreferrer'><span style='font-family:&quot;Tahoma&quot;,sans-serif; font-size:11.0pt;'><span style='line-height:115%;'>https://www.ons.gov.uk/methodology/geography/licences</span></span></a></p>",
+        "title": "ONS UPRN Directory (Jul 2025) (Epoch 119) User Guide",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900739000,
+        "avgRating": 0,
+        "id": "6f3bf721653f4ea3b084c59f03527f86",
+        "categories": [
+          "/Categories/Documents/UPRN User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/6f3bf721653f4ea3b084c59f03527f86.png",
+        "lastViewed": 1754895600000,
+        "thumbnail": "thumbnail/6f3bf721653f4ea3b084c59f03527f86.png",
+        "languages": [],
+        "created": 1754323015000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Documents",
+          "Address Products",
+          "UPRN",
+          "Great Britain",
+          "ZIP File",
+          "2025",
+          "ONSUD",
+          "ONS UPRN Directory",
+          "User Guide",
+          "DOC_ONSUD_UG",
+          "JUL_2025"
+        ],
+        "numViews": 13,
+        "numComments": 0,
+        "size": 346821,
+        "listed": false,
+        "scoreCompleteness": 81,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "ONSUD_User_Guide_July_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/6f3bf721653f4ea3b084c59f03527f86"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "0c5c2c6202464ae280da1a79c14ccca1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Address Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -7.9,
+                61
+              ],
+              [
+                2,
+                61
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -7.9,
+                49.9
+              ],
+              [
+                -7.9,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p>This file contains the National Statistics UPRN Lookup (NSUL) for Great Britain as at July 2025. The NSUL relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae Epoch 119 to a range of current statutory administrative, electoral, health and other statistical geographies via 'best-fit' allocation from 2021 Census output areas (National Parks and Workplace Zones are exempt from 'best-fit' and use 'exact-fit' allocations). The NSUL is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The NSUL is issued every 6 weeks and is designed to complement the Ordnance Survey AddressBase\u00ae product. For further technical information about this file, please refer to the User Guide document contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, Ordnance Survey and ONS Intellectual Property Rights. (File Size \u2013 489 MB)</p>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "National Statistics UPRN Lookup (July 2025) (Epoch 119)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900738000,
+        "avgRating": 0,
+        "id": "0c5c2c6202464ae280da1a79c14ccca1",
+        "categories": [
+          "/Categories/UPRN Products/National Statistics UPRN Lookup",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/0c5c2c6202464ae280da1a79c14ccca1.png",
+        "lastViewed": 1754852400000,
+        "thumbnail": "thumbnail/0c5c2c6202464ae280da1a79c14ccca1.png",
+        "languages": [],
+        "created": 1754320792000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Address Products",
+          "UPRN",
+          "NSUL",
+          "National Statistics UPRN Lookup",
+          "Great Britain",
+          "2025",
+          "ZIP File",
+          "PRD_NSUL",
+          "JUL_2025"
+        ],
+        "numViews": 41,
+        "numComments": 0,
+        "size": 510483101,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSUL_JUL_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/0c5c2c6202464ae280da1a79c14ccca1"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "1320d98561d44fd98da21b9962e84396",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "snippet": "Documents",
+        "extent": null,
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "This User Guide contains information about the NSUL including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 621 KB)",
+        "licenseInfo": "<span style='font-size:11.0pt; line-height:115%; font-family:&quot;Tahoma&quot;,sans-serif;'><a href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a></span>",
+        "title": "National Statistics Postcode Lookup (May 2025) User Guide",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900703000,
+        "avgRating": 0,
+        "id": "1320d98561d44fd98da21b9962e84396",
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/1320d98561d44fd98da21b9962e84396.png",
+        "lastViewed": 1754640000000,
+        "thumbnail": "thumbnail/1320d98561d44fd98da21b9962e84396.png",
+        "languages": [],
+        "created": 1748873611000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Documents",
+          "Postcode",
+          "Postcodes",
+          "User Guide",
+          "NSPL",
+          "National Statistics Postcode Lookup",
+          "ZIP File",
+          "2025",
+          "DOC_NSPL_UG",
+          "MAY_2025"
+        ],
+        "numViews": 108,
+        "numComments": 0,
+        "size": 636304,
+        "listed": false,
+        "scoreCompleteness": 81,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSPL_User_Guide_May_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/1320d98561d44fd98da21b9962e84396"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "077631e063eb4e1ab43575d01381ec33",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "This file contains the National Statistics Postcode Lookup (NSPL) for the United Kingdom as at May 2025 in Comma Separated Variable (CSV) and ASCII text (TXT) formats. To download the zip file click the Download button. The NSPL relates both current and terminated postcodes to a range of current statutory geographies via \u2018best-fit\u2019 allocation from the 2021 Census Output Areas (national parks and Workplace Zones are exempt from \u2018best-fit\u2019 and use \u2018exact-fit\u2019 allocations) for England, Wales, Scotland and Northern Ireland. \n\nIt supports the production of area-based statistics from postcoded data. The NSPL is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The NSPL is issued quarterly. (File size - 178 MB).<div><br /></div><div><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>[17/06/2025] V2 corrects the conversion of latitude and longitude for Northern Ireland postcodes.</span></div>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "National Statistics Postcode Lookup (May 2025) for the UK",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900702000,
+        "avgRating": 0,
+        "id": "077631e063eb4e1ab43575d01381ec33",
+        "categories": [
+          "/Categories/Postcode Products/National Statistics Postcode Lookup",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/077631e063eb4e1ab43575d01381ec33.png",
+        "lastViewed": 1754899200000,
+        "thumbnail": "thumbnail/077631e063eb4e1ab43575d01381ec33.png",
+        "languages": [],
+        "created": 1748596393000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "2025",
+          "United Kingdom",
+          "NSPL",
+          "National Statistics Postcode Lookup",
+          "ZIP File",
+          "PRD_NSPL",
+          "MAY_2025"
+        ],
+        "numViews": 2796,
+        "numComments": 0,
+        "size": 186510497,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSPL_MAY_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/077631e063eb4e1ab43575d01381ec33"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "5dd216d9899044348a5b08fee09ac5a4",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(76,76,76); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This file contains the National Statistics Postcode Lookup (NSPL) for the United Kingdom as at February 2025 in Comma Separated Variable (CSV) and ASCII text (TXT) formats. To download the zip file click the Download button. The NSPL relates both current and terminated postcodes to a range of current statutory geographies via \u2018best-fit\u2019 allocation from the 2021 Census Output Areas (national parks and Workplace Zones are exempt from \u2018best-fit\u2019 and use \u2018exact-fit\u2019 allocations) for England, Wales, Scotland and Northern Ireland. It supports the production of area-based statistics from postcoded data. The NSPL is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The NSPL is issued quarterly. (File size - 196 MB).</span></span></p><div style='background-color:rgb(255, 255, 255); color:rgb(76, 76, 76); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>N.B. From now onwards this will be known simply as the National Statistics Postcode Lookup (NSPL).</div>",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "National Statistics Postcode Lookup (February 2025) for the UK",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900698000,
+        "avgRating": 0,
+        "id": "5dd216d9899044348a5b08fee09ac5a4",
+        "categories": [
+          "/Categories/LATEST",
+          "/Categories/Postcode Products/National Statistics Postcode Lookup",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/5dd216d9899044348a5b08fee09ac5a4.png",
+        "lastViewed": 1754884800000,
+        "thumbnail": "thumbnail/5dd216d9899044348a5b08fee09ac5a4.png",
+        "languages": [],
+        "created": 1746095365000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "NSPL",
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "ZIP File",
+          "National Statistics Postcode Lookup",
+          "PRD_NSPL",
+          "2025",
+          "FEB_2025"
+        ],
+        "numViews": 879,
+        "numComments": 0,
+        "size": 201019559,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSPL_FEB_2025_(2).zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/5dd216d9899044348a5b08fee09ac5a4"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "177dd4cf913346fcb139a928ebc7c66b",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Address Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -7.9,
+                61
+              ],
+              [
+                2,
+                61
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -7.9,
+                49.9
+              ],
+              [
+                -7.9,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "This file contains the ONS UPRN Directory (ONSUD) for Great Britain as at April 2025. The ONSUD relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae Epoch 117 to a range of current statutory administrative, electoral, health and other statistical geographies. The ONSUD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSUD is issued every 6 weeks and is designed to complement the Ordnance Survey AddressBase\u00ae product. For further technical information about this file, please refer to the User Guide document contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, Ordnance Survey and ONS Intellectual Property Rights. (File Size - 492 MB)",
+        "licenseInfo": "<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ons.gov.uk/methodology/geography/licences\">https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "ONS UPRN Directory (April 2025) (Epoch 117)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900695000,
+        "avgRating": 0,
+        "id": "177dd4cf913346fcb139a928ebc7c66b",
+        "categories": [
+          "/Categories/UPRN Products/ONS UPRN Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/177dd4cf913346fcb139a928ebc7c66b.png",
+        "lastViewed": 1754643600000,
+        "thumbnail": "thumbnail/177dd4cf913346fcb139a928ebc7c66b.png",
+        "languages": [],
+        "created": 1745318462000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Address Products",
+          "UPRN",
+          "Great Britain",
+          "2025",
+          "ZIP File",
+          "ONSUD",
+          "ONS UPRN Directory",
+          "APR_2025",
+          "PRD_ONSUD"
+        ],
+        "numViews": 713,
+        "numComments": 0,
+        "size": 516393874,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "ONSUD_APR_2025.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/177dd4cf913346fcb139a928ebc7c66b"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "651c3738702a4c41bc1dbb8ef20ebab9",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "Postcode Products",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<span style='font-family:Helvetica, sans-serif; font-size:medium;'>This file contains the 'Full' NHS Postcode Directory (NHSPD) as at February 2025 and includes 2024 Cancer Alliances. The NHSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory administrative, electoral, health and other geographies. It also links postcodes to pre-2002 health areas and both 2001 Census and 2011 Census Output Areas and Super Output Areas. The NHSPD is issued quarterly. For further technical information about this file, please refer to the User Guide contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, LPS (Northern Ireland), Ordnance Survey and ONS Intellectual Property Rights. \u00a0(File Size - 116 MB)</span>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:Tahoma, sans-serif; font-size:14.6667px;' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "NHS Postcode Directory for the UK Full (February 2025)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900654000,
+        "avgRating": 0,
+        "id": "651c3738702a4c41bc1dbb8ef20ebab9",
+        "categories": [],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/651c3738702a4c41bc1dbb8ef20ebab9.png",
+        "lastViewed": 1754895600000,
+        "thumbnail": "thumbnail/651c3738702a4c41bc1dbb8ef20ebab9.png",
+        "languages": [],
+        "created": 1739433066000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "NHSPD",
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "NHS Postcode Directory",
+          "Full",
+          "ZIP File",
+          "PRD_NHSPD",
+          "2025",
+          "FEB_2025"
+        ],
+        "numViews": 483,
+        "numComments": 0,
+        "size": 119134905,
+        "listed": false,
+        "scoreCompleteness": 86,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NHSPD_FEB_2025_UK_FULL.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/651c3738702a4c41bc1dbb8ef20ebab9"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "d1f39e20edb940d58307a54d6e1045cd",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "snippet": "A Beginner's Guide to Geography (2023)",
+        "extent": null,
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "<span style='color:rgb(0, 0, 0); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:medium;'>This updated guide is a simple tour of the UK geographical areas used in National Statistics work. \u00a0You can use it to get basic facts on each type of area as well as more specialist information.</span>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "A Beginner's Guide to UK Geography (2023)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900628000,
+        "avgRating": 0,
+        "id": "d1f39e20edb940d58307a54d6e1045cd",
+        "categories": [
+          "/Categories/Documents/A Beginners Guide to UK Geography",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/d1f39e20edb940d58307a54d6e1045cd.png",
+        "lastViewed": 1754845200000,
+        "thumbnail": "thumbnail/d1f39e20edb940d58307a54d6e1045cd.png",
+        "languages": [],
+        "created": 1738677629000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "DOC_BGG",
+          "Documents",
+          "User Guidance",
+          "Latest_Documents",
+          "Beginners Guide",
+          "UK Geography",
+          "2023"
+        ],
+        "numViews": 478,
+        "numComments": 0,
+        "size": 291168,
+        "listed": false,
+        "scoreCompleteness": 90,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "A_Beginners_Guide_to_UK_Geography.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/d1f39e20edb940d58307a54d6e1045cd"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "a6a90a045aa941f9a226efe46bf92d1a",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "National Statistics UPRN Lookup",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -7.9,
+                61
+              ],
+              [
+                2,
+                61
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -7.9,
+                49.9
+              ],
+              [
+                -7.9,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "This file contains the National Statistics UPRN Lookup (NSUL) for Great Britain as at October 2024. The NSUL relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae Epoch 113 to a range of current statutory administrative, electoral, health and other statistical geographies via 'best-fit' allocation from 2021 Census output areas (National Parks and Workplace Zones are exempt from 'best-fit' and use 'exact-fit' allocations). The NSUL is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The NSUL is issued every 6 weeks and is designed to complement the Ordnance Survey AddressBase\u00ae product. For further technical information about this file, please refer to the User Guide document contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, Ordnance Survey and ONS Intellectual Property Rights. (File Size \u2013 455 MB)",
+        "licenseInfo": "<p style='margin-top:3.0pt; text-align:left; text-indent:35.7pt;'><a href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "National Statistics UPRN Lookup (October 2024) (Epoch 113)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900566000,
+        "avgRating": 0,
+        "id": "a6a90a045aa941f9a226efe46bf92d1a",
+        "categories": [
+          "/Categories/UPRN Products/National Statistics UPRN Lookup",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/a6a90a045aa941f9a226efe46bf92d1a.png",
+        "lastViewed": 1754395200000,
+        "thumbnail": "thumbnail/a6a90a045aa941f9a226efe46bf92d1a.png",
+        "languages": [],
+        "created": 1730382910000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Address Products",
+          "UPRN",
+          "Great Britain",
+          "2024",
+          "National Statistics UPRN Lookup",
+          "NSUL",
+          "ZIP File",
+          "PRD_NSUL",
+          "OCT_2024"
+        ],
+        "numViews": 331,
+        "numComments": 0,
+        "size": 476737727,
+        "listed": false,
+        "scoreCompleteness": 90,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NSUL_OCT_2024.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/a6a90a045aa941f9a226efe46bf92d1a"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "4fc9a99abd034d4fbf69bf81b369e523",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.7,
+              61
+            ],
+            [
+              2.2,
+              61
+            ],
+            [
+              2.2,
+              48.3
+            ],
+            [
+              -8.7,
+              48.3
+            ],
+            [
+              -8.7,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "NHS Postcode Directory User Guide",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8.7,
+                61
+              ],
+              [
+                2.2,
+                61
+              ],
+              [
+                2.2,
+                48.3
+              ],
+              [
+                -8.7,
+                48.3
+              ],
+              [
+                -8.7,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This User Guide contains information about the NHSPD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and details of recent changes that have impacted on the data. Various annexes and tables provide more detailed supporting information. The download includes PDF and ODT versions of the user guide. (File size - 650 KB)</span>",
+        "licenseInfo": "<a href='https://www.ons.gov.uk/methodology/geography/licences' style='color:rgb(0, 97, 155); text-decoration-line:none; font-family:Tahoma, sans-serif; font-size:14.6667px;' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a>",
+        "title": "NHS Postcode Directory (August 2024) User Guide",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "contentStatus": "public_authoritative",
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900562000,
+        "avgRating": 0,
+        "id": "4fc9a99abd034d4fbf69bf81b369e523",
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/4fc9a99abd034d4fbf69bf81b369e523.png",
+        "lastViewed": 1754578800000,
+        "thumbnail": "thumbnail/4fc9a99abd034d4fbf69bf81b369e523.png",
+        "languages": [],
+        "created": 1727332271000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Documents",
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "ZIP File",
+          "United Kingdom",
+          "2024",
+          "NHSPD",
+          "NHS Postcode Directory",
+          "DOC_NHSPD_UG",
+          "AUG_2024"
+        ],
+        "numViews": 194,
+        "numComments": 0,
+        "size": 665284,
+        "listed": false,
+        "scoreCompleteness": 90,
+        "culture": "en-gb",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "NHSPD_User_Guide_Aug_2024.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/4fc9a99abd034d4fbf69bf81b369e523"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    },
+    {
+      "id": "57ece2841b874bbf9a1e0e806dc1f0cd",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.9,
+              61
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              2,
+              49.9
+            ],
+            [
+              -7.9,
+              49.9
+            ],
+            [
+              -7.9,
+              61
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "snippet": "ONS UPRN Directory",
+        "extent": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -7.9,
+                61
+              ],
+              [
+                2,
+                61
+              ],
+              [
+                2,
+                49.9
+              ],
+              [
+                -7.9,
+                49.9
+              ],
+              [
+                -7.9,
+                61
+              ]
+            ]
+          ]
+        },
+        "commentsEnabled": false,
+        "groupDesignations": null,
+        "access": "public",
+        "apiToken2ExpirationDate": -1,
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "description": "This file contains the ONS UPRN Directory (ONSUD) for Great Britain as at September 2024. The ONSUD relates the Unique Property Reference Number (UPRN) for each GB address from AddressBase\u00ae Epoch 112 to a range of current statutory administrative, electoral, health and other statistical geographies. The ONSUD is produced by ONS Geography, who provide geographic support to the Office for National Statistics (ONS) and geographic services used by other organisations. The ONSUD is issued every 6 weeks and is designed to complement the Ordnance Survey AddressBase\u00ae product. For further technical information about this file, please refer to the User Guide document contained within the downloadable zip file. Please note that this product contains Royal Mail, Gridlink, Ordnance Survey and ONS Intellectual Property Rights. (File Size - 488 MB)<div><br /></div><div>Corrected some ITL codes for England and added ITL codes for Scotland. [30/04/2025]</div>",
+        "licenseInfo": "<p style='margin-top:3.0pt; text-align:left; text-indent:35.7pt;'><a href='https://www.ons.gov.uk/methodology/geography/licences' rel='nofollow ugc'>https://www.ons.gov.uk/methodology/geography/licences</a></p>",
+        "title": "ONS UPRN Directory (September 2024) (Epoch 112)",
+        "type": "CSV Collection",
+        "orgId": "ESMARspQHYMw9BZ9",
+        "screenshots": [],
+        "subInfo": 0,
+        "advancedSettings": null,
+        "appCategories": [],
+        "modified": 1754900560000,
+        "avgRating": 0,
+        "id": "57ece2841b874bbf9a1e0e806dc1f0cd",
+        "categories": [
+          "/Categories/UPRN Products/ONS UPRN Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "spatialReference": null,
+        "numRatings": 0,
+        "owner": "ONSGeography_data",
+        "accessInformation": "Office for National Statistics",
+        "largeThumbnail": "largethumbnail/57ece2841b874bbf9a1e0e806dc1f0cd.png",
+        "lastViewed": 1754395200000,
+        "thumbnail": "thumbnail/57ece2841b874bbf9a1e0e806dc1f0cd.png",
+        "languages": [],
+        "created": 1727169909000,
+        "documentation": null,
+        "banner": null,
+        "classification": null,
+        "url": null,
+        "tags": [
+          "Address products",
+          "UPRN",
+          "Great Britain",
+          "2024",
+          "ONS UPRN Directory",
+          "ONSUD",
+          "ZIP File",
+          "PRD_ONSUD",
+          "SEP_2024"
+        ],
+        "numViews": 309,
+        "numComments": 0,
+        "size": 512925157,
+        "listed": false,
+        "scoreCompleteness": 88,
+        "culture": "",
+        "industries": [],
+        "apiToken1ExpirationDate": -1,
+        "name": "ONSUD_SEP_2024.zip",
+        "guid": null,
+        "proxyFilter": null,
+        "properties": null,
+        "source": "Office for National Statistics",
+        "license": "custom"
+      },
+      "time": null,
+      "links": [
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document as GeoJSON",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset/items/57ece2841b874bbf9a1e0e806dc1f0cd"
+        },
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Dataset",
+          "href": "https://geoportal.statistics.gov.uk/api/search/v1/collections/dataset"
+        }
+      ]
+    }
+  ],
+  "format_filtering": {
+    "Feature Service": [],
+    "CSV Collection": [
+      {
+        "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+        "title": "ONS Postcode Directory (November 2024) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip",
+          "Metadata"
+        ],
+        "size": 238075745,
+        "created": 1732610562000,
+        "numViews": 19623
+      },
+      {
+        "id": "92550afb86cb49c6b18aa69434c15d15",
+        "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip",
+          "Metadata"
+        ],
+        "size": 640920,
+        "created": 1755705156000,
+        "numViews": 148
+      },
+      {
+        "id": "aa9271a697ae43d2af152765af9f159d",
+        "title": "ONS Postcode Directory (August 2025) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 873559,
+        "created": 1755705099000,
+        "numViews": 0
+      },
+      {
+        "id": "161afaa250aa420e88cd211085dcf8a1",
+        "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 9879412,
+        "created": 1755693754000,
+        "numViews": 0
+      },
+      {
+        "id": "402152391b1f459598a8ce5bed1b6cf8",
+        "title": "NHS Postcode Directory for the UK Full (August 2025)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 115829734,
+        "created": 1755693585000,
+        "numViews": 0
+      },
+      {
+        "id": "c57ec6ce5a6a42669b27d6fc7b007500",
+        "title": "Postcode (January 2024) to OA (2021) to Westminster Parliamentary Constituencies (July 2024) Lookup in EW",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 18729626,
+        "created": 1705398530000,
+        "numViews": 986
+      },
+      {
+        "id": "f60c78533aa7462cb934bb4a81afc1e0",
+        "title": "Postcode (February 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK (V2)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 20157463,
+        "created": 1713419712000,
+        "numViews": 488
+      },
+      {
+        "id": "c76505c063a94c7482cd2de996856e2d",
+        "title": "Postcode to OA (2021) to LSOA to MSOA to LAD with 2011 Classifications (May 2024) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 45438257,
+        "created": 1719335598000,
+        "numViews": 1485
+      },
+      {
+        "id": "3deef63d49604b50924d35209bf94d98",
+        "title": "Standard Area Measurements for National Parks (December 2021) in GB",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 84696,
+        "created": 1754656575000,
+        "numViews": 0
+      },
+      {
+        "id": "6f3bf721653f4ea3b084c59f03527f86",
+        "title": "ONS UPRN Directory (Jul 2025) (Epoch 119) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 346821,
+        "created": 1754323015000,
+        "numViews": 13
+      },
+      {
+        "id": "0c5c2c6202464ae280da1a79c14ccca1",
+        "title": "National Statistics UPRN Lookup (July 2025) (Epoch 119)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 510483101,
+        "created": 1754320792000,
+        "numViews": 41
+      },
+      {
+        "id": "1320d98561d44fd98da21b9962e84396",
+        "title": "National Statistics Postcode Lookup (May 2025) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 636304,
+        "created": 1748873611000,
+        "numViews": 108
+      },
+      {
+        "id": "077631e063eb4e1ab43575d01381ec33",
+        "title": "National Statistics Postcode Lookup (May 2025) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 186510497,
+        "created": 1748596393000,
+        "numViews": 2796
+      },
+      {
+        "id": "5dd216d9899044348a5b08fee09ac5a4",
+        "title": "National Statistics Postcode Lookup (February 2025) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 201019559,
+        "created": 1746095365000,
+        "numViews": 879
+      },
+      {
+        "id": "177dd4cf913346fcb139a928ebc7c66b",
+        "title": "ONS UPRN Directory (April 2025) (Epoch 117)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 516393874,
+        "created": 1745318462000,
+        "numViews": 713
+      },
+      {
+        "id": "651c3738702a4c41bc1dbb8ef20ebab9",
+        "title": "NHS Postcode Directory for the UK Full (February 2025)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 119134905,
+        "created": 1739433066000,
+        "numViews": 483
+      },
+      {
+        "id": "d1f39e20edb940d58307a54d6e1045cd",
+        "title": "A Beginner's Guide to UK Geography (2023)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 291168,
+        "created": 1738677629000,
+        "numViews": 478
+      },
+      {
+        "id": "a6a90a045aa941f9a226efe46bf92d1a",
+        "title": "National Statistics UPRN Lookup (October 2024) (Epoch 113)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 476737727,
+        "created": 1730382910000,
+        "numViews": 331
+      },
+      {
+        "id": "4fc9a99abd034d4fbf69bf81b369e523",
+        "title": "NHS Postcode Directory (August 2024) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 665284,
+        "created": 1727332271000,
+        "numViews": 194
+      },
+      {
+        "id": "57ece2841b874bbf9a1e0e806dc1f0cd",
+        "title": "ONS UPRN Directory (September 2024) (Epoch 112)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 512925157,
+        "created": 1727169909000,
+        "numViews": 309
+      },
+      {
+        "id": "ef22f5d6c51d4e899fa3a5ffa0818639",
+        "title": "GSS Geography Policy",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 3500842,
+        "created": 1726737537000,
+        "numViews": 294
+      },
+      {
+        "id": "358cd49a28dd464db4cff7ea00863c46",
+        "title": "ONS UPRN Directory (June 2024) (Epoch 110)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 523084740,
+        "created": 1718361978000,
+        "numViews": 265
+      },
+      {
+        "id": "521edce4159a451a932539b7fc786322",
+        "title": "National Statistics Postcode Lookup - 2011 Census (May 2024) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 210892676,
+        "created": 1716471356000,
+        "numViews": 1311
+      },
+      {
+        "id": "acd0dbf73c2849f2a45e15c4aa248805",
+        "title": "ONS UPRN Directory (April 2024) (Epoch 109)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 521987462,
+        "created": 1715262277000,
+        "numViews": 170
+      },
+      {
+        "id": "da8590c5f55f4664b32ad4339f43419c",
+        "title": "Standard Area Measurements for Administrative Areas (December 2023) in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 660730,
+        "created": 1713959215000,
+        "numViews": 1218
+      },
+      {
+        "id": "c1c8e0febf75440498d3b587b540babf",
+        "title": "National Statistics UPRN Lookup (March 2024) (Epoch 108)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 488066135,
+        "created": 1709891573000,
+        "numViews": 358
+      },
+      {
+        "id": "f63cd5ca68bc495fa8cb40ee63d1ad8e",
+        "title": "National Statistics UPRN Lookup (March 2024) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 374221,
+        "created": 1709893156000,
+        "numViews": 92
+      },
+      {
+        "id": "c290e7ec05d542e1a38d0822aaf3e634",
+        "title": "NHS Postcode Directory for the UK Full (February 2024)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 114273992,
+        "created": 1708077763000,
+        "numViews": 340
+      },
+      {
+        "id": "19a873d6352c439c80aea20066182100",
+        "title": "National Statistics Postcode Lookup 2011 Census (November 2023) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 660089,
+        "created": 1701251693000,
+        "numViews": 553
+      },
+      {
+        "id": "dc3fd98f9f774ba28f881b6158e48ee1",
+        "title": "National Statistics Postcode Lookup - 2011 Census (November 2023) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 194558716,
+        "created": 1701241292000,
+        "numViews": 882
+      },
+      {
+        "id": "26efcca0853c4517923f279340591a43",
+        "title": "ONS UPRN Directory (October 2023) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 362037,
+        "created": 1699004813000,
+        "numViews": 463
+      },
+      {
+        "id": "bbff268d1c43471ea58ae60321fa96c6",
+        "title": "National Statistics UPRN Lookup (October 2023)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 486405896,
+        "created": 1697644386000,
+        "numViews": 523
+      },
+      {
+        "id": "045a1a98554243ee98266625bd382c14",
+        "title": "Standard Area Measurements for Health Areas (April 2023) in EN",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 346459,
+        "created": 1692794218000,
+        "numViews": 614
+      },
+      {
+        "id": "487a5ba62c8b4da08f01eb3c08e304f6",
+        "title": "ONS Postcode Directory (August 2023) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 241665256,
+        "created": 1692773069000,
+        "numViews": 18814
+      },
+      {
+        "id": "128ddab950234214839d9246478bd5dd",
+        "title": "ONS UPRN Directory (May 2023)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 515228041,
+        "created": 1687164978000,
+        "numViews": 271
+      },
+      {
+        "id": "baa62041f4254cc3adde9b92a0bf56d3",
+        "title": "NHS Postcode Directory for the UK Full (May 2023)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 122495414,
+        "created": 1686043394000,
+        "numViews": 2390
+      },
+      {
+        "id": "782899bd01934a8099ae8516cc021f68",
+        "title": "National Statistics Postcode Lookup - 2011 Census (May 2023) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 194199359,
+        "created": 1686042848000,
+        "numViews": 1465
+      },
+      {
+        "id": "6cb9092a37da4b5ea1b5f8b054c343aa",
+        "title": "Index of Place Names (March 2023) in GB",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 7972486,
+        "created": 1680281982000,
+        "numViews": 2269
+      },
+      {
+        "id": "c7debafcef564e7a9dfb8ca881be4253",
+        "title": "National Statistics Postcode Lookup - 2021 Census (February 2023) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 192688782,
+        "created": 1677054445000,
+        "numViews": 5969
+      },
+      {
+        "id": "e926765f95d94f57a9dff79b781df43e",
+        "title": "National Statistics Postcode Lookup (November 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 550236,
+        "created": 1670308872000,
+        "numViews": 430
+      },
+      {
+        "id": "3f50b07b54ac46a5b02c7af0b7a98c36",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (November 2022) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 45430051,
+        "created": 1669286723000,
+        "numViews": 2693
+      },
+      {
+        "id": "9c5ebee4163d435aa4defdaf348ba3c2",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD (November 2022) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 23010592,
+        "created": 1669287247000,
+        "numViews": 5333
+      },
+      {
+        "id": "99dfd9bf55b648918047cb12af23a5d7",
+        "title": "NHS Postcode Directory for the UK Full (November 2022)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 110546077,
+        "created": 1668064960000,
+        "numViews": 1624
+      },
+      {
+        "id": "9e89aed95c694e0f9278a19822282666",
+        "title": "ONS UPRN Directory (October 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 358092,
+        "created": 1667839489000,
+        "numViews": 119
+      },
+      {
+        "id": "abc266019d9843c4961ce8afbefc2414",
+        "title": "National Statistics UPRN Lookup (October 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 352321,
+        "created": 1666953893000,
+        "numViews": 48
+      },
+      {
+        "id": "e71d3776d5104afe99fa04f4adb9dbdc",
+        "title": "NHS Postcode Directory for the UK Full (August 2022)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 110424131,
+        "created": 1664290555000,
+        "numViews": 334
+      },
+      {
+        "id": "1bb7a8a0eba844eab06bfe785cc1f720",
+        "title": "Register of Geographic Codes (August 2022) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 20933729,
+        "created": 1664289464000,
+        "numViews": 485
+      },
+      {
+        "id": "a488cb8fc9a74accb63cb52961e456ef",
+        "title": "Standard Area Measurements for 2021 Statistical Geographies (March 2021) in EW (V2)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 6348375,
+        "created": 1664289460000,
+        "numViews": 1672
+      },
+      {
+        "id": "ab70b4d242464355a2e7859226f8e2b9",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD (August 2022) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 24130245,
+        "created": 1664284310000,
+        "numViews": 3735
+      },
+      {
+        "id": "9309be105cc6404db2f492671359f4e8",
+        "title": "ONS Postcode Directory (August 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 302157,
+        "created": 1664284150000,
+        "numViews": 201
+      },
+      {
+        "id": "9e57af215ae24dee8c1a65519474e7fa",
+        "title": "NHS Postcode Directory for the UK Full (November 2021)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 111797339,
+        "created": 1658312461000,
+        "numViews": 61
+      },
+      {
+        "id": "91d1d36f9dc74c509d90c57936f6ccd1",
+        "title": "NHS Postcode Directory for the UK Extract (August 2021)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 14892511,
+        "created": 1658312442000,
+        "numViews": 439
+      },
+      {
+        "id": "b78bc5bf66d5443d85d005924a4be365",
+        "title": "National Statistics Postcode Lookup (May 2021) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 199349200,
+        "created": 1658312435000,
+        "numViews": 338
+      },
+      {
+        "id": "92a9ad71b8534a8889a59565e96e4df1",
+        "title": "ONS Postcode Directory (May 2021) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 215671590,
+        "created": 1658312431000,
+        "numViews": 499
+      },
+      {
+        "id": "79347061ada34030aaba310d9935cf86",
+        "title": "NHS Postcode Directory for the UK Full (February 2021)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 110196232,
+        "created": 1658312420000,
+        "numViews": 32
+      },
+      {
+        "id": "f69eda51116648da85a31997e129715e",
+        "title": "National Statistics Postcode Lookup (February 2021) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 200762029,
+        "created": 1658312410000,
+        "numViews": 185
+      },
+      {
+        "id": "80bf341ff38445b19c520a4c6abc83b5",
+        "title": "National Statistics Postcode Lookup (February 2020) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 198901391,
+        "created": 1658312359000,
+        "numViews": 153
+      },
+      {
+        "id": "a306b7aab0e642329d7148086bf5434c",
+        "title": "ONS Postcode Directory (May 2019) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 281924910,
+        "created": 1658312302000,
+        "numViews": 140
+      },
+      {
+        "id": "cbc171fc97db47f391689c71f8a2c08b",
+        "title": "National Statistics Postcode Lookup (February 2019) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 198103789,
+        "created": 1658312283000,
+        "numViews": 321
+      },
+      {
+        "id": "e20cd2f7f5b64873876487ac01ed80a6",
+        "title": "NHS Postcode Directory for the UK Extract (November 2018)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 14608488,
+        "created": 1658312258000,
+        "numViews": 27
+      },
+      {
+        "id": "2e5251a2e46e406e9b8a6d573db902bf",
+        "title": "NHS Postcode Directory for the UK Full (May 2018)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 108367848,
+        "created": 1658312210000,
+        "numViews": 25
+      },
+      {
+        "id": "3b4a51c37c924861aed9197fc838f04a",
+        "title": "NHS Postcode Directory for the UK Extract (August 2018)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 14510843,
+        "created": 1658312229000,
+        "numViews": 53
+      },
+      {
+        "id": "e4bd7f460cc841b7a4cbad3595a4512f",
+        "title": "ONS Postcode Directory (May 2018) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 213525970,
+        "created": 1658312219000,
+        "numViews": 80
+      },
+      {
+        "id": "48102b7f73414757b39e799ec1f89122",
+        "title": "National Statistics Postcode Lookup (February 2018) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 384234073,
+        "created": 1658312195000,
+        "numViews": 80
+      },
+      {
+        "id": "7b44465694ab4b718ba3052d52e6a85d",
+        "title": "National Statistics Postcode Lookup (August 2011) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 79845359,
+        "created": 1658312200000,
+        "numViews": 1076
+      },
+      {
+        "id": "245c68e2b4034dcaa72d56ad88a2c08d",
+        "title": "NHS Postcode Directory for the UK Full (February 2018)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 107790729,
+        "created": 1658312185000,
+        "numViews": 38
+      },
+      {
+        "id": "ad2514a05a0244268c70df45a84aa497",
+        "title": "National Statistics Postcode Lookup (August 2017) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 192735272,
+        "created": 1658312142000,
+        "numViews": 103
+      },
+      {
+        "id": "574dc8d4fc7340c3a3c0e1e4f684c829",
+        "title": "ONS Postcode Directory (May 2017) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 225995287,
+        "created": 1658312133000,
+        "numViews": 95
+      },
+      {
+        "id": "d46862a7feeb4996b9c373186ba72ea6",
+        "title": "NHS Postcode Directory for the UK Full (February 2017)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 107818592,
+        "created": 1658312103000,
+        "numViews": 16
+      },
+      {
+        "id": "fcefcc4851344ae096c3c5a23c1bf14f",
+        "title": "National Statistics Postcode Lookup (November 2016) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 191733005,
+        "created": 1658312086000,
+        "numViews": 125
+      },
+      {
+        "id": "98dc824887d4471cb9da378ffd030db5",
+        "title": "Code History Database (April 2021) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 76232807,
+        "created": 1658311978000,
+        "numViews": 257
+      },
+      {
+        "id": "4ad4a4fde4a342189add97a48f9ad4a3",
+        "title": "Code History Database (November 2020) for the UK (V2)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 76124576,
+        "created": 1658311960000,
+        "numViews": 134
+      },
+      {
+        "id": "423aa94359ca473fba875d35fa10cbef",
+        "title": "Register of Geographic Codes (September 2020) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 19624180,
+        "created": 1658311940000,
+        "numViews": 93
+      },
+      {
+        "id": "3439863b497c427291faa0f888e77372",
+        "title": "Code History Database (April 2020) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 73681603,
+        "created": 1658311909000,
+        "numViews": 114
+      },
+      {
+        "id": "77327ff325b24923b9435e5458dfe4c3",
+        "title": "Standard Area Measurements for Health Areas (April 2020) in EN",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 299562,
+        "created": 1658311912000,
+        "numViews": 117
+      },
+      {
+        "id": "2bbba0d25c9a4642a7c556aaee3f73f1",
+        "title": "Standard Area Measurements for Electoral Areas (December 2018) in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 466972,
+        "created": 1658311869000,
+        "numViews": 74
+      },
+      {
+        "id": "b222bd88880d4415a90aa0832ea0cdf2",
+        "title": "Register of Geographic Codes (December 2018) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 19369015,
+        "created": 1658311858000,
+        "numViews": 159
+      },
+      {
+        "id": "121cb01aa09f4bdd82c24b80c80072e9",
+        "title": "Standard Area Measurements for Health Areas (April 2018) in EN",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 630959,
+        "created": 1658311833000,
+        "numViews": 61
+      },
+      {
+        "id": "6b7a5eda91734afcb75f75e145d915fa",
+        "title": "Standard Area Measurements for Local Enterprise Partnerships (December 2017) in EN",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 621984,
+        "created": 1658311822000,
+        "numViews": 60
+      },
+      {
+        "id": "f9fdc3adbc234f8eacee7c2b62274632",
+        "title": "Rural Urban Classification (2011) of Local Authority Districts in EN",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 2505076,
+        "created": 1658311761000,
+        "numViews": 1990
+      },
+      {
+        "id": "7ff81c6652a64ed7addabf7fb2272b15",
+        "title": "Register of Geographic Codes (September 2017) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 16325724,
+        "created": 1658311774000,
+        "numViews": 46
+      },
+      {
+        "id": "155e3bd0702c419985f1cd210735ca5b",
+        "title": "Code History Database (June 2017) for the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 67635638,
+        "created": 1658311752000,
+        "numViews": 77
+      },
+      {
+        "id": "b8e6ed09db52461bb609bebc744a2272",
+        "title": "Rural Urban Classification (2001) of MSOAs in EW",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 468050,
+        "created": 1658311716000,
+        "numViews": 742
+      },
+      {
+        "id": "bb07dd28297d492285a8f6a5ad84e19f",
+        "title": "Rural Urban Classification (2001) of LSOAs in EW",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 1929293,
+        "created": 1658311713000,
+        "numViews": 877
+      },
+      {
+        "id": "555e18014a6942c9a0667986492affd2",
+        "title": "Standard Area Measurements for Health Areas (April 2016) in EW",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 649345,
+        "created": 1658311673000,
+        "numViews": 24
+      },
+      {
+        "id": "329443b29e3f4dd7b35672c7d270d4b9",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD (February 2022) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 24057325,
+        "created": 1658311244000,
+        "numViews": 794
+      },
+      {
+        "id": "b3c89316bba2410aa882ab073bedb523",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (May 2022) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 47382221,
+        "created": 1658311250000,
+        "numViews": 735
+      },
+      {
+        "id": "dd431fa4e1d54e31a939d934d3b051ab",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (August 2021) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 47178190,
+        "created": 1658311235000,
+        "numViews": 484
+      },
+      {
+        "id": "1c0086ab38d94be594c53a1b5cabcac7",
+        "title": "Guide to Presenting Statistics for Electoral Geographies (May 2022)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 127054,
+        "created": 1658311091000,
+        "numViews": 505
+      },
+      {
+        "id": "393e1aa25e2a4f3083b00254a9533c63",
+        "title": "ONS UPRN Directory (May 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 357764,
+        "created": 1658311097000,
+        "numViews": 35
+      },
+      {
+        "id": "4bd0dbb1308841b6937ed11c9b5da415",
+        "title": "Guide to Presenting Statistics for Health Geographies (April 2021)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 127414,
+        "created": 1658311074000,
+        "numViews": 170
+      },
+      {
+        "id": "5224e8d0d22f4f4ba72124f4894d0521",
+        "title": "ONS Postcode Directory (February 2022) User Guide",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 299260,
+        "created": 1658311060000,
+        "numViews": 44
+      },
+      {
+        "id": "cf38eadf053145c2a8113ee582421188",
+        "title": "National Statistics Postcode Lookup (February 2022) User Guide ODT",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 230376,
+        "created": 1658311056000,
+        "numViews": 409
+      },
+      {
+        "id": "3f108aa8d61c48ecb6778a57ebcb2f16",
+        "title": "National Statistics UPRN Lookup (October 2021) User Guide ODT",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "zip"
+        ],
+        "size": 139383,
+        "created": 1658311015000,
+        "numViews": 22
+      },
+      {
+        "id": "d3438edbf3ef47f0afe5be71b514a2f0",
+        "title": "ONS Postcode Directory (August 2021) User Guide ODT",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata",
+          "zip"
+        ],
+        "size": 297581,
+        "created": 1658311011000,
+        "numViews": 25
+      },
+      {
+        "id": "c281ab5d5a6c48cb92802cb0b76f76ad",
+        "title": "Guide to Presenting Statistics for Built-up Areas (November 2015)",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 612039,
+        "created": 1658310603000,
+        "numViews": 263
+      },
+      {
+        "id": "0720b39c5e8e468d9a7fcaf124fcf693",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (February 2021) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 47031914,
+        "created": 1658247814000,
+        "numViews": 65
+      },
+      {
+        "id": "b7103ec863b741e99cd3720480dae932",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD (May 2021) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 23918747,
+        "created": 1658247811000,
+        "numViews": 738
+      },
+      {
+        "id": "f923677199364b33a4212e0a475fee14",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (May 2020) Multi-CSV Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 45571962,
+        "created": 1658247805000,
+        "numViews": 1082
+      },
+      {
+        "id": "7fbf286167a24603bc1b1f15fa443792",
+        "title": "Postcode to OA (2011) to LSOA to MSOA to LAD with 2011 Classifications (November 2020) Best Fit Lookup in the UK",
+        "type": "CSV Collection",
+        "typeKeywords": [
+          "Copy Item",
+          "CSV Collection",
+          "Metadata"
+        ],
+        "size": 46948482,
+        "created": 1658247800000,
+        "numViews": 75
+      }
+    ],
+    "PDF": [],
+    "Microsoft Excel": [],
+    "Web Map": [],
+    "Feature Layer": []
+  },
+  "processing": [
+    {
+      "id": "b54177d3d7264cd6ad89e74dd9c1391d",
+      "title": "ONS Postcode Directory (November 2024) for the UK",
+      "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This is the ONS Postcode Di...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/b54177d3d7264cd6ad89e74dd9c1391d",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 238075745,
+        "views": 19623,
+        "tags": [
+          "ONSPD",
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kindom"
+        ],
+        "categories": [],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 88
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "92550afb86cb49c6b18aa69434c15d15",
+      "title": "National Statistics Postcode Lookup (August 2025) User Guide",
+      "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='display:inlin...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/92550afb86cb49c6b18aa69434c15d15",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 640920,
+        "views": 148,
+        "tags": [
+          "Documents",
+          "User Guide",
+          "Postcode Products",
+          "ZIP File",
+          "United Kingdom"
+        ],
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 83
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "aa9271a697ae43d2af152765af9f159d",
+      "title": "ONS Postcode Directory (August 2025) User Guide",
+      "description": "<p>This User Guide contains information about the ONSPD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and de...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/aa9271a697ae43d2af152765af9f159d",
+      "spatial_coverage": false,
+      "metadata": {
+        "size": 873559,
+        "views": 0,
+        "tags": [
+          "Documents",
+          "User Guide",
+          "Postcode Products",
+          "ZIP File",
+          "United Kingdom"
+        ],
+        "categories": [
+          "/Categories/Documents/Postcode User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 81
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Not available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "161afaa250aa420e88cd211085dcf8a1",
+      "title": "NHS Postcode Directory for the UK Extract (August 2025)",
+      "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(74,74,74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/161afaa250aa420e88cd211085dcf8a1",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 9879412,
+        "views": 0,
+        "tags": [
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "NHSPD"
+        ],
+        "categories": [
+          "/Categories/Postcode Products/NHS Postcode Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 86
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "402152391b1f459598a8ce5bed1b6cf8",
+      "title": "NHS Postcode Directory for the UK Full (August 2025)",
+      "description": "<p>This file contains the 'Full' NHS Postcode Directory (NHSPD) as at August 2025. The NHSPD relates both current and terminated postcodes in the United Kingdom to a range of current statutory adminis...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/402152391b1f459598a8ce5bed1b6cf8",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 115829734,
+        "views": 0,
+        "tags": [
+          "Postcode Products",
+          "Postcode",
+          "Postcodes",
+          "United Kingdom",
+          "NHSPD"
+        ],
+        "categories": [
+          "/Categories/Postcode Products/NHS Postcode Directory",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 86
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "c57ec6ce5a6a42669b27d6fc7b007500",
+      "title": "Postcode (January 2024) to OA (2021) to Westminster Parliamentary Constituencies (July 2024) Lookup in EW",
+      "description": "<p><span style='font-size:13pt;'>This CSV file provides a lookup\nof postcodes in England and Wales (</span><span style='font-size:17.3333px;'>best-fitted from</span><span style='font-size:17.3333px;'>...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/c57ec6ce5a6a42669b27d6fc7b007500",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 18729626,
+        "views": 986,
+        "tags": [
+          "Future_Parlicons",
+          "2024",
+          "July_2024",
+          "LATEST",
+          "JUL_2024"
+        ],
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 83
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "f60c78533aa7462cb934bb4a81afc1e0",
+      "title": "Postcode (February 2024) to Westminster Parliamentary Constituencies (July 2024) Lookup in the UK (V2)",
+      "description": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/f60c78533aa7462cb934bb4a81afc1e0",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 20157463,
+        "views": 488,
+        "tags": [
+          "Future_Parlicons",
+          "2024",
+          "July_2024",
+          "LATEST",
+          "JUL_2024"
+        ],
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 86
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "c76505c063a94c7482cd2de996856e2d",
+      "title": "Postcode to OA (2021) to LSOA to MSOA to LAD with 2011 Classifications (May 2024) Best Fit Lookup in the UK",
+      "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:17px;'>A best-fi...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/c76505c063a94c7482cd2de996856e2d",
+      "spatial_coverage": false,
+      "metadata": {
+        "size": 45438257,
+        "views": 1485,
+        "tags": [
+          "Postcode",
+          "Output Area",
+          "Super Output Area",
+          "OA",
+          "LSOA"
+        ],
+        "categories": [
+          "/Categories/Postcode Products/Postcode Lookups"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 86
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Not available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "3deef63d49604b50924d35209bf94d98",
+      "title": "Standard Area Measurements for National Parks (December 2021) in GB",
+      "description": "<p><span style='color:#000000; font-family:inherit;'><font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, san...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/3deef63d49604b50924d35209bf94d98",
+      "spatial_coverage": true,
+      "metadata": {
+        "size": 84696,
+        "views": 0,
+        "tags": [
+          "National Parks",
+          "Great Britain",
+          "ZIP File",
+          "SAM",
+          "NPARK"
+        ],
+        "categories": [
+          "/Categories/Products/Standard Area Measurements",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 88
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Available",
+        "metadata_richness": "High"
+      }
+    },
+    {
+      "id": "6f3bf721653f4ea3b084c59f03527f86",
+      "title": "ONS UPRN Directory (Jul 2025) (Epoch 119) User Guide",
+      "description": "<p>This User Guide contains information about the ONSUD including: directory content; data currency; the methodology for assigning areas to postcodes; data formats; data quality and limitations and de...",
+      "format": "CSV Collection",
+      "url": "https://ons.maps.arcgis.com/sharing/rest/content/items/6f3bf721653f4ea3b084c59f03527f86",
+      "spatial_coverage": false,
+      "metadata": {
+        "size": 346821,
+        "views": 13,
+        "tags": [
+          "Documents",
+          "Address Products",
+          "UPRN",
+          "Great Britain",
+          "ZIP File"
+        ],
+        "categories": [
+          "/Categories/Documents/UPRN User Guides",
+          "/Categories/ONS Geography Open Data"
+        ],
+        "owner": "ONSGeography_data",
+        "source": "Office for National Statistics",
+        "license": "custom",
+        "completeness_score": 81
+      },
+      "processing_notes": {
+        "processor": "CSV CollectionProcessor",
+        "spatial_processing": "Not available",
+        "metadata_richness": "High"
+      }
+    }
+  ],
+  "summary": {
+    "total_tests": 4,
+    "tests_passed": 4,
+    "execution_time": 4.484505653381348,
+    "datasets_retrieved": 20,
+    "formats_found": 6,
+    "processing_simulated": 10
+  }
+}

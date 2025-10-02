@@ -1,0 +1,57 @@
+ONS CONTENT ANALYSIS RESULTS
+==================================================
+
+TEMPORAL ANALYSIS
+------------------------------
+year_patterns_single_year: 76 matches
+  Examples: 20
+month_patterns_month_year: 35 matches
+  Examples: ('July', '20'), ('August', '20'), ('May', '20'), ('March', '20'), ('January', '20'), ('June', '20'), ('December', '20')
+month_patterns_month_abbrev: 4 matches
+  Examples: ('May', '20')
+census_patterns_census_year: 6 matches
+  Examples: 20
+frequency_patterns_quarterly: 1 matches
+  Examples: quarterly
+
+SPATIAL ANALYSIS
+------------------------------
+postcodes: 13 matches
+  Examples: address, UPRN, postcode, Postcode
+countries: 69 matches
+  Examples: UK, England, uk, Northern Ireland, Scotland, Wales, United Kingdom, Great Britain, GB
+boundaries: 82 matches
+  Examples: Geography, Areas, boundaries, areas, Area, Boundaries, area
+administrative: 11 matches
+  Examples: local authority, Local Authority, city
+
+FORMAT ANALYSIS
+------------------------------
+data_types: 101 matches
+  Examples: classification, Census, Statistics, Lookup, Directory, directory, Survey, Classification, lookup, statistics
+file_formats: 7 matches
+  Examples: PDF, zip, CSV
+file_sizes: 14 matches
+  Examples: ('506', 'MB'), ('20', 'MB'), ('22', 'MB'), ('35', 'MB'), ('2.31', 'GB'), ('408', 'KB'), ('1207', 'MB'), ('13', 'MB'), ('536', 'MB'), ('251', 'MB')
+service_types: 51 matches
+  Examples: wfs, rest, API, WFS, REST
+
+CONTACT ANALYSIS
+------------------------------
+departments: 55 matches
+  Examples: Geography, Census, Statistics, ONS Geography, statistics
+organizations: 43 matches
+  Examples: Gridlink, LPS, ONS, Ordnance Survey, Royal Mail, Office for National Statistics
+copyright: 12 matches
+  Examples: Crown copyright, Intellectual Property Rights
+licensing: 16 matches
+  Examples: Licence, Rights, conditions
+
+QUALITY ANALYSIS
+------------------------------
+versions: 26 matches
+  Examples: Version, V10, V8, V7, latest, V9, updated, current
+methodology: 13 matches
+  Examples: method, Methodology, methodology
+currency: 14 matches
+  Examples: updated, latest, as at

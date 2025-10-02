@@ -1,0 +1,310 @@
+services:
+<<<<<<< HEAD
+  db:
+    image: postgis/postgis:15-3.3
+    environment:
+      POSTGRES_DB: gis_platform
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  api:
+    build: ./api
+    environment:
+      DEBUG: "True"
+      DB_HOST: db
+      DB_NAME: gis_platform
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - ./api:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+=======
+  db_platform:
+    build: ./db
+    environment:
+      POSTGRES_DB: ${PLATFORM_DB_NAME:-gis_platform}
+      POSTGRES_USER: ${PLATFORM_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${PLATFORM_DB_PASSWORD:-postgres}
+      APP_USER: gis_platform_app
+      APP_PASSWORD: ${PLATFORM_DB_APP_PASSWORD:-platform_app_password}
+      ENABLE_BOOTSTRAP_TABLES: ${ENABLE_BOOTSTRAP_TABLES:-false}
+    ports:
+      - "15432:5432"
+    volumes:
+      - platform_db_data:/var/lib/postgresql/data/
+      - ./db/init/platform:/docker-entrypoint-initdb.d/:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PLATFORM_DB_USER:-postgres} -d ${PLATFORM_DB_NAME:-gis_platform}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - backend
+    deploy:
+      resources:
+        limits:
+          memory: 12G
+          cpus: '10.0'
+
+
+
+  redis:
+    image: redis:7-alpine
+    networks:
+      - backend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: '0.25'
+    command: redis-server --appendonly yes --requirepass ${REDIS_PASSWORD:-redis_dev_password}
+
+  api:
+    build: ./api
+    env_file: .env.development
+    environment:
+      DEBUG: ${DEBUG:-False}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      DB_HOST: ${DB_HOST:-db_platform}
+      DB_NAME: ${DB_NAME:-gis_platform}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-redis_dev_password}@redis:6379/0
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1,api,nginx}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:3000}
+      # Harvester performance settings (non-geographic)
+      HARVEST_BATCH_SIZE: ${HARVEST_BATCH_SIZE:-1000}
+    volumes:
+      - ./api:/app
+      - api_static:/app/static
+    networks:
+      - backend
+      - frontend
+      - external
+    depends_on:
+      db_platform:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      # Note: db_users dependency removed (consolidated to db_platform)
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 10G
+          cpus: '6.0'
+>>>>>>> origin/main
+
+  frontend:
+    build: ./frontend
+    environment:
+      CHOKIDAR_USEPOLLING: "true"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+<<<<<<< HEAD
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - api
+      - frontend
+
+volumes:
+  postgres_data:
+=======
+      - frontend_build:/app/build
+    networks:
+      - frontend
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+          cpus: '1.0'
+
+  celery-worker:
+    build: ./api
+    command: celery -A gis_project worker -l info
+    env_file: .env.development
+    environment:
+      DEBUG: ${DEBUG:-False}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      DB_HOST: ${DB_HOST:-db_platform}
+      DB_NAME: ${DB_NAME:-gis_platform}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-redis_dev_password}@redis:6379/0
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1,api,nginx}
+      # Harvester performance settings
+      HARVEST_BATCH_SIZE: ${HARVEST_BATCH_SIZE:-1000}
+    volumes:
+      - ./api:/app
+    networks:
+      - backend
+      - external
+    depends_on:
+      db_platform:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "celery", "-A", "gis_project", "inspect", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+          cpus: '2.0'
+
+  # Self-hosted Nominatim geocoding service
+  nominatim:
+    image: mediagis/nominatim:5.1
+    container_name: gis_data_platform-nominatim
+    environment:
+      # Global OSM data import configuration
+      PBF_URL: ${NOMINATIM_PBF_URL:-https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf}
+      REPLICATION_URL: ${NOMINATIM_REPLICATION_URL:-https://planet.openstreetmap.org/replication/minute/}
+      UPDATE_MODE: ${NOMINATIM_UPDATE_MODE:-continuous}
+      IMPORT_STYLE: ${NOMINATIM_IMPORT_STYLE:-address}
+      # Optional data imports - ENABLED for maximum accuracy
+      IMPORT_WIKIPEDIA: ${NOMINATIM_IMPORT_WIKIPEDIA:-true}
+      IMPORT_GB_POSTCODES: ${NOMINATIM_IMPORT_GB_POSTCODES:-true}
+      IMPORT_US_POSTCODES: ${NOMINATIM_IMPORT_US_POSTCODES:-true}
+      IMPORT_TIGER_ADDRESSES: ${NOMINATIM_IMPORT_TIGER_ADDRESSES:-true}
+      # Performance optimisation
+      THREADS: ${NOMINATIM_THREADS:-8}
+      GUNICORN_WORKERS: ${NOMINATIM_GUNICORN_WORKERS:-4}
+      # PostgreSQL performance tuning
+      POSTGRES_SHARED_BUFFERS: ${NOMINATIM_POSTGRES_SHARED_BUFFERS:-4GB}
+      POSTGRES_MAINTENANCE_WORK_MEM: ${NOMINATIM_POSTGRES_MAINTENANCE_WORK_MEM:-8GB}
+      POSTGRES_EFFECTIVE_CACHE_SIZE: ${NOMINATIM_POSTGRES_EFFECTIVE_CACHE_SIZE:-16GB}
+      # Additional configuration
+      NOMINATIM_PASSWORD: ${NOMINATIM_PASSWORD:-nominatim_secure_password}
+    ports:
+      - "${NOMINATIM_PORT:-8080}:8080"
+    volumes:
+      # Persistent database storage
+      - nominatim_db_data:/var/lib/postgresql/16/main
+      # Flatnode storage for performance
+      - nominatim_flatnode:/nominatim/flatnode
+      # Configuration and logs
+      - nominatim_config:/etc/nominatim
+    networks:
+      - backend
+      - external  # Needed for data downloads during setup
+    shm_size: ${NOMINATIM_SHM_SIZE:-8gb}  # Half available RAM recommended
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/search?q=london&format=json&limit=1"]
+      interval: 60s
+      timeout: 30s
+      retries: 5
+      start_period: 14400s  # 4 hours for enhanced data import with optional datasets
+    deploy:
+      resources:
+        limits:
+          memory: ${NOMINATIM_MEMORY_LIMIT:-20G}
+          cpus: ${NOMINATIM_CPU_LIMIT:-12.0}
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"
+        labels: "service=nominatim"
+
+  nginx:
+    image: nginx:alpine
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+      - api_static:/var/www/static:ro
+      - frontend_build:/var/www/frontend:ro
+    ports:
+      - "80:80"
+    networks:
+      - frontend
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1/health/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: '0.25'
+
+
+networks:
+  frontend:
+    driver: bridge
+  backend:
+    driver: bridge
+    internal: true
+  external:
+    driver: bridge
+
+volumes:
+  platform_db_data:
+  api_static:
+  frontend_build:
+  # Nominatim persistent storage
+  nominatim_db_data:
+  nominatim_flatnode:
+  nominatim_config:
+>>>>>>> origin/main
